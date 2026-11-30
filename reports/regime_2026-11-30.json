@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-30",
+  "themes": {
+    "broad": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 500 ~7,297 last close (fool.com 11/30, +1.6% from Nov 27), V-recovery from 11/19 AI selloff not yet confirmed as new uptrend; two-way regime"
+    },
+    "tech": {
+      "long": 1,
+      "short": 1,
+      "why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec — mixed 1/1"
+    },
+    "energy": {
+      "long": 2,
+      "short": 0,
+      "why": "Brent $92.13 (+2.26% day) WTI $84.12 on Nov 30 (TradingEconomics 11/30) still elevated off $80 lows on Middle East escalation (Houthis, Strait of Hormuz mines) and OPEC+ Nov 29 meeting; XLE regime-long 2/0"
+    },
+    "financials": {
+      "long": 1,
+      "short": 0,
+      "why": "Dec 8-9 FOMC hike ~95-99% priced (thriveinmarkets/CME FedWatch 11/30); hawkish Fed lifts NIM expectations for financials; JPM reported 10/13, next well outside window — mild long"
+    },
+    "defensive": {
+      "long": 2,
+      "short": 0,
+      "why": "XLV +19% YTD nearly quadrupled S&P 500 YTD (fool.com 11/30) — confirmed structural rotation INTO healthcare; gold $3,651 on Middle East safe-haven (JMBullion 11/30 08:30 ET) — defensive regime strongly supportive 2/0"
+    },
+    "cyclicals": {
+      "long": 1,
+      "short": 1,
+      "why": "ISM Mfg PMI 55.5 (Expansion >50, TradingEconomics 11/30) supports cyclicals, but DXY 104.3 (2026 high) and 10Y 4.93% cap domestic demand — two-way 1/1"
+    },
+    "bonds": {
+      "long": 0,
+      "short": 2,
+      "why": "10Y at 4.93% (CNBC 11/30 08:26 ET) with Dec 8-9 FOMC hike 95-99% priced (thriveinmarkets/CME FedWatch) — structural hawkish pressure on long-duration; TLT long (11/24 entry 81.69) is against this regime — bonds SHORT regime 0/2"
+    },
+    "metals": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,651 (+1.52% JMBullion 08:30 11/30) on Middle East safe-haven but -10% on the month with DXY 104 high capping — two-way whipsaw, no clean leg 1/1"
+    },
+    "dollar": {
+      "long": 2,
+      "short": 0,
+      "why": "DXY 104.29-104.33 premarket 11/30 at 2026 high 104.53 (MarketWatch/CNBC/Yahoo 11/30) on hawkish Dec hike backdrop and 10Y 4.93% — dollar structurally long 2/0"
+    }
+  },
+  "symbols": {
+    "UUP": {
+      "long": 2,
+      "short": 0,
+      "why": "DXY 104.29 (MarketWatch/CNBC 11/30) at 2026 high on hawkish Dec FOMC hike backdrop 2/0"
+    },
+    "GLD": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,651 (+1.52% JMBullion) off 15-month lows on safe-haven but -10% month and DXY high caps — two-way 1/1"
+    },
+    "SLV": {
+      "long": 1,
+      "short": 1,
+      "why": "Silver whipsaw; target hit 11/25 (open book closed leg), no fresh trend established 1/1"
+    },
+    "XLE": {
+      "long": 2,
+      "short": 0,
+      "why": "Brent $92/W TI $84 on Middle East escalation + OPEC+ Nov 29 — energy regime strong 2/0; open XLE short (11/24 entry 60.31) is WRONG SIDE of energy regime — live-book risk flag"
+    },
+    "XOM": {
+      "long": 2,
+      "short": 0,
+      "why": "Same oil backdrop as XLE; XOM reported 10/30, next ~Jan 2027 well outside window — no earnings block 2/0"
+    },
+    "TLT": {
+      "long": 0,
+      "short": 2,
+      "why": "10Y 4.93% + Dec FOMC hike regime = bond sellers; TLT long (11/24 entry 81.69 stop 80.17 target 84.83) is against this regime — 0/2"
+    },
+    "IEF": {
+      "long": 0,
+      "short": 2,
+      "why": "Same as TLT — hawkish Dec FOMC pressures duration; no open IEF position 0/2"
+    },
+    "NVDA": {
+      "long": 1,
+      "short": 1,
+      "why": "NVDA $150 (+0.8% fool.com 11/30) stabilizing after AI de-rating but fragile; reported 11/17, next ~2027 Q1 outside window — two-way 1/1"
+    },
+    "SPY": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 7,297 V-recovery not confirmed as uptrend; open SPY short (11/18 entry 732.28) on partially-rebounded tape — two-way 1/1"
+    },
+    "QQQ": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq recovered +4.1% off AI de-rating but still fragile; no open QQQ position — two-way 1/1"
+    }
+  },
+  "exclude": {
+    "AVGO": "earnings 2026-12-09 after close (nasdaq.com / investors.broadcom.com, checked 2026-11-30)"
+  },
+  "catalysts": [
+    "MARKET STATUS: Monday Nov 30, 2026 — regular full session 9:30 a.m. close 4:00 p.m. ET. Black Friday shortened session was Nov 27; normal hours resumed.",
+    "FOMC: Two-day FOMC meeting opens today (marketwatch.com calendar 11/30-12/11). Decision expected Dec 8-9. Fed funds 3.75-4.00%; futures price ~95-99% chance of 25bp HIKE to 4.00-4.25% (thriveinmarkets/CME FedWatch 11/30). No tier-1 release today — next NFP Dec 4, CPI Dec 10, PCE later. No event-lock for DECISION today.",
+    "ENERGY: Brent $92.13 (+2.26%) / WTI $84.12 on Nov 30 (TradingEconomics) off $80 recent lows on Middle East escalation — Houthis struck Saudi Ras Tanura + Jazan; tanker attacks in Strait of Hormuz; OPEC+ met Nov 29 with no cuts announced. Open XLE short (11/24, entry 60.31) is on the WRONG SIDE of energy regime.",
+    "BONDS: 10Y at 4.93% (CNBC 11/30 08:26 ET) on Dec FOMC hike expectations; open TLT long (11/24, entry 81.69, stop 80.17, target 84.83) is now AGAINST the regime — duration under pressure from hawkish Fed.",
+    "DOLLAR: DXY ~104.3 at 2026 high (MarketWatch/CNBC 11/30) on hawkish Dec FOMC and 10Y 4.93% — structurally long regime; reinforces open UUP long (11/12, entry 29.43, target 29.96).",
+    "GOLD/DEFENSIVE: Gold $3,651 (+1.52%, JMBullion 08:30 ET 11/30) on Middle East safe-haven; XLV +19% YTD nearly quadrupled S&P 500 YTD (fool.com 11/30) — confirmed structural rotation into healthcare; defensive regime strongly supportive.",
+    "EQUITIES: S&P 500 ~7,297 (fool.com 11/30) in V-recovery off 11/19 AI selloff; all major tech sectors positive on last session. Open SPY short (11/18, entry 732.28) is on a partially-rebounded tape — tape is recovering toward it, risk flag.",
+    "AVGO EARNINGS EXCLUSION: Broadcom (AVGO) reports Q4 2026 / FY 2026 results Dec 9, 2026 after close (nasdaq.com / investors.broadcom.com) — ~10 trading days from today, within the 10-trading-day exclusion window. Added to exclude block to protect from surprise earnings volatility."
+  ]
+}

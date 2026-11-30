@@ -1,0 +1,968 @@
+{
+  "date": "2026-11-30",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 104548.01,
+  "spy_ret20": -0.0533,
+  "regime_file": "reports/regime_2026-11-30.json",
+  "regime_sha": "9666a9efdee441c3",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-14",
+  "exclusions": {
+    "AVGO": "earnings 2026-12-09 after close (nasdaq.com / investors.broadcom.com, checked 2026-11-30)"
+  },
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "top": [
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 43.73,
+      "stop": 42.63,
+      "target": 45.93,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "XLV +19% YTD nearly quadrupled S&P 500 YTD (fool.com 11/30) \u2014 confirmed structural rotation INTO healthcare; gold $3,651 on Middle East safe-haven (JMBullion 11/30 08:30 ET) \u2014 defensive regime strongly supportive 2/0",
+      "atr": 0.56,
+      "close": 43.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0167
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 92.68,
+      "stop": 90.01,
+      "target": 98.02,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "XLV +19% YTD nearly quadrupled S&P 500 YTD (fool.com 11/30) \u2014 confirmed structural rotation INTO healthcare; gold $3,651 on Middle East safe-haven (JMBullion 11/30 08:30 ET) \u2014 defensive regime strongly supportive 2/0",
+      "atr": 1.33,
+      "close": 92.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0314
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 29.72,
+      "stop": 29.45,
+      "target": 30.26,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 104.29 (MarketWatch/CNBC 11/30) at 2026 high on hawkish Dec FOMC hike backdrop 2/0",
+      "atr": 0.14,
+      "close": 29.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.003
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 160.15,
+      "stop": 173.65,
+      "target": 133.15,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec \u2014 mixed 1/1",
+      "atr": 7.56,
+      "close": 160.15,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0034
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 119.97,
+      "stop": 114.13,
+      "target": 131.65,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.92,
+      "close": 119.97,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0353
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 43.73,
+      "stop": 42.63,
+      "target": 45.93,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "XLV +19% YTD nearly quadrupled S&P 500 YTD (fool.com 11/30) \u2014 confirmed structural rotation INTO healthcare; gold $3,651 on Middle East safe-haven (JMBullion 11/30 08:30 ET) \u2014 defensive regime strongly supportive 2/0",
+      "atr": 0.56,
+      "close": 43.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0167
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 92.68,
+      "stop": 90.01,
+      "target": 98.02,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "XLV +19% YTD nearly quadrupled S&P 500 YTD (fool.com 11/30) \u2014 confirmed structural rotation INTO healthcare; gold $3,651 on Middle East safe-haven (JMBullion 11/30 08:30 ET) \u2014 defensive regime strongly supportive 2/0",
+      "atr": 1.33,
+      "close": 92.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0314
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 29.72,
+      "stop": 29.45,
+      "target": 30.26,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 104.29 (MarketWatch/CNBC 11/30) at 2026 high on hawkish Dec FOMC hike backdrop 2/0",
+      "atr": 0.14,
+      "close": 29.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.003
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 160.15,
+      "stop": 173.65,
+      "target": 133.15,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec \u2014 mixed 1/1",
+      "atr": 7.56,
+      "close": 160.15,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0034
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 119.97,
+      "stop": 114.13,
+      "target": 131.65,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.92,
+      "close": 119.97,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0353
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 440.06,
+      "stop": 500.27,
+      "target": 319.65,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec \u2014 mixed 1/1",
+      "atr": 31.62,
+      "close": 440.06,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0166
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 358.54,
+      "stop": 342.99,
+      "target": 389.63,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec \u2014 mixed 1/1",
+      "atr": 7.77,
+      "close": 358.54,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0267
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 400.0,
+      "stop": 359.77,
+      "target": 480.45,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 20.11,
+      "close": 400.0,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0683
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 312.34,
+      "stop": 357.25,
+      "target": 222.51,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec \u2014 mixed 1/1",
+      "atr": 22.46,
+      "close": 312.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.099
+      },
+      "earnings_unverified": false,
+      "flag": "EARNINGS BLACKOUT"
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 81.27,
+      "stop": 79.63,
+      "target": 84.54,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 4.93% + Dec FOMC hike regime = bond sellers; TLT long (11/24 entry 81.69 stop 80.17 target 84.83) is against this regime \u2014 0/2",
+      "atr": 0.82,
+      "close": 81.27,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0114
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 91.66,
+      "stop": 90.66,
+      "target": 93.67,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "Same as TLT \u2014 hawkish Dec FOMC pressures duration; no open IEF position 0/2",
+      "atr": 0.5,
+      "close": 91.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0092
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 137.77,
+      "stop": 147.02,
+      "target": 119.27,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $92.13 (+2.26% day) WTI $84.12 on Nov 30 (TradingEconomics 11/30) still elevated off $80 lows on Middle East escalation (Houthis, Strait of Hormuz mines) and OPEC+ Nov 29 meeting; XLE regime-long 2/0",
+      "atr": 4.76,
+      "close": 137.77,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0023
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 492.85,
+      "stop": 526.64,
+      "target": 425.27,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec \u2014 mixed 1/1",
+      "atr": 16.89,
+      "close": 492.85,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0109
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 628.96,
+      "stop": 579.44,
+      "target": 777.51,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec \u2014 mixed 1/1",
+      "atr": 24.76,
+      "close": 628.96,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0549
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 79.18,
+      "stop": 83.27,
+      "target": 67.93,
+      "rr": 2.75,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,651 (+1.52% JMBullion 08:30 11/30) on Middle East safe-haven but -10% on the month with DXY 104 high capping \u2014 two-way whipsaw, no clean leg 1/1",
+      "atr": 4.09,
+      "close": 79.18,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0997
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 274.96,
+      "stop": 262.73,
+      "target": 304.97,
+      "rr": 2.45,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Big Tech all green last session (AAPL $358, NVDA $150, MSFT $492, TSLA $400, META $628, AMZN $254, GOOG $272 per fool.com 11/30) but still in fragile recovery from AI de-rating leg; NVDA earnings 11/17 already reported, next Dec \u2014 mixed 1/1",
+      "atr": 11.74,
+      "close": 274.96,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0084
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 61.67,
+      "stop": 64.46,
+      "target": 56.09,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Brent $92/W TI $84 on Middle East escalation + OPEC+ Nov 29 \u2014 energy regime strong 2/0; open XLE short (11/24 entry 60.31) is WRONG SIDE of energy regime \u2014 live-book risk flag",
+      "atr": 1.39,
+      "close": 61.67,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0128
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 160.18,
+      "stop": 167.19,
+      "target": 146.15,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Same oil backdrop as XLE; XOM reported 10/30, next ~Jan 2027 well outside window \u2014 no earnings block 2/0",
+      "atr": 3.51,
+      "close": 160.18,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0079
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 39.4,
+      "stop": 43.31,
+      "target": 34.48,
+      "rr": 1.26,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Silver whipsaw; target hit 11/25 (open book closed leg), no fresh trend established 1/1",
+      "atr": 1.96,
+      "close": 39.4,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0061
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 184.2,
+      "stop": 177.4,
+      "target": 192.32,
+      "rr": 1.19,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "XLV +19% YTD nearly quadrupled S&P 500 YTD (fool.com 11/30) \u2014 confirmed structural rotation INTO healthcare; gold $3,651 on Middle East safe-haven (JMBullion 11/30 08:30 ET) \u2014 defensive regime strongly supportive 2/0",
+      "atr": 3.4,
+      "close": 184.2,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.038
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 334.4,
+      "stop": 352.25,
+      "target": 313.96,
+      "rr": 1.15,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,651 (+1.52% JMBullion) off 15-month lows on safe-haven but -10% month and DXY high caps \u2014 two-way 1/1",
+      "atr": 8.93,
+      "close": 334.4,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0023
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 52.15,
+      "stop": 49.92,
+      "target": 54.63,
+      "rr": 1.11,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "ISM Mfg PMI 55.5 (Expansion >50, TradingEconomics 11/30) supports cyclicals, but DXY 104.3 (2026 high) and 10Y 4.93% cap domestic demand \u2014 two-way 1/1",
+      "atr": 1.11,
+      "close": 52.15,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0552
+      }
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 273.79,
+      "stop": 280.08,
+      "target": 256.32,
+      "rr": 2.78,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 500 ~7,297 last close (fool.com 11/30, +1.6% from Nov 27), V-recovery from 11/19 AI selloff not yet confirmed as new uptrend; two-way regime",
+      "atr": 6.29,
+      "close": 273.79,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0362
+      }
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 322.96,
+      "stop": 338.34,
+      "target": 292.19,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "Dec 8-9 FOMC hike ~95-99% priced (thriveinmarkets/CME FedWatch 11/30); hawkish Fed lifts NIM expectations for financials; JPM reported 10/13, next well outside window \u2014 mild long",
+      "atr": 7.69,
+      "close": 322.96,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0086
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "DIA",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 507.6,
+      "stop": 488.58,
+      "target": 536.6,
+      "rr": 1.52,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 500 ~7,297 last close (fool.com 11/30, +1.6% from Nov 27), V-recovery from 11/19 AI selloff not yet confirmed as new uptrend; two-way regime",
+      "atr": 9.51,
+      "close": 507.6,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0343
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 57.16,
+      "stop": 55.15,
+      "target": 60.04,
+      "rr": 1.43,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "Dec 8-9 FOMC hike ~95-99% priced (thriveinmarkets/CME FedWatch 11/30); hawkish Fed lifts NIM expectations for financials; JPM reported 10/13, next well outside window \u2014 mild long",
+      "atr": 1.0,
+      "close": 57.16,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0284
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 728.32,
+      "stop": 760.12,
+      "target": 686.75,
+      "rr": 1.31,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 7,297 V-recovery not confirmed as uptrend; open SPY short (11/18 entry 732.28) on partially-rebounded tape \u2014 two-way 1/1",
+      "atr": 17.11,
+      "close": 728.32,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0174
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 150.49,
+      "stop": 171.5,
+      "target": 124.5,
+      "rr": 1.24,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "NVDA $150 (+0.8% fool.com 11/30) stabilizing after AI de-rating but fragile; reported 11/17, next ~2027 Q1 outside window \u2014 two-way 1/1",
+      "atr": 15.35,
+      "close": 150.49,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0309
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 650.99,
+      "stop": 688.75,
+      "target": 606.23,
+      "rr": 1.19,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq recovered +4.1% off AI de-rating but still fragile; no open QQQ position \u2014 two-way 1/1",
+      "atr": 23.32,
+      "close": 650.99,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0092
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 165.56,
+      "stop": 170.72,
+      "target": 155.7,
+      "rr": 1.91,
+      "tier": "shadow",
+      "theme": "cyclicals",
+      "regime_why": "ISM Mfg PMI 55.5 (Expansion >50, TradingEconomics 11/30) supports cyclicals, but DXY 104.3 (2026 high) and 10Y 4.93% cap domestic demand \u2014 two-way 1/1",
+      "atr": 4.02,
+      "close": 165.56,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.026
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "short",
+      "score": 3,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 254.12,
+      "stop": 274.0,
+      "target": 229.36,
+      "rr": 1.25,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 10.83,
+      "close": 254.12,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0126
+      },
+      "earnings_unverified": false
+    }
+  ]
+}
