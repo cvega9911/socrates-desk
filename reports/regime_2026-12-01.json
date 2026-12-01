@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-01",
+  "themes": {
+    "broad": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 500 7,344.73 (+47.24, +0.65%) Nov 30 close (WSJ/fool.com 11/30) capping worst-November with AI reigniting on Anthropic; two-way regime, V-recovery not confirmed as new uptrend"
+    },
+    "tech": {
+      "long": 1,
+      "short": 1,
+      "why": "AI trade reigniting on Anthropic news (fool.com 11/30) but Q4 rotation INTO defensives still dominates per stansberry research; big-tech earnings late Jan/early Feb 2027, no catalyst this week — two-way 1/1"
+    },
+    "energy": {
+      "long": 1,
+      "short": 1,
+      "why": "Brent $93.27 Dec 1 (+3.13% day, -10.98% month, TradingEconomics 12/01); Middle East tension persists (Strait of Hormuz) but supply-glut fears cap; intraday pullback from $95.58 high — two-way 1/1 (regime shifted from 11/30's 2/0)"
+    },
+    "financials": {
+      "long": 1,
+      "short": 0,
+      "why": "FOMC Dec 8-9 still ~95-99% priced for 25bp HIKE (per Dec 11/30 FedWatch); NIM supportive; 10Y pullback from 4.93 to ~4.3 softens slightly — mild long 1/0"
+    },
+    "defensive": {
+      "long": 2,
+      "short": 0,
+      "why": "Confirmed 'Great Rotation of 2026' (stansberryresearch.com) — healthcare and staples outperforming tech; S&P 500 healthcare ratio at strongest since Apr 2025 — defensive regime strongly supportive 2/0"
+    },
+    "cyclicals": {
+      "long": 1,
+      "short": 1,
+      "why": "ISM Mfg PMI 55.5 expansion supports cyclicals but DXY 104.18 (TradingEconomics 12/01) near 2026 high + 10Y ~4.3% cap domestic demand — two-way 1/1"
+    },
+    "bonds": {
+      "long": 1,
+      "short": 1,
+      "why": "10-year yield pulled back from 4.93% (11/30) to ~4.3% (Polymarket '4.3%' leading outcome 12/01; Schwab range band 4-4.5%); regime softens from 11/30's 0/2 short to two-way whipsaw — 1/1"
+    },
+    "metals": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,661.24 (+0.94% day) but -7.24% month and -12.95% YTD vs 5,608 Jan 2026 ATH (TradingEconomics 12/01 08:21 ET); DXY high + dovish yield pullback whipsaws gold — two-way 1/1"
+    },
+    "dollar": {
+      "long": 1,
+      "short": 1,
+      "why": "DXY premarket 104.18 (-0.21% from 104.39, TradingEconomics/MarketWatch 12/01 07:41 ET) — still near 2026 high 104.59 but pulling back on 10Y softening — two-way 1/1 (regime shifted from 11/30's 2/0)"
+    }
+  },
+  "symbols": {
+    "UUP": {
+      "long": 1,
+      "short": 1,
+      "why": "DXY premarket 104.18 (TradingEconomics 12/01) off 2026 high 104.59 on 10Y pullback; still structurally elevated — two-way 1/1"
+    },
+    "GLD": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,661 (+0.94%) but -7.24% month and DXY high — whipsaw 1/1"
+    },
+    "SLV": {
+      "long": 1,
+      "short": 1,
+      "why": "Silver $44.22 (+2.90% day, -12.70% month, TradingEconomics 12/01) whipsaw — two-way 1/1"
+    },
+    "XLE": {
+      "long": 1,
+      "short": 1,
+      "why": "Brent $93.27 intraday +3.13% but -10.98% month; Middle East tension vs supply-glut fears — two-way 1/1"
+    },
+    "XOM": {
+      "long": 1,
+      "short": 1,
+      "why": "Same oil backdrop as XLE; XOM reported 10/30, next ~late Jan 2027 outside window — two-way 1/1"
+    },
+    "TLT": {
+      "long": 1,
+      "short": 1,
+      "why": "10Y pulled back to ~4.3% from 4.93%; TLT regime shifts from 11/30 short to two-way on yield pullback — 1/1"
+    },
+    "IEF": {
+      "long": 1,
+      "short": 1,
+      "why": "Same as TLT; 10Y pullback softens bond downside — 1/1"
+    },
+    "NVDA": {
+      "long": 1,
+      "short": 1,
+      "why": "NVDA trending on Yahoo but not reporting this week; AI trade reigniting on Anthropic news but Q4 rotation out of tech — two-way 1/1"
+    },
+    "SPY": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 500 7,344.73 (+0.65%) Nov 30 (WSJ/fool.com 11/30) — V-recovery off worst-November with AI reigniting; two-way tape 1/1"
+    },
+    "QQQ": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq capped volatile month on AI news; rotation pressure vs tech momentum — two-way 1/1"
+    }
+  },
+  "exclude": {
+    "AVGO": "earnings 2026-12-09 after close (nasdaq.com / investors.broadcom.com, checked 2026-12-01)"
+  },
+  "catalysts": [
+    "MARKET STATUS: Tuesday Dec 1, 2026 — regular full session 9:30 a.m.–4:00 p.m. ET. No holiday; normal hours.",
+    "NO TIER-1 MACRO RELEASE TODAY. Next: NFP (BLS schedule Dec 1, 2026 — Employment Situation likely Dec 5), CPI Nov print Dec 10 08:30 ET (bls.gov schedule of CPI releases), PPI Nov Dec 10 08:30 ET, FOMC two-day meeting Dec 8-9 with decision/presser (federalreserve.gov FOMC calendar, 2026 FOMC meetings released Nov 18, 2026). No event-lock for DECISION today.",
+    "ENERGY: Brent $93.27 on Dec 1 (+3.13% day, -10.98% month, TradingEconomics 12/01 08:21 ET) on Middle East tension (Strait of Hormuz) vs supply-glut fears; OPEC+ no cut announced Nov 29. XLE regime shifted from 11/30 2/0 to 1/1 two-way on intraday pullback.",
+    "BONDS: 10-year yield pulled back from 4.93% (CNBC 11/30) to ~4.3% (Polymarket '4.3%' leading outcome 12/01; Schwab range band 4-4.5% near-term). Regime shifts from 11/30's 0/2 (strong short) to two-way 1/1 — TLT/IEF longs less pressured on Dec 1 than 11/30.",
+    "DOLLAR: DXY premarket 104.18 (TradingEconomics 12/01 07:41 ET) off 2026 high 104.59 on 10Y pullback; regime shifts from 11/30's 2/0 long to two-way 1/1. UUP long still has structural support but momentum softened.",
+    "GOLD/METALS: Gold $3,661 (+0.94% day, -7.24% month, TradingEconomics 12/01 08:21 ET) but DXY high and dovish yield pullback whipsaws; silver $44.22 (+2.90% day, -12.70% month). Two-way whipsaw regime.",
+    "EQUITIES: S&P 500 7,344.73 (+0.65%, +47.24) Nov 30 close (WSJ 11/30) — V-recovery off worst November with AI trade reigniting on Anthropic news. Open SPY short (if still live) on recovering tape — monitor.",
+    "DEFENSIVE ROTATION CONFIRMED: 'Great Rotation of 2026' (stansberryresearch.com) — S&P 500 healthcare/staples ratio at strongest level since Apr 2025; Q4 rotation from tech out into defensives. Defensive theme 2/0 long."
+  ]
+}
