@@ -1,0 +1,8 @@
+{
+ "symbol": "XLP",
+ "p_target": 0.33,
+ "thesis": "XLP LONG on a 9/10 score (trend 2, rs 2, regime 2, rr 2, mom 1, vol 0): consumer staples is the defensive leg of the confirmed 'Great Rotation of 2026' (stansberryresearch.com, S&P healthcare/staples ratio strongest since Apr 2025), with a clean 2.08 R:R to a 20/60-day level and relative strength vs SPY maxed.",
+ "invalidation": "A close below the 10-day swing stop 89.24 fails the trend leg and voids the defensive-rotation thesis for staples.",
+ "dissent": "Fails if XLP closes below 90.62 entry before the 93.48 target as the defensive bid rolls and capital rotates back into tech/semis, proving the rotation was a single-tape artifact rather than a persistent de-rating.",
+ "earnings_checked": false
+}
