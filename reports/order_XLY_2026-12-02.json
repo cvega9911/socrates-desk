@@ -1,0 +1,8 @@
+{
+  "symbol": "XLY",
+  "p_target": 0.33,
+  "thesis": "Consumer long on a 9/10 score: trend 2/2, RS 2/2 vs SPY, 5-day momentum 1/1, R:R 2.0 at entry 121.64 / stop 116.07 / target 132.78; held at the 2R base rate because the consumer regime is only two-way 1/1 (TSLA +3.4%, AMZN +1.8% Dec 1, but the hawkish FOMC caps the tape).",
+  "invalidation": "Proves wrong on a daily close below the 116.07 stop as consumer momentum stalls and the 5.06% 10Y / Dec FOMC cap bites into risk appetite.",
+  "dissent": "Fails if XLY's relative strength versus SPY breaks (XLY under SPY on 10-day momentum) and it closes under 116.07 as the rate cap dominates.",
+  "earnings_checked": false
+}

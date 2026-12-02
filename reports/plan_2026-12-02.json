@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-02",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 103840.17,
+  "spy_ret20": -0.0174,
+  "regime_file": "reports/regime_2026-12-02.json",
+  "regime_sha": "23b7f83222012623",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-16",
+  "exclusions": {
+    "AVGO": "earnings 2026-12-09 after close (nasdaq.com / investors.broadcom.com / cmelitegroup, checked 2026-12-02)"
+  },
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "trading_days_since_last_AB": 1,
+  "run": "decision",
+  "day_pnl_pct": 0.0021,
+  "halted": false,
+  "open_positions": 2,
+  "open_risk_dollars": 823.68,
+  "plan": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 29.95,
+      "stop": 29.7,
+      "target": 30.46,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 104.72-104.74 near 2026 high (Yahoo DX-Y + TradingEconomics 12/02) with 10Y 5.06% and Dec FOMC HIKE \u2014 upgrade to 2/0 long",
+      "atr": 0.13,
+      "close": 29.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0044
+      },
+      "quota": false,
+      "shares": 693,
+      "risk_dollars": 173.25,
+      "action": "planned",
+      "block_reason": null,
+      "risk_pct": 0.005,
+      "equity_at_plan": 103840.17
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 44.44,
+      "stop": 43.37,
+      "target": 46.58,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "'Great Rotation of 2026' confirmed \u2014 healthcare/staples outperforming tech (ValuEngine 12/01: XLU strong 30d); XLU leads the Top 5 three briefings running \u2014 defensive regime 2/0 long",
+      "atr": 0.54,
+      "close": 43.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0132
+      },
+      "quota": false,
+      "shares": 467,
+      "risk_dollars": 499.69,
+      "action": "planned",
+      "block_reason": null,
+      "risk_pct": 0.005,
+      "equity_at_plan": 103840.17
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 121.64,
+      "stop": 116.07,
+      "target": 132.78,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "TSLA +3.4% and AMZN +1.8% Dec 1 (fool 12/01); consumer-discretionary momentum on the recovery but hawkish FOMC caps \u2014 two-way 1/1",
+      "atr": 2.78,
+      "close": 121.41,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0383
+      },
+      "quota": false,
+      "shares": 93,
+      "risk_dollars": 518.01,
+      "action": "planned",
+      "block_reason": null,
+      "risk_pct": 0.005,
+      "equity_at_plan": 103840.17
+    }
+  ],
+  "blocked": [
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 472.35,
+      "stop": 504.55,
+      "target": 407.95,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq 3rd consecutive up day on AI rebound (NVDA/AMD/Anthropic, fool 12/01) but Q4 rotation INTO defensives persists and hawkish Dec FOMC (94% Hike) weighs on multiples \u2014 two-way 1/1",
+      "atr": 16.1,
+      "close": 475.46,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0346
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 263.47,
+      "stop": 242.36,
+      "target": 305.7,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "TSLA +3.4% and AMZN +1.8% Dec 1 (fool 12/01); consumer-discretionary momentum on the recovery but hawkish FOMC caps \u2014 two-way 1/1",
+      "atr": 10.56,
+      "close": 262.48,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0278
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 79.85,
+      "stop": 81.56,
+      "target": 76.43,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.06% near 10/07 high band + FOMC HIKE Dec 8-9 (TradingEconomics 12/02, Kalshi) \u2014 bonds short 0/2, flips TLT long in book to wrong side",
+      "atr": 0.85,
+      "close": 79.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0222
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 351.11,
+      "stop": 340.56,
+      "target": 372.21,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq 3rd consecutive up day on AI rebound (NVDA/AMD/Anthropic, fool 12/01) but Q4 rotation INTO defensives persists and hawkish Dec FOMC (94% Hike) weighs on multiples \u2014 two-way 1/1",
+      "atr": 7.45,
+      "close": 351.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.006
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 423.11,
+      "stop": 383.46,
+      "target": 502.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "TSLA +3.4% and AMZN +1.8% Dec 1 (fool 12/01); consumer-discretionary momentum on the recovery but hawkish FOMC caps \u2014 two-way 1/1",
+      "atr": 19.82,
+      "close": 424.46,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1012
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 275.83,
+      "stop": 281.6,
+      "target": 258.51,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "broad",
+      "regime_why": "S&P 500 7,404.20 (+0.80% day, Yahoo 12/01) capping a 3-day recovery off the worst week; Nasdaq 24,800.05 (+1.31%, 3rd straight advance). BUT FOMC Dec 8-9 ~94% odds of 25bp HIKE (Kalshi 12/02) + 10Y 5.06% cap the rally \u2014 tape 'rebound losing momentum' (marketsday 12/01) \u2014 two-way 1/1",
+      "atr": 5.77,
+      "close": 275.52,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0368
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 51.74,
+      "stop": 52.78,
+      "target": 48.61,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "cyclicals",
+      "regime_why": "ISM Mfg still expansion but DXY ~104.7 near 2026 high (Yahoo DX-Y 12/01) + 10Y 5.06% cap domestic demand \u2014 two-way 1/1",
+      "atr": 1.04,
+      "close": 51.7,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0361
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}

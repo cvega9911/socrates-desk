@@ -1,0 +1,8 @@
+{
+  "symbol": "UUP",
+  "p_target": 0.43,
+  "thesis": "Dollar long on a 10/10 score and a 2/0 regime: UUP at 2026 highs (DXY 104.74, TradingEconomics 12/02) with the 10Y at 5.06% and ~94% odds of a Dec 8-9 FOMC 25bp hike to 4.00-4.25% (Kalshi 12/02); trend 2/2, RS 2/2, R:R 2.0 at entry 29.95 / stop 29.70 / target 30.46.",
+  "invalidation": "Proves wrong on a daily close below the 29.70 stop (below the 10-day swing low) as DXY rolls over off 104+ and the 10Y breaks back under 4.90%.",
+  "dissent": "Fails if DXY breaks below 103.50 within two sessions on a hawkish surprise reverse or a risk-off equity bid into the dollar, taking UUP under 29.70 despite the regime.",
+  "earnings_checked": false
+}

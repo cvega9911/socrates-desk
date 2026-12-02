@@ -1,0 +1,8 @@
+{
+  "symbol": "XLU",
+  "p_target": 0.36,
+  "thesis": "Defensive-rotation long on a 9/10 score and a 2/0 defensive regime: 'Great Rotation of 2026' confirmed (ValuEngine 12/01) with healthcare/staples leading the Top 5 three briefings running; trend 2/2, RS 2/2, R:R 2.0 at entry 44.44 / stop 43.37 / target 46.58.",
+  "invalidation": "Proves wrong on a daily close below the 43.37 stop as the rotation reverses and money flows back into tech/growth off the Nasdaq's 3-day advance.",
+  "dissent": "Fails if the rotation is exhausted and XLU closes under 43.37 within 5 sessions as QQQ regains positive relative strength over XLU on 10-day momentum.",
+  "earnings_checked": false
+}
