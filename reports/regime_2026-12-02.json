@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-02",
+  "themes": {
+    "broad": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 500 7,404.20 (+0.80% day, Yahoo 12/01) capping a 3-day recovery off the worst week; Nasdaq 24,800.05 (+1.31%, 3rd straight advance). BUT FOMC Dec 8-9 ~94% odds of 25bp HIKE (Kalshi 12/02) + 10Y 5.06% cap the rally — tape 'rebound losing momentum' (marketsday 12/01) — two-way 1/1"
+    },
+    "tech": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq 3rd consecutive up day on AI rebound (NVDA/AMD/Anthropic, fool 12/01) but Q4 rotation INTO defensives persists and hawkish Dec FOMC (94% Hike) weighs on multiples — two-way 1/1"
+    },
+    "consumer": {
+      "long": 1,
+      "short": 1,
+      "why": "TSLA +3.4% and AMZN +1.8% Dec 1 (fool 12/01); consumer-discretionary momentum on the recovery but hawkish FOMC caps — two-way 1/1"
+    },
+    "energy": {
+      "long": 1,
+      "short": 1,
+      "why": "Brent ~$92.20 Forbes 12/01 (+1.80% 24h, +51.51% YTD) but -4.97% 7d / -17.69% 30d (commoditypriceapi 12/02); high absolute level supports long, 7d/30d decline supports short — two-way 1/1"
+    },
+    "financials": {
+      "long": 2,
+      "short": 0,
+      "why": "FOMC Dec 8-9 ~94% odds of 25bp HIKE to 4.00-4.25% (Kalshi 12/02; all 93 economists in Reuters 11/30-12/02 poll) — net interest margin supportive; XLF +1.15% 5d (ValuEngine 12/01); JPM next earnings Jan 14, outside window — directional long 2/0"
+    },
+    "defensive": {
+      "long": 2,
+      "short": 0,
+      "why": "'Great Rotation of 2026' confirmed — healthcare/staples outperforming tech (ValuEngine 12/01: XLU strong 30d); XLU leads the Top 5 three briefings running — defensive regime 2/0 long"
+    },
+    "cyclicals": {
+      "long": 1,
+      "short": 1,
+      "why": "ISM Mfg still expansion but DXY ~104.7 near 2026 high (Yahoo DX-Y 12/01) + 10Y 5.06% cap domestic demand — two-way 1/1"
+    },
+    "bonds": {
+      "long": 0,
+      "short": 2,
+      "why": "10-year 5.06% on Dec 2 (TradingEconomics 12/02), up off the ~4.3% Polymarket artifact of 12/01 and near 10/07/2026 high band; FOMC HIKE Dec 8-9 (94%) = bonds bearish — strong short 0/2, flips TLT/IEF longs to wrong side"
+    },
+    "metals": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,666.34 Dec 2 +1.63% (TradingEconomics 12/02) but -6.75% month and at 2026 lows on Fed-hike bets; silver whipsaw — intraday rebound vs structural bearish — two-way 1/1"
+    },
+    "dollar": {
+      "long": 2,
+      "short": 0,
+      "why": "DXY 104.72 Dec 1 close / 104.74 Dec 2 (Yahoo DX-Y, TradingEconomics 12/02) near 2026 high + 10Y 5.06% + hawkish FOMC = structurally firm — upgrade from 12/01 1/1 to directional long 2/0"
+    }
+  },
+  "symbols": {
+    "UUP": {
+      "long": 2,
+      "short": 0,
+      "why": "DXY 104.72-104.74 near 2026 high (Yahoo DX-Y + TradingEconomics 12/02) with 10Y 5.06% and Dec FOMC HIKE — upgrade to 2/0 long"
+    },
+    "GLD": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,666 Dec 2 +1.63% intraday but -6.75% month at 2026 lows on Fed bets (TradingEconomics 12/02) — whipsaw two-way 1/1"
+    },
+    "SLV": {
+      "long": 1,
+      "short": 1,
+      "why": "Silver whipsawing near $44 while gold grinds lower off 2026 highs (TradingEconomics 12/02) — two-way 1/1"
+    },
+    "XLE": {
+      "long": 1,
+      "short": 1,
+      "why": "Brent ~$92 Forbes 12/01 (+51.51% YTD) but -17.69% 30d (commoditypriceapi 12/02) — elevated level vs falling momentum, two-way 1/1"
+    },
+    "XOM": {
+      "long": 1,
+      "short": 1,
+      "why": "Same oil backdrop as XLE; XOM Q4 2026 earnings late Jan 2027 (cmelitegroup), OUTSIDE the 10-trading-day window — two-way 1/1"
+    },
+    "TLT": {
+      "long": 0,
+      "short": 2,
+      "why": "10Y 5.06% near 10/07 high band + FOMC HIKE Dec 8-9 (TradingEconomics 12/02, Kalshi) — bonds short 0/2, flips TLT long in book to wrong side"
+    },
+    "IEF": {
+      "long": 0,
+      "short": 2,
+      "why": "Same as TLT; 10Y elevated + hawkish FOMC — bonds short 0/2"
+    },
+    "NVDA": {
+      "long": 1,
+      "short": 1,
+      "why": "NVDA rebounding on AI news but Q1 2027 earnings not in window (last 11/17); hawkish FOMC caps multiples — two-way 1/1"
+    },
+    "SPY": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 7,404.20 (+0.80% 3rd recovery day, Yahoo 12/01) but FOMC HIKE + 10Y 5.06% cap upside — two-way tape 1/1"
+    },
+    "QQQ": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq 24,800.05 +1.31% 3rd straight advance on AI rebound but rotation + hawkish FOMC pressure — two-way 1/1"
+    }
+  },
+  "exclude": {
+    "AVGO": "earnings 2026-12-09 after close (nasdaq.com / investors.broadcom.com / cmelitegroup, checked 2026-12-02)"
+  },
+  "catalysts": [
+    "MARKET STATUS: Wednesday Dec 2, 2026 — regular full session 9:30 a.m.-4:00 p.m. ET. No holiday; normal hours.",
+    "NO TIER-1 MACRO RELEASE TODAY. 10:00 a.m. ET: County Employment & Wages (Q2 2026) and Monthly Metro Area Employment/Unemployment (Oct) — tier-2, not event-locked. Next tier-1: NFP (Employment Situation) Fri Dec 5 ~08:30 ET; CPI Nov + PPI Nov Wed Dec 10 ~08:30 ET (bls.gov Dec 2026 schedule). No event-lock for DECISION today.",
+    "FOMC: two-day meeting Dec 8-9; ~94% odds of 25bp HIKE to 4.00-4.25% (Kalshi); all 93 economists in the Reuters 11/30-12/02 poll predict a Dec hike, 52/93 see a further hike by end-March — hawkish regime. No decision until the 8th-9th; no event-lock this run.",
+    "BONDS: 10-year 5.06% on Dec 2, UP from the ~4.3% Polymarket artifact assumed on 12/01 (TradingEconomics 12/02) and near the 10/07/2026 high band (5.37% 52-wk high per CNBC) — bonds regime flips to strong SHORT 0/2; TLT/IEF longs in the book now on the wrong side.",
+    "DOLLAR: DXY 104.72 Dec 1 close / 104.74 Dec 2, near 2026 high (Yahoo DX-Y, TradingEconomics 12/02) with elevated 10Y + hawkish FOMC — regime upgrades from 12/01's 1/1 to directional LONG 2/0; UUP is the cleanest aligned long.",
+    "OIL: Brent ~$92.20 Forbes 12/01 (+1.80% 24h, +51.51% YTD) but -17.69% 30d (commoditypriceapi 12/02) — elevated absolute level vs falling momentum; energy stays two-way; XLE short in book is structurally against the high absolute oil.",
+    "GOLD/METALS: Gold $3,666.34 Dec 2 +1.63% (TradingEconomics 12/02) but -6.75% month and at 2026 lows on Fed-hike bets; silver whipsaw ~$44 — two-way 1/1 whipsaw.",
+    "DEFENSIVE ROTATION RECONFIRMED: 'Great Rotation of 2026' (ValuEngine 12/01) — healthcare/staples outperforming; XLU leads the Top 5 three briefings running. Defensive 2/0.",
+    "EARNINGS: AVGO reports Dec 9 after close — inside the 10-trading-day window -> EXCLUDED (carried 12/01, re-checked 12/02; nasdaq.com/investors.broadcom.com/cmelitegroup). All other universe stocks are OUTSIDE the window: JPM Jan 14 2027, AAPL Jan 28 / META Jan 27 / TSLA Jan 27 / MSFT late Jan, AMZN Feb 4, XOM/NVDA late Jan/early Feb 2027 (zacks, cmelitegroup, marketbeat, wallstreethorizon 12/02-checked)."
+  ]
+}
