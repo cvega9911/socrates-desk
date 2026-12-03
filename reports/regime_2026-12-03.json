@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-03",
+  "themes": {
+    "broad": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 500 ~7,401.26 flat (fool 12/03), Dow 51,257 +0.6% (AMGN/UNH leading), Nasdaq 24,689 -0.4% (fool 12/03) — healthcare/staples leading, tech lagging; 'Great Rotation of 2026' persists but the tape is two-way intraday — 1/1"
+    },
+    "tech": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq -0.4%, NVDA -3.0%, GOOG -2.7% on Dec 3 (fool 12/03) as capital rotates out of AI/tech INTO healthcare/value; but MSFT +0.2% and the AI-demand narrative is intact — rotation in progress, two-way 1/1"
+    },
+    "consumer": {
+      "long": 1,
+      "short": 1,
+      "why": "TSLA flat (+0.13) and AMZN flat (-0.01) Dec 3 (fool 12/03); the rotation is into staples/healthcare, not discretionary — consumer-discretionary two-way 1/1, FOMC hike caps risk appetite"
+    },
+    "energy": {
+      "long": 1,
+      "short": 1,
+      "why": "Brent $93.39 Dec 3, -2.04% on the day (TradingEconomics 12/03) but still +47.63% YoY and elevated on Middle East risk premium — high absolute level vs falling intraday momentum, two-way 1/1"
+    },
+    "financials": {
+      "long": 2,
+      "short": 0,
+      "why": "FOMC Dec 8-9 ~94% odds of a 25bp HIKE to 4.00-4.25% (Kalshi, carried 12/02) keeps net-interest-margin supportive; 10Y still elevated at 5.03% — directional long 2/0; JPM next earnings Jan 14 2027, outside the 10-trading-day window"
+    },
+    "defensive": {
+      "long": 2,
+      "short": 0,
+      "why": "'Great Rotation of 2026' reconfirmed (The Hedge 12/03) — healthcare/staples outperforming, Dow +0.6% on AMGN/UNH, gold haven bid back as yields ease; XLU/XLP continue to lead — defensive regime 2/0 long"
+    },
+    "cyclicals": {
+      "long": 1,
+      "short": 1,
+      "why": "ISM Mfg 55.4 Nov in expansion (prnewswire 12/02) but DXY 104.97 near 2026 high + 10Y 5.03% cap domestic demand — two-way 1/1"
+    },
+    "bonds": {
+      "long": 0,
+      "short": 2,
+      "why": "10-year 5.03% Dec 3 (TradingEconomics 12/03), still near the 10/07/2026 high band and FOMC HIKE priced ~94% Dec 8-9 — structural bearish; a 3-day yield DECLINE from 5.06% is the headwind, but the absolute level + Dec hike keep bonds short 0/2"
+    },
+    "metals": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,737.97-$3,764 Dec 3, +2.74% on the day (USAToday/TradingEconomics 12/03) on a haven bid as yields rolled — but -7.37% over the month and structurally at 2026 lows; silver $46.34 +4.08% day (TradingEconomics 12/03) but -11.33% month — intraday long vs structural bearish, two-way 1/1"
+    },
+    "dollar": {
+      "long": 2,
+      "short": 0,
+      "why": "DXY 104.97 Dec 3, highest since March 2025 (AdmiralMarkets 12/03), up from 104.74 Dec 2, with 10Y 5.03% and a hawkish Dec FOMC — structurally firm, directional long 2/0; UUP is the cleanest aligned expression"
+    }
+  },
+  "symbols": {
+    "UUP": {
+      "long": 2,
+      "short": 0,
+      "why": "DXY 104.97 Dec 3, highest since March 2025 (AdmiralMarkets 12/03) with 10Y 5.03% and a Dec FOMC HIKE priced ~94% — upgrade/strengthen to 2/0 long; the cleanest regime-aligned name"
+    },
+    "GLD": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,737.97 Dec 3 +2.74% intraday haven rebound on the 3-day yield rollover (USAToday/TradingEconomics 12/03), but -7.37% over the month and structurally at 2026 lows — whipsaw two-way 1/1"
+    },
+    "SLV": {
+      "long": 1,
+      "short": 1,
+      "why": "Silver $46.34 Dec 3 +4.08% on the day (TradingEconomics 12/03) but -11.33% over the month — intraday long vs structural bearish, two-way 1/1"
+    },
+    "XLE": {
+      "long": 1,
+      "short": 1,
+      "why": "Brent $93.39 Dec 3 -2.04% on the day (TradingEconomics 12/03) but +47.63% YoY and elevated on Middle East premium — elevated level vs falling momentum, two-way 1/1"
+    },
+    "XOM": {
+      "long": 1,
+      "short": 1,
+      "why": "Same oil backdrop as XLE; XOM Q4 2026 earnings late Jan 2027, OUTSIDE the 10-trading-day window (zacks/marketbeat 12/02-checked) — two-way 1/1"
+    },
+    "TLT": {
+      "long": 0,
+      "short": 2,
+      "why": "10Y 5.03% Dec 3 near the 10/07 high band + FOMC HIKE Dec 8-9 priced ~94% (TradingEconomics/Kalshi) — bonds short 0/2; a 3-day yield decline is the headwind but the absolute level keeps TLT on the wrong side of a long"
+    },
+    "IEF": {
+      "long": 0,
+      "short": 2,
+      "why": "Same as TLT; 10Y 5.03% + hawkish FOMC — bonds short 0/2, flips a TLT/IEF long to the wrong side"
+    },
+    "NVDA": {
+      "long": 1,
+      "short": 1,
+      "why": "NVDA -3.0% Dec 3 as capital rotates out of AI (fool 12/03), but the AI-demand narrative is intact and Q1 2027 earnings are outside the window — two-way 1/1"
+    },
+    "SPY": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 500 ~7,401.26 flat Dec 3 (fool 12/03) with the 10Y easing and a Dec FOMC HIKE capping upside — two-way tape 1/1"
+    },
+    "QQQ": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq 24,689 -0.4% Dec 3 (fool 12/03), tech lagging as the rotation runs, but the AI-demand narrative intact — two-way 1/1"
+    }
+  },
+  "exclude": {
+    "AVGO": "earnings 2026-12-09 after close (nasdaq.com / investors.broadcom.com / cmelitegroup, re-checked 2026-12-03)"
+  },
+  "catalysts": [
+    "MARKET STATUS: Thursday Dec 3, 2026 — regular full session 9:30 a.m.-4:00 p.m. ET. No holiday; normal hours.",
+    "NO TIER-1 MACRO RELEASE TODAY. 10:00 a.m. ET: ISM Services PMI November (forecast ~54.5-54.6, ismworld.org/Google) — tier-2, NOT event-locked. No event-lock for DECISION today.",
+    "CORRECTION: NFP / Employment Situation (Nov) is FRIDAY DEC 4 08:30 ET (bls.gov 12_sched), NOT Dec 5 as the 12/02 regime stated — that is the next tier-1 event and it lands just after DECISION tomorrow; a hot print would re-hawk and pressure bonds, a soft print would lift them. No tier-1 event within 30 min of this run's DECISION window (DECISION runs 10:15 Dec 3; NFP is Dec 4 08:30).",
+    "TIER-1 AHEAD: NFP/ Employment Situation Fri Dec 4 ~08:30 ET; CPI Nov + PPI Nov + Real Earnings Thu Dec 10 ~08:30 ET (bls.gov Dec 2026 schedule). FOMC two-day meeting Dec 8-9 (federalreserve.gov) — ~94% odds of a 25bp HIKE to 4.00-4.25% (Kalshi) — hawkish regime, no decision until the 8th-9th.",
+    "REGIME SHIFT #1 (YIELDS): 10-year 5.03% Dec 3 (TradingEconomics 12/03), DOWN a THIRD STRAIGHT session from 5.06% Dec 2 and 5.22% earlier — a genuine yield rollover. Bonds stay structurally short 0/2 (level still near the 10/07 high + Dec hike priced) but the 3-day decline is the headwind to flag.",
+    "REGIME SHIFT #2 (GOLD/METALS HAVEN REBOUND): gold +2.74% to $3,737.97-$3,764 Dec 3 (USAToday/CNBC/TradingEconomics) on the yield rollover — a haven bid returned as yields fell. Structurally still -7.37% over the month at 2026 lows, so metals stay two-way 1/1, but the intraday lean is long.",
+    "DOLLAR: DXY 104.97 Dec 3, highest since March 2025 (AdmiralMarkets 12/03), up from 104.74 Dec 2 — the dollar regime strengthens to 2/0; UUP is the cleanest aligned long and the only 10/10 candidate at the last score.",
+    "OIL: Brent $93.39 Dec 3 -2.04% (TradingEconomics 12/03) but +47.63% YoY, elevated on Middle East Houthi risk premium — energy stays two-way; the XLE short in the book is structurally against the high absolute oil.",
+    "DEFENSIVE ROTATION RECONFIRMED: 'Great Rotation of 2026' (The Hedge 12/03) — healthcare/staples leading (Dow +0.6% on AMGN/UNH), tech lagging (NVDA -3.0%, GOOG -2.7%). Defensive 2/0; the rotation is the one clearly directional regime.",
+    "EARNINGS: AVGO reports Dec 9 after close — inside the 10-trading-day window -> EXCLUDED (re-checked 12/03; nasdaq.com/investors.broadcom.com/cmelitegroup). All other universe stocks are OUTSIDE the window (Dec 3 + 10 trading days ~ Dec 17): JPM Jan 14, AAPL Jan 28, META Jan 27, TSLA Jan 27, MSFT late Jan, XOM late Jan, NVDA late Jan/early Feb, AMZN Feb 4 2027 (zacks, cmelitegroup, marketbeat 12/02-checked). No new excludes needed."
+  ]
+}
