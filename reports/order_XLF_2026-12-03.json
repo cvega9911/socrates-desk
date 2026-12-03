@@ -1,0 +1,8 @@
+{
+  "symbol": "XLF",
+  "p_target": 0.33,
+  "thesis": "XLF LONG is the only net-new Tier-A filling the last open slot (book at 4/5); score 9/10 on trend 2 + relative strength 2 vs SPY + a 2/0 financials regime (Dec 8-9 FOMC HIKE priced ~94% to 4.00-4.25% supports net interest margins, 10Y 5.03% elevated) on a clean 2R bracket entry 56.29 / stop 54.42 / target 60.04.",
+  "invalidation": "XLF closes below 54.42 (the stop), or a soft Nov NFP Fri Dec 4 removes the hawkish-FOMC tilt the 2/0 regime leans on.",
+  "dissent": "fails if XLF closes below 54.42 on a soft Dec 4 NFP that kills the hawkish thesis, or if the 0-scored 5-day momentum confirms the move lacks the fuel to reach 60.04 before the stop.",
+  "earnings_checked": false
+}

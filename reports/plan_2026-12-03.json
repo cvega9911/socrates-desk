@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-03",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 104003.59,
+  "spy_ret20": -0.0205,
+  "regime_file": "reports/regime_2026-12-03.json",
+  "regime_sha": "97b8737429ba6eb3",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-17",
+  "exclusions": {
+    "AVGO": "earnings 2026-12-09 after close (nasdaq.com / investors.broadcom.com / cmelitegroup, re-checked 2026-12-03)"
+  },
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "trading_days_since_last_AB": 1,
+  "run": "decision",
+  "day_pnl_pct": 0.0009,
+  "halted": false,
+  "open_positions": 4,
+  "open_risk_dollars": 1505.59,
+  "plan": [
+    {
+      "symbol": "XLF",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 56.29,
+      "stop": 54.42,
+      "target": 60.04,
+      "rr": 2.01,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "FOMC Dec 8-9 ~94% odds of a 25bp HIKE to 4.00-4.25% (Kalshi, carried 12/02) keeps net-interest-margin supportive; 10Y still elevated at 5.03% \u2014 directional long 2/0; JPM next earnings Jan 14 2027, outside the 10-trading-day window",
+      "atr": 0.96,
+      "close": 57.21,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0196
+      },
+      "quota": false,
+      "shares": 278,
+      "risk_dollars": 519.86,
+      "action": "planned",
+      "block_reason": null,
+      "risk_pct": 0.005,
+      "equity_at_plan": 104003.59
+    }
+  ],
+  "blocked": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.04,
+      "stop": 29.81,
+      "target": 30.51,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 104.97 Dec 3, highest since March 2025 (AdmiralMarkets 12/03) with 10Y 5.03% and a Dec FOMC HIKE priced ~94% \u2014 upgrade/strengthen to 2/0 long; the cleanest regime-aligned name",
+      "atr": 0.12,
+      "close": 29.96,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0111
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 5: already have a position or order in this symbol"
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 44.75,
+      "stop": 43.61,
+      "target": 47.02,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "'Great Rotation of 2026' reconfirmed (The Hedge 12/03) \u2014 healthcare/staples outperforming, Dow +0.6% on AMGN/UNH, gold haven bid back as yields ease; XLU/XLP continue to lead \u2014 defensive regime 2/0 long",
+      "atr": 0.57,
+      "close": 44.5,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0253
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 257.24,
+      "stop": 236.58,
+      "target": 298.57,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "TSLA flat (+0.13) and AMZN flat (-0.01) Dec 3 (fool 12/03); the rotation is into staples/healthcare, not discretionary \u2014 consumer-discretionary two-way 1/1, FOMC hike caps risk appetite",
+      "atr": 10.33,
+      "close": 262.47,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0404
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 120.53,
+      "stop": 114.97,
+      "target": 131.65,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "TSLA flat (+0.13) and AMZN flat (-0.01) Dec 3 (fool 12/03); the rotation is into staples/healthcare, not discretionary \u2014 consumer-discretionary two-way 1/1, FOMC hike caps risk appetite",
+      "atr": 2.78,
+      "close": 121.36,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0309
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 91.55,
+      "stop": 89.28,
+      "target": 96.08,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "'Great Rotation of 2026' reconfirmed (The Hedge 12/03) \u2014 healthcare/staples outperforming, Dow +0.6% on AMGN/UNH, gold haven bid back as yields ease; XLU/XLP continue to lead \u2014 defensive regime 2/0 long",
+      "atr": 1.38,
+      "close": 91.67,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0023
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 509.16,
+      "stop": 517.98,
+      "target": 482.71,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "broad",
+      "regime_why": "S&P 500 ~7,401.26 flat (fool 12/03), Dow 51,257 +0.6% (AMGN/UNH leading), Nasdaq 24,689 -0.4% (fool 12/03) \u2014 healthcare/staples leading, tech lagging; 'Great Rotation of 2026' persists but the tape is two-way intraday \u2014 1/1",
+      "atr": 8.82,
+      "close": 512.61,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0258
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 82.47,
+      "stop": 86.12,
+      "target": 71.53,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "metals",
+      "regime_why": "Gold $3,737.97-$3,764 Dec 3, +2.74% on the day (USAToday/TradingEconomics 12/03) on a haven bid as yields rolled \u2014 but -7.37% over the month and structurally at 2026 lows; silver $46.34 +4.08% day (TradingEconomics 12/03) but -11.33% month \u2014 intraday long vs structural bearish, two-way 1/1",
+      "atr": 3.65,
+      "close": 79.58,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.115
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
