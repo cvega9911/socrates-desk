@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-04",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 104638.02,
+  "spy_ret20": -0.036,
+  "regime_file": "reports/regime_2026-12-04.json",
+  "regime_sha": "7fd9cb1c71e1c2a4",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-18",
+  "exclusions": {
+    "AVGO": "earnings 2026-12-09 after close (investors.broadcom.com / cmelitegroup / marketbeat, re-checked 2026-12-04)"
+  },
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "trading_days_since_last_AB": 1,
+  "run": "decision",
+  "day_pnl_pct": 0.0047,
+  "halted": false,
+  "open_positions": 5,
+  "open_risk_dollars": 2025.45,
+  "plan": [],
+  "blocked": [
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 44.73,
+      "stop": 43.58,
+      "target": 47.02,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "NFP -6K vs +90K forecast (BLS 12/04) triggers flight-to-quality; healthcare and staples bid; XLV/XLU still outperforming YTD (XLV +19.1%, XLP +16.4% vs SPY +8.4%, thetrading.tools 12/02) \u2014 defensive 2/0",
+      "atr": 0.57,
+      "close": 44.65,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0238
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 340.91,
+      "stop": 349.06,
+      "target": 316.46,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "Gold $3,749 Dec 3 -2.88% on the day (CNBC 12/03) but NFP shock triggers haven bid; intraday long vs -7%+ month, two-way 1/1",
+      "atr": 8.15,
+      "close": 342.82,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0469
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 40.88,
+      "stop": 42.77,
+      "target": 35.22,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "Silver $43.28 +8.03% Dec 3 (marketwatch) but -11%+ over the month; two-way 1/1",
+      "atr": 1.89,
+      "close": 41.53,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.1194
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 120.85,
+      "stop": 115.34,
+      "target": 131.87,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "TSLA flat, AMZN -1.4% (fool 12/04); NFP -6K raises recession fears that hit discretionary spending; but XLY only -0.49% Dec 3 (moomoo 12/04) \u2014 two-way 1/1",
+      "atr": 2.76,
+      "close": 120.77,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0279
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 93.68,
+      "stop": 90.9,
+      "target": 99.24,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "NFP -6K vs +90K forecast (BLS 12/04) triggers flight-to-quality; healthcare and staples bid; XLV/XLU still outperforming YTD (XLV +19.1%, XLP +16.4% vs SPY +8.4%, thetrading.tools 12/02) \u2014 defensive 2/0",
+      "atr": 1.39,
+      "close": 91.7,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0065
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 80.6,
+      "stop": 82.18,
+      "target": 76.43,
+      "rr": 2.64,
+      "tier": "shadow",
+      "theme": "bonds",
+      "regime_why": "NFP -6K vs +90K forecast (BLS 12/04) is a massive dovish shock driving yields lower; 10Y 5.07% (TradingEconomics 12/04) is high absolute but the NFP print reverses the hawkish narrative \u2014 TLT long 2/0 on the momentum shift",
+      "atr": 0.79,
+      "close": 79.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0288
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 56.92,
+      "stop": 57.9,
+      "target": 54.42,
+      "rr": 2.54,
+      "tier": "shadow",
+      "theme": "financials",
+      "regime_why": "NFP -6K weakens NIM/hawkish-Fed thesis (XLF -1.07% Dec 3, moomoo 12/04); but a dovish Fed pivot would support equity multiples \u2014 two-way 1/1",
+      "atr": 0.98,
+      "close": 56.6,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0016
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 161.54,
+      "stop": 156.67,
+      "target": 173.67,
+      "rr": 2.49,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "Same oil backdrop as XLE; XOM Q4 2026 earnings late Jan 2027, OUTSIDE the 10-trading-day window \u2014 two-way 1/1",
+      "atr": 3.44,
+      "close": 161.37,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0208
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
