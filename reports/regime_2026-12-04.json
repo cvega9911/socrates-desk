@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-04",
+  "themes": {
+    "broad": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 7,405.98 +0.1%, Dow 51,156 -0.2%, Nasdaq 24,773 +0.3% (fool 12/04) — two-way tape; NFP -6K vs +90K forecast (BLS 12/04) signals labor-market cooling but dovish Fed pivot hopes offset recession fears; OpenAI lackluster-growth report revived AI fears overnight — 1/1"
+    },
+    "tech": {
+      "long": 1,
+      "short": 1,
+      "why": "Chips rebounding (SMH +3%, Micron +5.8%, moomoo 12/04) but OpenAI fears hit overnight: NVDA -0.8%, MSFT -2.0%, AAPL -1.2%, AMZN -1.4% intraday (fool 12/04); two-way — chips up vs mega-cap down — 1/1"
+    },
+    "consumer": {
+      "long": 1,
+      "short": 1,
+      "why": "TSLA flat, AMZN -1.4% (fool 12/04); NFP -6K raises recession fears that hit discretionary spending; but XLY only -0.49% Dec 3 (moomoo 12/04) — two-way 1/1"
+    },
+    "energy": {
+      "long": 1,
+      "short": 1,
+      "why": "WTI $82.78 Dec 4 -1.88% on the day, -8.56% over the month (TradingEconomics 12/04); XLE -1.27% Dec 3 (moomoo 12/04); still +42% YTD but fading fast — intraday short vs structural long, two-way 1/1"
+    },
+    "financials": {
+      "long": 1,
+      "short": 1,
+      "why": "NFP -6K weakens NIM/hawkish-Fed thesis (XLF -1.07% Dec 3, moomoo 12/04); but a dovish Fed pivot would support equity multiples — two-way 1/1"
+    },
+    "defensive": {
+      "long": 2,
+      "short": 0,
+      "why": "NFP -6K vs +90K forecast (BLS 12/04) triggers flight-to-quality; healthcare and staples bid; XLV/XLU still outperforming YTD (XLV +19.1%, XLP +16.4% vs SPY +8.4%, thetrading.tools 12/02) — defensive 2/0"
+    },
+    "cyclicals": {
+      "long": 0,
+      "short": 2,
+      "why": "NFP -6K vs +90K forecast is a direct demand shock (BLS 12/04); September revised from +60K to +3K, October from +165K to +144K — labor market is cooling fast; ISM Mfg New Orders 61.9 is the bright spot (most since Dec 2021, moomoo 12/04) but the NFP shock dominates — cyclicals 0/2"
+    },
+    "bonds": {
+      "long": 2,
+      "short": 0,
+      "why": "NFP -6K vs +90K forecast is a massive dovish shock (BLS 12/04) that should drive yields lower; 10Y 5.07% Dec 4 (TradingEconomics 12/04) is still high absolute but the NFP print reverses the hawkish FOMC-hike narrative; TLT/IEF long 2/0 on the momentum shift"
+    },
+    "metals": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,749 Dec 3 then -2.88% to $3,662 on the day (CNBC 12/03); NFP shock should trigger haven bid but the month is weak (-7%+ over the month); silver $43.28 +8.03% on Dec 3 (marketwatch) — intraday haven long vs structural bearish, two-way 1/1"
+    },
+    "dollar": {
+      "long": 0,
+      "short": 2,
+      "why": "DXY 105.21 Dec 4, +0.16%, fresh 21-month high pre-NFP (investing.com/TMGM 12/04); but NFP -6K vs +90K forecast is a massive USD-negative print — the trend is reversing, dollar short 0/2 on the NFP shock"
+    }
+  },
+  "symbols": {
+    "UUP": {
+      "long": 0,
+      "short": 2,
+      "why": "DXY 105.21 at 21-month high pre-NFP (investing.com 12/04) but NFP -6K vs +90K forecast (BLS 12/04) is a massive USD-negative shock — UUP short 0/2 on the momentum shift"
+    },
+    "GLD": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,749 Dec 3 -2.88% on the day (CNBC 12/03) but NFP shock triggers haven bid; intraday long vs -7%+ month, two-way 1/1"
+    },
+    "SLV": {
+      "long": 1,
+      "short": 1,
+      "why": "Silver $43.28 +8.03% Dec 3 (marketwatch) but -11%+ over the month; two-way 1/1"
+    },
+    "XLE": {
+      "long": 1,
+      "short": 1,
+      "why": "WTI $82.78 -1.88% Dec 4, -8.56% over the month (TradingEconomics 12/04); XLE -1.27% Dec 3 but +42% YTD — intraday short vs structural long, two-way 1/1"
+    },
+    "XOM": {
+      "long": 1,
+      "short": 1,
+      "why": "Same oil backdrop as XLE; XOM Q4 2026 earnings late Jan 2027, OUTSIDE the 10-trading-day window — two-way 1/1"
+    },
+    "TLT": {
+      "long": 2,
+      "short": 0,
+      "why": "NFP -6K vs +90K forecast (BLS 12/04) is a massive dovish shock driving yields lower; 10Y 5.07% (TradingEconomics 12/04) is high absolute but the NFP print reverses the hawkish narrative — TLT long 2/0 on the momentum shift"
+    },
+    "IEF": {
+      "long": 2,
+      "short": 0,
+      "why": "Same as TLT; NFP shock + 10Y 5.07% (TradingEconomics 12/04) — bonds long 2/0 on the dovish pivot momentum"
+    },
+    "NVDA": {
+      "long": 1,
+      "short": 1,
+      "why": "NVDA -0.8% intraday Dec 4 (fool 12/04) but chips rebounding (SMH +3%, Micron +5.8%); OpenAI fears vs chip-demand narrative — two-way 1/1"
+    },
+    "SPY": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 7,405.98 +0.1% Dec 4 (fool 12/04); NFP shock creates two-way tension between recession fears and dovish Fed pivot — 1/1"
+    },
+    "QQQ": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq 24,773 +0.3% Dec 4 (fool 12/04) but OpenAI fears hit overnight; chip rebound vs mega-cap weakness — two-way 1/1"
+    }
+  },
+  "exclude": {
+    "AVGO": "earnings 2026-12-09 after close (investors.broadcom.com / cmelitegroup / marketbeat, re-checked 2026-12-04)"
+  },
+  "catalysts": [
+    "MARKET STATUS: Friday Dec 4, 2026 — regular full session 9:30 a.m.-4:00 p.m. ET. No holiday; normal hours.",
+    "TIER-1 EVENT JUST PRINTED: NFP/Employment Situation (Nov) 8:30 a.m. ET — NFP -6,000 vs +90,000-92,000 forecast (BLS 12/04). Unemployment 4.0% (from 4.1%). Massive miss. September revised from +60K to +3K, October from +165K to +144K. This is the dominant regime driver today — dovish shock, labor market cooling fast. Already priced into the open by 8:30, so DECISION at 10:15 is well past the event.",
+    "NO TIER-1 MACRO RELEASES REMAINING TODAY. Next tier-1: FOMC Dec 8-9 (federalreserve.gov) — ~94% odds of a 25bp HIKE were the pre-NFP regime, but the NFP -6K shock may flip that to a HOLD or even a CUT signal. CPI Nov + PPI Nov + Real Earnings Thu Dec 10 ~08:30 ET (bls.gov Dec 2026 schedule).",
+    "REGIME SHIFT #1 (NFP SHOCK): NFP -6K vs +90K forecast (BLS 12/04) is the biggest move of the week. This flips the bond/dollar regime: bonds long 2/0 (yields should fall on the dovish surprise), dollar short 0/2 (USD weakens on weak labor data), cyclicals 0/2 (recession fears). This is a structural regime change from yesterday's 'hawkish FOMC hike' narrative.",
+    "REGIME SHIFT #2 (DEFENSIVE BID): NFP shock triggers flight-to-quality. Defensive 2/0 — healthcare/staples bid. XLV +19.1% YTD, XLP +16.4% YTD vs SPY +8.4% (thetrading.tools 12/02).",
+    "REGIME SHIFT #3 (TECH TWO-WAY): OpenAI report of lackluster growth revived AI fears overnight (CNBC 12/04). Nasdaq futures plunged 1.4% pre-open. But chips rebounding intraday (SMH +3%, Micron +5.8%). Tech stays two-way 1/1.",
+    "DOLLAR: DXY 105.21 Dec 4, fresh 21-month high pre-NFP (TMGM 12/04). But NFP -6K is a massive USD-negative print — the trend is reversing. Dollar short 0/2.",
+    "OIL: WTI $82.78 Dec 4 -1.88% on the day, -8.56% over the month (TradingEconomics 12/04). Energy still +42% YTD but fading fast. XLE two-way 1/1.",
+    "GOLD/METALS: Gold $3,749 Dec 3 -2.88% on the day (CNBC 12/03); NFP shock should trigger haven bid but the month is weak (-7%+). Silver $43.28 +8.03% Dec 3 (marketwatch). Metals two-way 1/1.",
+    "SECTOR ROTATION: 'Great Rotation of 2026' continues — energy leads YTD (+42%) but is fading; defensive (XLV +19%, XLP +16%) and materials (XLB +17%) are the leaders. XLF -1.07% Dec 3 (moomoo 12/04) as NIM thesis weakens on the NFP shock. ISM Mfg New Orders 61.9, most since Dec 2021 (moomoo 12/04) — a bright spot in manufacturing.",
+    "EARNINGS: AVGO reports Dec 9 after close — inside the 10-trading-day window -> EXCLUDED (investors.broadcom.com/cmelitegroup/marketbeat, re-checked 12/04). All other universe stocks are OUTSIDE the window (Dec 4 + 10 trading days ~ Dec 17): JPM Jan 14 2027, AAPL Jan 28 2027, META Jan 27 2027, TSLA late Jan 2027, MSFT late Jan 2027, XOM late Jan 2027, NVDA late Jan/early Feb 2027, AMZN Feb 4 2027 (wallstreethorizon/cmelitegroup/marketchameleon, 12/04-checked). No new excludes needed."
+  ]
+}
