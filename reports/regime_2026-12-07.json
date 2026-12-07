@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-07",
+  "themes": {
+    "broad": {
+      "long": 1,
+      "short": 1,
+      "why": "Friday Dec 5 close S&P 7,297.07 -1.47%, ~6% below the Oct 6 record of 7,818.93 and in correction territory; Nasdaq -2.4% on an 'AI Selloff Meets Fed Hike' (easternherald/investopedia/nasdaq.com 12/07). Two-way: the tape is in a risk-off drift into the FOMC, but December is the S&P's most historically positive month (nasdaq.com 12/07) — 1/1"
+    },
+    "tech": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq -2.4% Friday as NVDA led the chip sell-off and TSLA plunged on AI jitters (investopedia/nasdaq.com 12/07); two-way between an oversold single-day bounce and a continuation into a 97%-hike FOMC. AVGO excluded (earnings Dec 9, inside window) — 1/1"
+    },
+    "consumer": {
+      "long": 1,
+      "short": 1,
+      "why": "TSLA plunged Friday (investopedia 12/07) and the consumer tape is weak, but XLY remained a held long and the rotation is into staples/discretionary defensively; two-way — 1/1"
+    },
+    "energy": {
+      "long": 1,
+      "short": 1,
+      "why": "WTI $83.27 Dec 7 (TradingEconomics/BusinessInsider 12/07), up only ~0.1% on the day but -3.75% over the month and the 2026 rotation has been OUT of energy; still +39% YoY (macrotrends 12/07) — intraday flat vs structural fade, two-way 1/1"
+    },
+    "financials": {
+      "long": 2,
+      "short": 0,
+      "why": "Dec 8-9 FOMC HIKE priced ~97% (CME FedWatch 96.9%, Kalshi 97%) to 4.25-4.50% (tradingeconomics/Kalshi 12/07) supports net interest margins; the dominant regime for financials and consistent with the XLF 9/10 long. Caveat: Friday's broad selloff caps the leg — long 2/0"
+    },
+    "defensive": {
+      "long": 2,
+      "short": 0,
+      "why": "'Great Rotation of 2026' (healthcare/staples leading the year) is reinforced by Friday's risk-off selloff (flight to quality); XLV/XLU/XLP are the confirmed rotation and all three held/just filled. The regime's strongest theme — defensive 2/0"
+    },
+    "cyclicals": {
+      "long": 0,
+      "short": 1,
+      "why": "Friday's risk-off selloff plus the 5.02% 10Y (TradingEconomics 12/07) cap cyclicals; short-biased, but ISM Mfg New Orders a bright spot keeps it off a clean 0/2 — 0/1"
+    },
+    "bonds": {
+      "long": 0,
+      "short": 2,
+      "why": "REGIME SHIFT vs 12/04: 10Y 5.02% Dec 7 (TradingEconomics; CNBC prev close 5.022%) is at a multi-year high and the Dec 8-9 FOMC HIKE is priced ~97%, which pushes yields up and bonds down; the 12/04 NFP-dovish leg is overwritten by the hawkish FOMC. TLT/IEF both stopped out 12/01 (-1.0R each) — bonds short 0/2"
+    },
+    "metals": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,757 Dec 7 -0.89% (BusinessInsider) but still elevated at ~$3,750; silver $45.10 -2.47% (weak). Two-way — intraday flat vs silver's month-weak leg — 1/1"
+    },
+    "dollar": {
+      "long": 2,
+      "short": 0,
+      "why": "REGIME SHIFT vs 12/04: DXY ~104.9 (WSJ 12/07) held its 105.21-25 multi-month high through Friday and did NOT roll over after the NFP; the Dec FOMC HIKE (~97% to 4.25%) further supports USD. The 12/04 'dollar short' read is reversed — UUP long 2/0"
+    }
+  },
+  "symbols": {
+    "UUP": {
+      "long": 2,
+      "short": 0,
+      "why": "DXY ~104.9 (WSJ 12/07) at a multi-month high that held through the NFP, with the Dec FOMC HIKE priced ~97% (CME FedWatch 12/07) — UUP long 2/0 (held 10/10)"
+    },
+    "GLD": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold $3,757 Dec 7 -0.89% (BusinessInsider 12/07) but still elevated near $3,750; two-way — 1/1"
+    },
+    "SLV": {
+      "long": 1,
+      "short": 1,
+      "why": "Silver $45.10 Dec 7 -2.47% (BusinessInsider 12/07), the weak leg of metals; two-way — 1/1"
+    },
+    "XLE": {
+      "long": 1,
+      "short": 1,
+      "why": "WTI $83.27 Dec 7, flat on the day but -3.75% over the month and fading as the 2026 rotation has left energy; +39% YoY (macrotrends 12/07) — two-way 1/1"
+    },
+    "XOM": {
+      "long": 1,
+      "short": 1,
+      "why": "Same WTI backdrop as XLE; XOM Q4 2026 earnings are late Jan 2027, OUTSIDE the 10-trading-day window — two-way 1/1"
+    },
+    "TLT": {
+      "long": 0,
+      "short": 2,
+      "why": "10Y 5.02% at a multi-year high with the Dec FOMC HIKE priced ~97% (TradingEconomics/CME 12/07) pushes yields up; TLT stopped out 12/01 (-1.0R) — bonds short 0/2"
+    },
+    "IEF": {
+      "long": 0,
+      "short": 2,
+      "why": "Same as TLT: 10Y 5.02% (TradingEconomics 12/07) + 97%-priced FOMC hike; IEF stopped out 12/01 (-1.0R) — bonds short 0/2"
+    },
+    "NVDA": {
+      "long": 1,
+      "short": 1,
+      "why": "NVDA led Friday's chip sell-off and Nasdaq -2.4% (investopedia 12/07) but the move is two-way (oversold bounce vs continuation into the FOMC) — 1/1"
+    },
+    "SPY": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P 7,297.07 -1.47% Friday, ~6% below the Oct 6 record and in a correction, but December is the index's strongest historical month (nasdaq.com 12/07) — two-way 1/1"
+    },
+    "QQQ": {
+      "long": 1,
+      "short": 1,
+      "why": "Nasdaq -2.4% Friday on the AI/chip selloff (nasdaq.com 12/07) but two-way into a 97%-priced FOMC — 1/1"
+    }
+  },
+  "exclude": {
+    "AVGO": "earnings 2026-12-09 after close (investors.broadcom.com / public.com / heygotrade, re-checked 2026-12-07)"
+  },
+  "catalysts": [
+    "MARKET STATUS: Monday Dec 7, 2026 — regular full session 9:30 a.m.-4:00 p.m. ET. No holiday; normal hours.",
+    "NO TIER-1 MACRO RELEASE TODAY. Mon Dec 7 has only non-tier-1 prints: 3-/6-month bill auctions and 3-/10-year note auctions (treasury.gov), Philly Fed Manufacturing 08:30 ET, Existing Home Sales (Nov) 10:00 ET, S&P Global Manufacturing PMI Flash 09:45 ET, Michigan Consumer Sentiment final 10:00 ET (tradingeconomics.com/ismworld 12/07). None are tier-1, so no event-lock for the 10:15 DECISION this run.",
+    "TIER-1 AHEAD #1: FOMC two-day meeting Dec 8-9, decision + press conference Wed Dec 9 14:00/14:30 ET (federalreserve.gov / tradingeconomics 12/07). CME FedWatch ~96.9% and Kalshi ~97% put a 25bp HIKE to 4.25-4.50% — the dominant regime driver for the whole week. A 50bp hike is a ~2% tail (Kalshi).",
+    "TIER-1 AHEAD #2: CPI Nov + PPI Nov + Real Earnings Thu Dec 10 ~08:30 ET (bls.gov / marketwatch 12/07; CPI M/M forecast -0.1%, core CPI Y/Y forecast 2.9% vs 3.7% headline). This is the week's other tier-1 event and lands the day after the FOMC.",
+    "REGIME SHIFT #1 (BONDS FLIP TO SHORT): the 10Y at 5.02% Dec 7 (TradingEconomics; CNBC prev close 5.022%) sits at a multi-year high and the Dec FOMC HIKE is priced ~97%, which pushes yields up and bonds down. The 12/04 NFP-dovish 'bonds long 2/0' leg is overwritten by the hawkish FOMC — bonds are now short 0/2. Both TLT and IEF already stopped out 12/01 (-1.0R each), confirming the long-bond thesis is dead.",
+    "REGIME SHIFT #2 (DOLLAR BACK TO LONG): DXY ~104.9 Dec 7 (WSJ 12/07) held its 105.21-25 multi-month high through Friday and did NOT roll over after the NFP as the 12/04 regime feared; the FOMC HIKE further supports USD. The 12/04 'dollar short 0/2' read is reversed — dollar is long 2/0 and UUP (held 10/10) is the regime's cleanest expression.",
+    "TECH/TAPE: Nasdaq -2.4% Friday on an 'AI Selloff Meets Fed Hike' with NVDA leading the chip sell-off and TSLA plunging (investopedia/nasdaq.com 12/07). S&P 7,297.07 -1.47%, ~6% below the Oct 6 record and in a correction. Tech/consumer stay two-way 1/1 into the FOMC.",
+    "DEFENSIVE REMAINS THE REGIME'S STRONGEST THEME: the 'Great Rotation of 2026' (healthcare/staples leading) is reinforced by Friday's risk-off selloff — defensive 2/0. UUP (dollar, 2/0) and the defensive leg are the two clean longs in the book; XLF (financials, 2/0) is the third.",
+    "METALS/ENERGY TWO-WAY: gold $3,757 -0.89% Dec 7 (BusinessInsider), silver $45.10 -2.47% (weak leg); WTI $83.27, flat on the day but -3.75% over the month and the 2026 rotation has left energy (+39% YoY, macrotrends 12/07). Both metals and energy stay two-way 1/1.",
+    "EARNINGS: AVGO reports Dec 9 after close -> inside the 10-trading-day window -> EXCLUDED (investors.broadcom.com / public.com / heygotrade, re-checked 12/07). All other universe stocks are OUTSIDE the window (Dec 7 + 10 trading days ~ Dec 18): JPM Jan 14 2027, AAPL Jan 28 2027, META Jan 27 2027, TSLA late Jan 2027, MSFT late Jan 2027, XOM late Jan 2027, NVDA late Jan/early Feb 2027, GOOGL late Jan 2027, AMZN Feb 4 2027 (wallstreethorizon / marketbeat / cmelitegroup, 12/04-checked). No new excludes needed beyond AVGO."
+  ]
+}
