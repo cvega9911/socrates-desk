@@ -1,0 +1,8 @@
+{
+  "symbol": "MSFT",
+  "p_target": 0.33,
+  "thesis": "MSFT SHORT is the only net-new Tier A (score 9/10 on the short side: trend 2 + relative strength 2, i.e. MSFT weak vs SPY) on a clean 2R bracket filling the last open slot (book 4/5) at entry 455.56 / stop 488.27 / target 390.14, in a regime where tech sits two-way 1/1 into a Dec 8-9 FOMC HIKE but megacap quality is the leg most exposed to a risk-off drift into a 5.02% 10Y.",
+  "invalidation": "MSFT closes above the 488.27 stop (a reclaim of the 10-day swing high), or the Dec 9 14:30 ET FOMC HIKE triggers a risk-on rotation into megacap tech that lifts MSFT back through 488.",
+  "dissent": "Fails if MSFT closes above 488.27 on the FOMC risk-on leg, because a hawkish hike to 4.25-4.50% can rotate money back into quality megacap names and reverse the 2/2 relative-strength-weak read that the short is built on.",
+  "earnings_checked": false
+}

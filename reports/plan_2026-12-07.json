@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-07",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 104002.16,
+  "spy_ret20": -0.0067,
+  "regime_file": "reports/regime_2026-12-07.json",
+  "regime_sha": "77c69d0ec151aa7d",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-21",
+  "exclusions": {
+    "AVGO": "earnings 2026-12-09 after close (investors.broadcom.com / public.com / heygotrade, re-checked 2026-12-07)"
+  },
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "trading_days_since_last_AB": 2,
+  "run": "decision",
+  "day_pnl_pct": -0.0029,
+  "halted": false,
+  "open_positions": 4,
+  "open_risk_dollars": 1710.81,
+  "plan": [
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 455.56,
+      "stop": 488.27,
+      "target": 390.14,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.4% Friday as NVDA led the chip sell-off and TSLA plunged on AI jitters (investopedia/nasdaq.com 12/07); two-way between an oversold single-day bounce and a continuation into a 97%-hike FOMC. AVGO excluded (earnings Dec 9, inside window) \u2014 1/1",
+      "atr": 16.36,
+      "close": 450.0,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0869
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "shares": 15,
+      "risk_dollars": 490.65,
+      "action": "planned",
+      "block_reason": null,
+      "risk_pct": 0.005,
+      "equity_at_plan": 104002.16
+    }
+  ],
+  "blocked": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 29.95,
+      "stop": 29.72,
+      "target": 30.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY ~104.9 (WSJ 12/07) at a multi-month high that held through the NFP, with the Dec FOMC HIKE priced ~97% (CME FedWatch 12/07) \u2014 UUP long 2/0 (held 10/10)",
+      "atr": 0.11,
+      "close": 30.01,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0098
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 5: already have a position or order in this symbol"
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 44.25,
+      "stop": 43.07,
+      "target": 46.61,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "'Great Rotation of 2026' (healthcare/staples leading the year) is reinforced by Friday's risk-off selloff (flight to quality); XLV/XLU/XLP are the confirmed rotation and all three held/just filled. The regime's strongest theme \u2014 defensive 2/0",
+      "atr": 0.59,
+      "close": 44.41,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0155
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 5: already have a position or order in this symbol"
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 363.56,
+      "stop": 344.33,
+      "target": 421.25,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "TSLA plunged Friday (investopedia 12/07) and the consumer tape is weak, but XLY remained a held long and the rotation is into staples/discretionary defensively; two-way \u2014 1/1",
+      "atr": 19.18,
+      "close": 410.65,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0266
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 185.36,
+      "stop": 178.04,
+      "target": 200.0,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "'Great Rotation of 2026' (healthcare/staples leading the year) is reinforced by Friday's risk-off selloff (flight to quality); XLV/XLU/XLP are the confirmed rotation and all three held/just filled. The regime's strongest theme \u2014 defensive 2/0",
+      "atr": 3.66,
+      "close": 185.38,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0064
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 93.0,
+      "stop": 90.11,
+      "target": 98.78,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "'Great Rotation of 2026' (healthcare/staples leading the year) is reinforced by Friday's risk-off selloff (flight to quality); XLV/XLU/XLP are the confirmed rotation and all three held/just filled. The regime's strongest theme \u2014 defensive 2/0",
+      "atr": 1.45,
+      "close": 92.62,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0006
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 56.56,
+      "stop": 57.57,
+      "target": 54.42,
+      "rr": 2.12,
+      "tier": "shadow",
+      "theme": "financials",
+      "regime_why": "Dec 8-9 FOMC HIKE priced ~97% (CME FedWatch 96.9%, Kalshi 97%) to 4.25-4.50% (tradingeconomics/Kalshi 12/07) supports net interest margins; the dominant regime for financials and consistent with the XLF 9/10 long. Caveat: Friday's broad selloff caps the leg \u2014 long 2/0",
+      "atr": 1.01,
+      "close": 56.45,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0124
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 256.42,
+      "stop": 235.96,
+      "target": 297.34,
+      "rr": 2.0,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "TSLA plunged Friday (investopedia 12/07) and the consumer tape is weak, but XLY remained a held long and the rotation is into staples/discretionary defensively; two-way \u2014 1/1",
+      "atr": 10.39,
+      "close": 254.52,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0016
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 348.55,
+      "stop": 340.56,
+      "target": 360.83,
+      "rr": 1.54,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.4% Friday as NVDA led the chip sell-off and TSLA plunged on AI jitters (investopedia/nasdaq.com 12/07); two-way between an oversold single-day bounce and a continuation into a 97%-hike FOMC. AVGO excluded (earnings Dec 9, inside window) \u2014 1/1",
+      "atr": 7.34,
+      "close": 345.87,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0353
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
