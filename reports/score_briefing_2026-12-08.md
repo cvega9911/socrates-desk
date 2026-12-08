@@ -1,7 +1,7 @@
 # Score briefing 2026-12-08
 
 ```
-SCORE BRIEFING 2026-12-08 | rules v1.0 | equity $103,909.17
+SCORE BRIEFING 2026-12-08 | rules v1.0 | equity $103,909.85
 WARNING: EARNINGS BLACKOUT (blocked automatically): AVGO
 TOP 5 CANDIDATES:
   UUP LONG 10/10 (trend 2, rs 2, regime 2, rr 2, mom 1, vol 1) entry 29.93 stop 29.7 target 30.4 R:R 2.0
