@@ -1,0 +1,968 @@
+{
+  "date": "2026-12-08",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 103909.17,
+  "spy_ret20": -0.0192,
+  "regime_file": "reports/regime_2026-12-08.json",
+  "regime_sha": "8c3c7800784c316a",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-22",
+  "exclusions": {},
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "top": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 29.93,
+      "stop": 29.7,
+      "target": 30.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 104.90 +0.25% (MarketWatch 12/8), +3.16% past month, +5.68% past 12 months (TradingEconomics 12/8), dollar strengthening",
+      "atr": 0.12,
+      "close": 29.93,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0034
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 157.23,
+      "stop": 168.36,
+      "target": 134.97,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 6.77,
+      "close": 157.23,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0285
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 423.32,
+      "stop": 473.93,
+      "target": 322.1,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 29.46,
+      "close": 423.32,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0577
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 458.57,
+      "stop": 491.14,
+      "target": 393.42,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 16.29,
+      "close": 458.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0588
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 130.87,
+      "stop": 157.5,
+      "target": 77.61,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 13.32,
+      "close": 130.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1421
+      },
+      "earnings_unverified": false
+    }
+  ],
+  "all": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 29.93,
+      "stop": 29.7,
+      "target": 30.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 104.90 +0.25% (MarketWatch 12/8), +3.16% past month, +5.68% past 12 months (TradingEconomics 12/8), dollar strengthening",
+      "atr": 0.12,
+      "close": 29.93,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0034
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 157.23,
+      "stop": 168.36,
+      "target": 134.97,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 6.77,
+      "close": 157.23,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0285
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 423.32,
+      "stop": 473.93,
+      "target": 322.1,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 29.46,
+      "close": 423.32,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0577
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 458.57,
+      "stop": 491.14,
+      "target": 393.42,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 16.29,
+      "close": 458.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0588
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 130.87,
+      "stop": 157.5,
+      "target": 77.61,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 13.32,
+      "close": 130.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1421
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 185.34,
+      "stop": 178.27,
+      "target": 199.48,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "Consumer Staples -0.18% yesterday (SSGA 12/7), defensives mixed",
+      "atr": 3.53,
+      "close": 185.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0111
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 44.16,
+      "stop": 42.97,
+      "target": 46.54,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "Consumer Staples -0.18% yesterday (SSGA 12/7), defensives mixed",
+      "atr": 0.6,
+      "close": 44.16,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0138
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 92.45,
+      "stop": 89.53,
+      "target": 98.29,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "Consumer Staples -0.18% yesterday (SSGA 12/7), defensives mixed",
+      "atr": 1.46,
+      "close": 92.45,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0136
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 62.49,
+      "stop": 59.95,
+      "target": 70.12,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Energy leads sectors YTD +41.94% (S&P Global 11/30), WTI $82.35 (WSJ 12/8), crude pulling back from October highs",
+      "atr": 1.27,
+      "close": 62.49,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0043
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 40.89,
+      "stop": 42.73,
+      "target": 35.36,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "Gold $3,803.40 +18.60 +0.49% (WSJ 12/8), mixed price action",
+      "atr": 1.84,
+      "close": 40.89,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0539
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 135.47,
+      "stop": 144.42,
+      "target": 117.57,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Energy leads sectors YTD +41.94% (S&P Global 11/30), WTI $82.35 (WSJ 12/8), crude pulling back from October highs",
+      "atr": 4.47,
+      "close": 135.47,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0145
+      }
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 314.78,
+      "stop": 329.78,
+      "target": 284.79,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "Higher rates support bank lending margins (Schwab 12/8 'More Favored'), Financials +5.15% YTD (S&P Global 11/30)",
+      "atr": 7.5,
+      "close": 314.78,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0234
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 310.22,
+      "stop": 346.06,
+      "target": 238.54,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 19.67,
+      "close": 310.22,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0434
+      },
+      "earnings_unverified": false,
+      "flag": "EARNINGS BLACKOUT"
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 346.38,
+      "stop": 354.8,
+      "target": 321.11,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,803.40 +18.60 +0.49% (WSJ 12/8), mixed price action",
+      "atr": 8.42,
+      "close": 346.38,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0428
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 82.2,
+      "stop": 85.74,
+      "target": 71.57,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,803.40 +18.60 +0.49% (WSJ 12/8), mixed price action",
+      "atr": 3.54,
+      "close": 82.2,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.054
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 650.6,
+      "stop": 676.76,
+      "target": 572.11,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 26.16,
+      "close": 650.6,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.027
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLF",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 56.25,
+      "stop": 55.26,
+      "target": 59.08,
+      "rr": 2.85,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "Higher rates support bank lending margins (Schwab 12/8 'More Favored'), Financials +5.15% YTD (S&P Global 11/30)",
+      "atr": 0.99,
+      "close": 56.25,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0109
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 51.72,
+      "stop": 52.96,
+      "target": 48.21,
+      "rr": 2.83,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "Industrials -2.19% yesterday (SSGA 12/7), Materials -1.65% yesterday, cyclical weakness",
+      "atr": 1.06,
+      "close": 51.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0023
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 504.42,
+      "stop": 514.18,
+      "target": 479.4,
+      "rr": 2.56,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P -1.02%, Dow -1.49%, Nasdaq -1.49% today (CNN/Yahoo 12/8), broad indices down",
+      "atr": 8.78,
+      "close": 504.42,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0059
+      }
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 271.44,
+      "stop": 278.25,
+      "target": 256.32,
+      "rr": 2.22,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P -1.02%, Dow -1.49%, Nasdaq -1.49% today (CNN/Yahoo 12/8), broad indices down",
+      "atr": 5.49,
+      "close": 271.44,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0079
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 368.12,
+      "stop": 411.96,
+      "target": 280.43,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "Consumer Discretionary -2.18% yesterday (SSGA 12/7), XLY weakest sector MTD +4.28% but mixed",
+      "atr": 21.92,
+      "close": 368.12,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1102
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLI",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 166.91,
+      "stop": 173.03,
+      "target": 155.7,
+      "rr": 1.83,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "Industrials -2.19% yesterday (SSGA 12/7), Materials -1.65% yesterday, cyclical weakness",
+      "atr": 3.69,
+      "close": 166.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0002
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 721.14,
+      "stop": 741.32,
+      "target": 686.75,
+      "rr": 1.7,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P -1.02%, Dow -1.49%, Nasdaq -1.49% today (CNN/Yahoo 12/8), broad indices down",
+      "atr": 15.06,
+      "close": 721.14,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0161
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 80.63,
+      "stop": 82.24,
+      "target": 76.43,
+      "rr": 2.61,
+      "tier": "B",
+      "theme": "bonds",
+      "regime_why": "10Y 5.01% (ycharts 12/8), FOMC expected to hike 25bps to 4.00-4.25% Wednesday (Investopedia/KPMG 12/8), rates rising",
+      "atr": 0.81,
+      "close": 80.63,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0108
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 349.46,
+      "stop": 359.5,
+      "target": 325.33,
+      "rr": 2.4,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 7.41,
+      "close": 349.46,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0128
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 287.75,
+      "stop": 301.68,
+      "target": 262.73,
+      "rr": 1.8,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 11.63,
+      "close": 287.75,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0251
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 644.16,
+      "stop": 675.47,
+      "target": 606.23,
+      "rr": 1.21,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 20.79,
+      "close": 644.16,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0213
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 90.97,
+      "stop": 90.31,
+      "target": 92.49,
+      "rr": 2.3,
+      "tier": "shadow",
+      "theme": "bonds",
+      "regime_why": "10Y 5.01% (ycharts 12/8), FOMC expected to hike 25bps to 4.00-4.25% Wednesday (Investopedia/KPMG 12/8), rates rising",
+      "atr": 0.49,
+      "close": 90.97,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0072
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 162.15,
+      "stop": 156.67,
+      "target": 171.71,
+      "rr": 1.74,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "Energy leads sectors YTD +41.94% (S&P Global 11/30), WTI $82.35 (WSJ 12/8), crude pulling back from October highs",
+      "atr": 3.32,
+      "close": 162.15,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.004
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 255.26,
+      "stop": 267.0,
+      "target": 235.96,
+      "rr": 1.64,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "Consumer Discretionary -2.18% yesterday (SSGA 12/7), XLY weakest sector MTD +4.28% but mixed",
+      "atr": 9.94,
+      "close": 255.26,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0134
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 3,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 117.33,
+      "stop": 113.84,
+      "target": 122.22,
+      "rr": 1.4,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "Consumer Discretionary -2.18% yesterday (SSGA 12/7), XLY weakest sector MTD +4.28% but mixed",
+      "atr": 2.79,
+      "close": 117.33,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0246
+      }
+    }
+  ]
+}
