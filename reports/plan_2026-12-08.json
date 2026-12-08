@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-08",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 103490.69,
+  "spy_ret20": -0.0192,
+  "regime_file": "reports/regime_2026-12-08.json",
+  "regime_sha": "8d8b5e380f91860a",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-22",
+  "exclusions": {},
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "trading_days_since_last_AB": 1,
+  "run": "decision",
+  "day_pnl_pct": -0.0029,
+  "halted": false,
+  "open_positions": 5,
+  "open_risk_dollars": 2201.46,
+  "plan": [],
+  "blocked": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.01,
+      "stop": 29.78,
+      "target": 30.48,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 104.90 +0.25% (MarketWatch 12/8), +3.16% past month, +5.68% past 12 months (TradingEconomics 12/8), dollar strengthening",
+      "atr": 0.12,
+      "close": 29.93,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0034
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 424.08,
+      "stop": 473.93,
+      "target": 324.38,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 29.46,
+      "close": 423.32,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0577
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 467.83,
+      "stop": 500.4,
+      "target": 402.68,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 16.29,
+      "close": 458.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0588
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 131.09,
+      "stop": 157.72,
+      "target": 77.83,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech sector -9.73% MTD (S&P Global 11/30), November decline ~10% per Bloomberg (Schwab 12/8), NVDA down -3.86% today (Yahoo 12/8)",
+      "atr": 13.32,
+      "close": 130.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1421
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 185.99,
+      "stop": 178.92,
+      "target": 200.13,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "Consumer Staples -0.18% yesterday (SSGA 12/7), defensives mixed",
+      "atr": 3.53,
+      "close": 185.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0111
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "XLY",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 116.88,
+      "stop": 121.82,
+      "target": 107.99,
+      "rr": 1.8,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "Consumer Discretionary -2.18% yesterday (SSGA 12/7), XLY weakest sector MTD +4.28% but mixed",
+      "atr": 2.79,
+      "close": 117.33,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0246
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 162.59,
+      "stop": 166.03,
+      "target": 156.67,
+      "rr": 1.72,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "Energy leads sectors YTD +41.94% (S&P Global 11/30), WTI $82.35 (WSJ 12/8), crude pulling back from October highs",
+      "atr": 3.32,
+      "close": 162.15,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.004
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 3,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 91.09,
+      "stop": 90.31,
+      "target": 92.49,
+      "rr": 1.79,
+      "tier": "shadow",
+      "theme": "bonds",
+      "regime_why": "10Y 5.01% (ycharts 12/8), FOMC expected to hike 25bps to 4.00-4.25% Wednesday (Investopedia/KPMG 12/8), rates rising",
+      "atr": 0.49,
+      "close": 90.97,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0072
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
