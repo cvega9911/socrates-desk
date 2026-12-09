@@ -1,0 +1,968 @@
+{
+  "date": "2026-12-09",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 103518.97,
+  "spy_ret20": -0.0376,
+  "regime_file": "reports/regime_2026-12-09.json",
+  "regime_sha": "4878b04ca8cb2690",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-23",
+  "exclusions": {},
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "top": [
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 422.91,
+      "stop": 473.93,
+      "target": 320.87,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 28.82,
+      "close": 422.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0947
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 29.95,
+      "stop": 29.72,
+      "target": 30.41,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "flat, no dollar trend (Yahoo chart API 12/9)",
+      "atr": 0.12,
+      "close": 29.95,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0013
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 129.86,
+      "stop": 155.96,
+      "target": 77.65,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "151.72->129.86 (-14%) in 5 sessions, heaviest single-name selling in the tape (Yahoo chart API 12/9)",
+      "atr": 13.05,
+      "close": 129.86,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1711
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 311.53,
+      "stop": 326.63,
+      "target": 281.32,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "JPM 325.10->311.53 (-4.2%) and XLF 57.21->56.37 over 5 sessions (Yahoo chart API 12/9)",
+      "atr": 7.55,
+      "close": 311.53,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0388
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 724.36,
+      "stop": 741.32,
+      "target": 686.75,
+      "rr": 2.22,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "SPY 724.36, down from 738.86 five sessions ago on Yahoo Finance chart API 12/9; market pulling back from highs",
+      "atr": 14.6,
+      "close": 724.36,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0199
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 422.91,
+      "stop": 473.93,
+      "target": 320.87,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 28.82,
+      "close": 422.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0947
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 29.95,
+      "stop": 29.72,
+      "target": 30.41,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "flat, no dollar trend (Yahoo chart API 12/9)",
+      "atr": 0.12,
+      "close": 29.95,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0013
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 129.86,
+      "stop": 155.96,
+      "target": 77.65,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "151.72->129.86 (-14%) in 5 sessions, heaviest single-name selling in the tape (Yahoo chart API 12/9)",
+      "atr": 13.05,
+      "close": 129.86,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1711
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 311.53,
+      "stop": 326.63,
+      "target": 281.32,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "JPM 325.10->311.53 (-4.2%) and XLF 57.21->56.37 over 5 sessions (Yahoo chart API 12/9)",
+      "atr": 7.55,
+      "close": 311.53,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0388
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 724.36,
+      "stop": 741.32,
+      "target": 686.75,
+      "rr": 2.22,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "SPY 724.36, down from 738.86 five sessions ago on Yahoo Finance chart API 12/9; market pulling back from highs",
+      "atr": 14.6,
+      "close": 724.36,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0199
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 91.98,
+      "stop": 90.18,
+      "target": 95.58,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "XLV 185.10 vs 183.84 five sessions ago, flat-to-up while breadth weak; XLU 43.72 drifting down (Yahoo chart API 12/9)",
+      "atr": 1.41,
+      "close": 91.98,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0161
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.87,
+      "stop": 90.31,
+      "target": 92.49,
+      "rr": 2.89,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y (^TNX) 4.975% vs 5.076% five sessions ago; TLT 79.80->80.38, yields easing into FOMC (Yahoo chart API 12/9)",
+      "atr": 0.49,
+      "close": 90.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0039
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 660.62,
+      "stop": 607.62,
+      "target": 779.82,
+      "rr": 2.25,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 26.5,
+      "close": 660.62,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0195
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 137.17,
+      "stop": 145.94,
+      "target": 119.62,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "USO 137.17 vs 145.46 five sessions ago (-5.7%); WTI CL=F 82.59 drifting down from 83.15 (Yahoo chart API 12/9)",
+      "atr": 4.39,
+      "close": 137.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0444
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 354.05,
+      "stop": 343.72,
+      "target": 374.71,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 7.47,
+      "close": 354.05,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0081
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 364.7,
+      "stop": 409.61,
+      "target": 274.87,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "424.59->364.70 (-14%) in 5 sessions (Yahoo chart API 12/9)",
+      "atr": 22.46,
+      "close": 364.7,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1408
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 649.73,
+      "stop": 675.47,
+      "target": 606.23,
+      "rr": 1.69,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 20.18,
+      "close": 649.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0303
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 159.55,
+      "stop": 168.36,
+      "target": 148.09,
+      "rr": 1.3,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 6.57,
+      "close": 159.55,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0362
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 476.88,
+      "stop": 501.82,
+      "target": 446.13,
+      "rr": 1.23,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 16.13,
+      "close": 476.88,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.003
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 507.52,
+      "stop": 515.92,
+      "target": 482.31,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "SPY 724.36, down from 738.86 five sessions ago on Yahoo Finance chart API 12/9; market pulling back from highs",
+      "atr": 8.4,
+      "close": 507.52,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0032
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 40.72,
+      "stop": 42.55,
+      "target": 35.24,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold GC=F 3807.50, GLD 335.41->344.61 (+2.7%) and GDX +2.4% over 5 sessions; SLV 40.25->40.72 (Yahoo chart API 12/9)",
+      "atr": 1.83,
+      "close": 40.72,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0436
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 80.38,
+      "stop": 79.56,
+      "target": 82.81,
+      "rr": 2.97,
+      "tier": "B",
+      "theme": "bonds",
+      "regime_why": "10Y (^TNX) 4.975% vs 5.076% five sessions ago; TLT 79.80->80.38, yields easing into FOMC (Yahoo chart API 12/9)",
+      "atr": 0.82,
+      "close": 80.38,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0063
+      }
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 270.49,
+      "stop": 278.25,
+      "target": 256.32,
+      "rr": 1.83,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "SPY 724.36, down from 738.86 five sessions ago on Yahoo Finance chart API 12/9; market pulling back from highs",
+      "atr": 5.34,
+      "close": 270.49,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0183
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 185.1,
+      "stop": 179.27,
+      "target": 191.33,
+      "rr": 1.07,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "XLV 185.10 vs 183.84 five sessions ago, flat-to-up while breadth weak; XLU 43.72 drifting down (Yahoo chart API 12/9)",
+      "atr": 3.39,
+      "close": 185.1,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0238
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 344.61,
+      "stop": 352.98,
+      "target": 319.49,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "gold $3807.50, GLD +2.7% over 5 sessions while equities pull back (Yahoo chart API 12/9)",
+      "atr": 8.37,
+      "close": 344.61,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0423
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 81.49,
+      "stop": 84.98,
+      "target": 71.03,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold GC=F 3807.50, GLD 335.41->344.61 (+2.7%) and GDX +2.4% over 5 sessions; SLV 40.25->40.72 (Yahoo chart API 12/9)",
+      "atr": 3.49,
+      "close": 81.49,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0429
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 259.43,
+      "stop": 239.49,
+      "target": 299.32,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "XLY 117.19 down from 121.36 five sessions ago; TSLA 424.59->364.70 (-14%) (Yahoo chart API 12/9)",
+      "atr": 9.97,
+      "close": 259.43,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0116
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 43.72,
+      "stop": 42.92,
+      "target": 44.91,
+      "rr": 1.49,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "XLV 185.10 vs 183.84 five sessions ago, flat-to-up while breadth weak; XLU 43.72 drifting down (Yahoo chart API 12/9)",
+      "atr": 0.58,
+      "close": 43.72,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0039
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 284.55,
+      "stop": 301.68,
+      "target": 262.73,
+      "rr": 1.27,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 11.7,
+      "close": 284.55,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0514
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 312.04,
+      "stop": 346.06,
+      "target": 278.0,
+      "rr": 1.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "340.36->312.04 (-8.3%) in 5 sessions (Yahoo chart API 12/9)",
+      "atr": 19.37,
+      "close": 312.04,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0872
+      },
+      "earnings_unverified": false,
+      "flag": "EARNINGS BLACKOUT"
+    },
+    {
+      "symbol": "XLE",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 62.66,
+      "stop": 60.24,
+      "target": 69.91,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "USO 137.17 vs 145.46 five sessions ago (-5.7%); WTI CL=F 82.59 drifting down from 83.15 (Yahoo chart API 12/9)",
+      "atr": 1.21,
+      "close": 62.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0068
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 56.37,
+      "stop": 55.31,
+      "target": 59.08,
+      "rr": 2.57,
+      "tier": "shadow",
+      "theme": "financials",
+      "regime_why": "JPM 325.10->311.53 (-4.2%) and XLF 57.21->56.37 over 5 sessions (Yahoo chart API 12/9)",
+      "atr": 0.95,
+      "close": 56.37,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0083
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 166.77,
+      "stop": 159.49,
+      "target": 181.34,
+      "rr": 2.0,
+      "tier": "shadow",
+      "theme": "cyclicals",
+      "regime_why": "XLI 170.88->166.77 (-2.4%), XLB 51.56->51.13 over 5 sessions (Yahoo chart API 12/9)",
+      "atr": 3.64,
+      "close": 166.77,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0191
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 51.13,
+      "stop": 52.96,
+      "target": 48.21,
+      "rr": 1.6,
+      "tier": "shadow",
+      "theme": "cyclicals",
+      "regime_why": "XLI 170.88->166.77 (-2.4%), XLB 51.56->51.13 over 5 sessions (Yahoo chart API 12/9)",
+      "atr": 1.04,
+      "close": 51.13,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.011
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 162.74,
+      "stop": 156.83,
+      "target": 171.71,
+      "rr": 1.52,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "USO 137.17 vs 145.46 five sessions ago (-5.7%); WTI CL=F 82.59 drifting down from 83.15 (Yahoo chart API 12/9)",
+      "atr": 3.2,
+      "close": 162.74,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0039
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 3,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 117.19,
+      "stop": 113.84,
+      "target": 122.22,
+      "rr": 1.5,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "XLY 117.19 down from 121.36 five sessions ago; TSLA 424.59->364.70 (-14%) (Yahoo chart API 12/9)",
+      "atr": 2.73,
+      "close": 117.19,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0348
+      }
+    }
+  ]
+}

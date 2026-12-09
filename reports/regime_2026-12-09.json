@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "themes": {
+    "broad":      {"long": 0, "short": 1, "why": "SPY 724.36, down from 738.86 five sessions ago on Yahoo Finance chart API 12/9; market pulling back from highs"},
+    "tech":       {"long": 0, "short": 2, "why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)"},
+    "consumer":   {"long": 0, "short": 1, "why": "XLY 117.19 down from 121.36 five sessions ago; TSLA 424.59->364.70 (-14%) (Yahoo chart API 12/9)"},
+    "energy":     {"long": 0, "short": 1, "why": "USO 137.17 vs 145.46 five sessions ago (-5.7%); WTI CL=F 82.59 drifting down from 83.15 (Yahoo chart API 12/9)"},
+    "financials": {"long": 0, "short": 1, "why": "JPM 325.10->311.53 (-4.2%) and XLF 57.21->56.37 over 5 sessions (Yahoo chart API 12/9)"},
+    "defensive":  {"long": 1, "short": 0, "why": "XLV 185.10 vs 183.84 five sessions ago, flat-to-up while breadth weak; XLU 43.72 drifting down (Yahoo chart API 12/9)"},
+    "cyclicals":  {"long": 0, "short": 1, "why": "XLI 170.88->166.77 (-2.4%), XLB 51.56->51.13 over 5 sessions (Yahoo chart API 12/9)"},
+    "bonds":      {"long": 1, "short": 0, "why": "10Y (^TNX) 4.975% vs 5.076% five sessions ago; TLT 79.80->80.38, yields easing into FOMC (Yahoo chart API 12/9)"},
+    "metals":     {"long": 2, "short": 0, "why": "Gold GC=F 3807.50, GLD 335.41->344.61 (+2.7%) and GDX +2.4% over 5 sessions; SLV 40.25->40.72 (Yahoo chart API 12/9)"},
+    "dollar":     {"long": 1, "short": 0, "why": "UUP 29.95 flat vs 29.96 five sessions ago; no dollar trend either way (Yahoo chart API 12/9)"}
+  },
+  "symbols": {
+    "NVDA": {"long": 0, "short": 2, "why": "151.72->129.86 (-14%) in 5 sessions, heaviest single-name selling in the tape (Yahoo chart API 12/9)"},
+    "TSLA": {"long": 0, "short": 2, "why": "424.59->364.70 (-14%) in 5 sessions (Yahoo chart API 12/9)"},
+    "AVGO": {"long": 0, "short": 2, "why": "340.36->312.04 (-8.3%) in 5 sessions (Yahoo chart API 12/9)"},
+    "GLD":  {"long": 2, "short": 0, "why": "gold $3807.50, GLD +2.7% over 5 sessions while equities pull back (Yahoo chart API 12/9)"},
+    "UUP":  {"long": 1, "short": 1, "why": "flat, no dollar trend (Yahoo chart API 12/9)"}
+  },
+  "catalysts": [
+    "FOMC rate decision today Dec 9, 2:00 PM ET with press conference 2:30 PM ET (fedratecalc.com / tradingeconomics.com, checked 12/9); Sep hike to 3.75-4% was followed by an Oct 28 hold (jorgai.com 12/7)",
+    "November CPI Thursday Dec 10, 8:30 AM ET (BLS schedule bls.gov, checked 12/9); consensus 3.7% YoY headline per tradingeconomics.com calendar",
+    "EIA crude oil stocks Wednesday 10:30 AM ET (tipranks.com economic calendar, checked 12/9)"
+  ]
+}
