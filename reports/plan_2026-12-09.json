@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-09",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 103554.04,
+  "spy_ret20": -0.0376,
+  "regime_file": "reports/regime_2026-12-09.json",
+  "regime_sha": "4878b04ca8cb2690",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-23",
+  "exclusions": {},
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): AVGO"
+  ],
+  "trading_days_since_last_AB": 2,
+  "run": "decision",
+  "day_pnl_pct": 0.002,
+  "halted": false,
+  "open_positions": 5,
+  "open_risk_dollars": 2201.46,
+  "plan": [],
+  "blocked": [
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 431.59,
+      "stop": 473.93,
+      "target": 346.91,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 28.82,
+      "close": 422.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0947
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 29.92,
+      "stop": 29.69,
+      "target": 30.38,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "flat, no dollar trend (Yahoo chart API 12/9)",
+      "atr": 0.12,
+      "close": 29.95,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0013
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 462.97,
+      "stop": 495.23,
+      "target": 398.46,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "QQQ 649.73 vs 666.26 five sessions ago (-2.5%); NVDA 151.72->129.86 (-14%), AVGO 340.36->312.04 (-8%) over 5 days (Yahoo chart API 12/9)",
+      "atr": 16.13,
+      "close": 476.88,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.003
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 132.23,
+      "stop": 158.33,
+      "target": 80.02,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "151.72->129.86 (-14%) in 5 sessions, heaviest single-name selling in the tape (Yahoo chart API 12/9)",
+      "atr": 13.05,
+      "close": 129.86,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1711
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 312.94,
+      "stop": 328.04,
+      "target": 282.73,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "JPM 325.10->311.53 (-4.2%) and XLF 57.21->56.37 over 5 sessions (Yahoo chart API 12/9)",
+      "atr": 7.55,
+      "close": 311.53,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0388
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 56.62,
+      "stop": 57.57,
+      "target": 54.42,
+      "rr": 2.31,
+      "tier": "shadow",
+      "theme": "financials",
+      "regime_why": "JPM 325.10->311.53 (-4.2%) and XLF 57.21->56.37 over 5 sessions (Yahoo chart API 12/9)",
+      "atr": 0.95,
+      "close": 56.37,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0083
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 163.74,
+      "stop": 166.94,
+      "target": 156.67,
+      "rr": 2.21,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "USO 137.17 vs 145.46 five sessions ago (-5.7%); WTI CL=F 82.59 drifting down from 83.15 (Yahoo chart API 12/9)",
+      "atr": 3.2,
+      "close": 162.74,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0039
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 80.98,
+      "stop": 79.62,
+      "target": 82.81,
+      "rr": 1.35,
+      "tier": "shadow",
+      "theme": "bonds",
+      "regime_why": "10Y (^TNX) 4.975% vs 5.076% five sessions ago; TLT 79.80->80.38, yields easing into FOMC (Yahoo chart API 12/9)",
+      "atr": 0.82,
+      "close": 80.38,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0063
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
