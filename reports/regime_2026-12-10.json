@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "themes": {
+    "energy": {"long": 1, "short": 0, "why": "WTI $82.18, Brent ~$89 (Macrotrends/247wallst 12/10); energy YTD leader but oil edging lower on inventory builds"},
+    "bonds": {"long": 1, "short": 0, "why": "10Y 4.92% (YCharts 12/10), down from 5.01% yesterday; Fed hiked but yield falling post-decision"},
+    "tech": {"long": 1, "short": 1, "why": "Mixed: Nasdaq +0.2% yesterday but futures down 0.7-0.9% today on AI concerns ahead of CPI (Yahoo 12/10)"},
+    "defensive": {"long": 1, "short": 0, "why": "Neutral: no strong signal either direction"},
+    "metals": {"long": 0, "short": 1, "why": "Gold $3,764 down 1.57% today, post-Fed spike fading (USA Today 12/10)"},
+    "dollar": {"long": 1, "short": 0, "why": "DXY spiked to 105.24 post-Fed (FXStreet 12/10), dollar firm on hawkish stance"},
+    "financials": {"long": 1, "short": 0, "why": "Neutral: Fed hiking cycle typically supports financials but no strong signal today"},
+    "cyclicals": {"long": 1, "short": 0, "why": "Neutral: S&P flat, no clear rotation signal"},
+    "consumer": {"long": 1, "short": 0, "why": "Neutral: no strong data point"},
+    "broad": {"long": 1, "short": 0, "why": "Neutral: S&P 500 flat yesterday, futures down 0.5-0.9% today ahead of CPI"}
+  },
+  "symbols": {
+    "UUP": {"long": 1, "short": 0, "why": "DXY 105.24 post-Fed (FXStreet 12/10), dollar firm but no strong trend signal"},
+    "GLD": {"long": 0, "short": 1, "why": "Gold $3,764 down 1.57% today (USA Today 12/10), post-Fed rally fading"},
+    "XLE": {"long": 1, "short": 0, "why": "Energy YTD leader but WTI $82.18 edging lower (Macrotrends 12/10)"}
+  },
+  "catalysts": ["CPI 8:30 AM ET (BLS)", "EIA natural gas 3:30 PM ET"]
+}
