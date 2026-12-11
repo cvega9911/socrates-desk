@@ -1,0 +1,5 @@
+{"symbol": "XLK", "p_target": 0.33,
+ "thesis": "XLK scores a perfect 10/10 short: trend 2, relative strength 2, regime 2 (worst sector of 12/10 at -4.15% per SSGA tracker, AI funding fears per CNBC 12/10), reward/risk 2, 5-day momentum 1, volume 1.",
+ "invalidation": "Close above 167.02 (the stop) proves the short thesis wrong; a tech-specific bounce would negate the sector breakdown.",
+ "dissent": "Fails if XLK closes back above 167.02, or if an AI-sector relief rally (e.g. NVDA guidance news) reverses the -10% November downtrend in a single session.",
+ "earnings_checked": false}

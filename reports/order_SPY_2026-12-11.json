@@ -1,0 +1,5 @@
+{"symbol": "SPY", "p_target": 0.33,
+ "thesis": "SPY scores a perfect 10/10 short: trend 2, relative strength 2, regime 2 (worst December since 1980 per Yahoo Finance 12/11), reward/risk 2, 5-day momentum 1, volume 1, with the broad theme scored 2 short.",
+ "invalidation": "Close above 732.70 (the stop) proves the short thesis wrong; a reclaim of the 730 area would signal the December breakdown has failed.",
+ "dissent": "Fails if SPY closes back above 732.70 on a Fed-dovish surprise or a sharp relief rally after the 12/9 FOMC hike.",
+ "earnings_checked": false}
