@@ -1,0 +1,963 @@
+{
+  "date": "2026-12-11",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 103299.6,
+  "spy_ret20": -0.0741,
+  "regime_file": "reports/regime_2026-12-11.json",
+  "regime_sha": "0c04ea2c4f047ffc",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-28",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 703.5,
+      "stop": 733.18,
+      "target": 644.14,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down ~4% eight sessions into December, worst December start since 1980; Dow -3.1%, S&P -2.9% on 12/10 after FOMC hiked 12/9 to 4%-4.25% (Yahoo Finance 12/11, Investopedia 12/10)",
+      "atr": 14.84,
+      "close": 703.5,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0483
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 154.2,
+      "stop": 167.25,
+      "target": 128.09,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 6.53,
+      "close": 154.2,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0771
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.27,
+      "stop": 29.99,
+      "target": 30.83,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY ~105.2 on 12/11, near 21-month high (highest since March 2025), up ~7% YTD and tracking a seventh straight weekly gain, best-performing G10 currency (TradingEconomics 12/11, MarketWatch 12/11)",
+      "atr": 0.14,
+      "close": 30.27,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0077
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 632.6,
+      "stop": 672.66,
+      "target": 552.48,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 20.03,
+      "close": 632.6,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0589
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 413.49,
+      "stop": 470.12,
+      "target": 300.23,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 28.31,
+      "close": 413.49,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1187
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 703.5,
+      "stop": 733.18,
+      "target": 644.14,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down ~4% eight sessions into December, worst December start since 1980; Dow -3.1%, S&P -2.9% on 12/10 after FOMC hiked 12/9 to 4%-4.25% (Yahoo Finance 12/11, Investopedia 12/10)",
+      "atr": 14.84,
+      "close": 703.5,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0483
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 154.2,
+      "stop": 167.25,
+      "target": 128.09,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 6.53,
+      "close": 154.2,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0771
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.27,
+      "stop": 29.99,
+      "target": 30.83,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY ~105.2 on 12/11, near 21-month high (highest since March 2025), up ~7% YTD and tracking a seventh straight weekly gain, best-performing G10 currency (TradingEconomics 12/11, MarketWatch 12/11)",
+      "atr": 0.14,
+      "close": 30.27,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0077
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 632.6,
+      "stop": 672.66,
+      "target": 552.48,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 20.03,
+      "close": 632.6,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0589
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 413.49,
+      "stop": 470.12,
+      "target": 300.23,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 28.31,
+      "close": 413.49,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1187
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 81.55,
+      "stop": 79.84,
+      "target": 84.96,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 4.91% on 12/11, down 0.23pts over the past month with safe-haven bid amid equity turbulence, but Fed hiked 12/9 to 4%-4.25% with inflation still elevated (TradingEconomics 12/11, MarketWatch FOMC 12/9)",
+      "atr": 0.85,
+      "close": 81.55,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.021
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 441.6,
+      "stop": 475.05,
+      "target": 374.7,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 16.73,
+      "close": 441.6,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0546
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 125.57,
+      "stop": 150.49,
+      "target": 75.73,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 12.46,
+      "close": 125.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.166
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 303.18,
+      "stop": 318.5,
+      "target": 272.54,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 7.66,
+      "close": 303.18,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0552
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 264.13,
+      "stop": 274.94,
+      "target": 242.5,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down ~4% eight sessions into December, worst December start since 1980; Dow -3.1%, S&P -2.9% on 12/10 after FOMC hiked 12/9 to 4%-4.25% (Yahoo Finance 12/11, Investopedia 12/10)",
+      "atr": 5.41,
+      "close": 264.13,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0455
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 491.58,
+      "stop": 508.91,
+      "target": 456.92,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down ~4% eight sessions into December, worst December start since 1980; Dow -3.1%, S&P -2.9% on 12/10 after FOMC hiked 12/9 to 4%-4.25% (Yahoo Finance 12/11, Investopedia 12/10)",
+      "atr": 8.66,
+      "close": 491.58,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0394
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 61.79,
+      "stop": 64.06,
+      "target": 57.25,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "WTI $77.90 -4.9% on 12/11, lowest since Aug 10 on Iran de-escalation hopes (House war-powers vote, new Israeli government); Brent $85.40 -5.3%; XLE -11.1% MTD through 11/30 (TradingEconomics 12/11, S&P Global sector dashboard 11/30)",
+      "atr": 1.14,
+      "close": 61.79,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0166
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 91.52,
+      "stop": 90.49,
+      "target": 93.57,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 4.91% on 12/11, down 0.23pts over the past month with safe-haven bid amid equity turbulence, but Fed hiked 12/9 to 4%-4.25% with inflation still elevated (TradingEconomics 12/11, MarketWatch FOMC 12/9)",
+      "atr": 0.51,
+      "close": 91.52,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0125
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 42.88,
+      "stop": 42.29,
+      "target": 44.66,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.59,
+      "close": 42.88,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0396
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 89.91,
+      "stop": 88.48,
+      "target": 93.75,
+      "rr": 2.68,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.43,
+      "close": 89.91,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0195
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 162.46,
+      "stop": 169.95,
+      "target": 147.47,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.75,
+      "close": 162.46,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0571
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 49.75,
+      "stop": 52.01,
+      "target": 45.23,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.13,
+      "close": 49.75,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0469
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 136.33,
+      "stop": 144.61,
+      "target": 119.77,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "WTI $77.90 -4.9% on 12/11, lowest since Aug 10 on Iran de-escalation hopes (House war-powers vote, new Israeli government); Brent $85.40 -5.3%; XLE -11.1% MTD through 11/30 (TradingEconomics 12/11, S&P Global sector dashboard 11/30)",
+      "atr": 4.14,
+      "close": 136.33,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0275
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 271.98,
+      "stop": 294.0,
+      "target": 227.94,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 11.01,
+      "close": 271.98,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0676
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 347.87,
+      "stop": 392.72,
+      "target": 258.18,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 22.42,
+      "close": 347.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.181
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 322.66,
+      "stop": 346.06,
+      "target": 278.0,
+      "rr": 1.91,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 19.35,
+      "close": 322.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0623
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 649.34,
+      "stop": 620.8,
+      "target": 734.96,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 27.13,
+      "close": 649.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0348
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 54.67,
+      "stop": 56.67,
+      "target": 50.67,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.0,
+      "close": 54.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0341
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 78.49,
+      "stop": 84.36,
+      "target": 67.93,
+      "rr": 1.8,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.55,
+      "close": 78.49,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0318
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 39.27,
+      "stop": 42.55,
+      "target": 34.48,
+      "rr": 1.46,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.95,
+      "close": 39.27,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0544
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 179.64,
+      "stop": 176.34,
+      "target": 189.54,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.3,
+      "close": 179.64,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0158
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 114.36,
+      "stop": 111.78,
+      "target": 122.11,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.58,
+      "close": 114.36,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0531
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 338.14,
+      "stop": 352.91,
+      "target": 313.96,
+      "rr": 1.64,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 9.04,
+      "close": 338.14,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0137
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 161.01,
+      "stop": 166.03,
+      "target": 155.85,
+      "rr": 1.03,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "WTI $77.90 -4.9% on 12/11, lowest since Aug 10 on Iran de-escalation hopes (House war-powers vote, new Israeli government); Brent $85.40 -5.3%; XLE -11.1% MTD through 11/30 (TradingEconomics 12/11, S&P Global sector dashboard 11/30)",
+      "atr": 2.92,
+      "close": 161.01,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0022
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 249.89,
+      "stop": 240.75,
+      "target": 274.0,
+      "rr": 2.64,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 9.14,
+      "close": 249.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0344
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 341.43,
+      "stop": 333.7,
+      "target": 360.83,
+      "rr": 2.51,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)",
+      "atr": 7.73,
+      "close": 341.43,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0156
+      },
+      "earnings_unverified": false
+    }
+  ]
+}

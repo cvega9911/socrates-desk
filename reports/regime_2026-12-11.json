@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11",
+  "themes": {
+    "broad": {"long": 0, "short": 2, "why": "S&P 500 down ~4% eight sessions into December, worst December start since 1980; Dow -3.1%, S&P -2.9% on 12/10 after FOMC hiked 12/9 to 4%-4.25% (Yahoo Finance 12/11, Investopedia 12/10)"},
+    "tech": {"long": 0, "short": 2, "why": "XLK worst sector of 12/10 at -4.15%, tech fell ~10% in November, AI funding fears, NVDA near new 2026 low (SSGA sector tracker 12/10, CNBC 12/10, Schwab sector outlook)"},
+    "energy": {"long": 0, "short": 2, "why": "WTI $77.90 -4.9% on 12/11, lowest since Aug 10 on Iran de-escalation hopes (House war-powers vote, new Israeli government); Brent $85.40 -5.3%; XLE -11.1% MTD through 11/30 (TradingEconomics 12/11, S&P Global sector dashboard 11/30)"},
+    "bonds": {"long": 1, "short": 1, "why": "10Y 4.91% on 12/11, down 0.23pts over the past month with safe-haven bid amid equity turbulence, but Fed hiked 12/9 to 4%-4.25% with inflation still elevated (TradingEconomics 12/11, MarketWatch FOMC 12/9)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY ~105.2 on 12/11, near 21-month high (highest since March 2025), up ~7% YTD and tracking a seventh straight weekly gain, best-performing G10 currency (TradingEconomics 12/11, MarketWatch 12/11)"}
+  },
+  "catalysts": [
+    "8:30 ET Empire State Manufacturing Survey Dec (prev 7.8) - MarketWatch calendar 12/11",
+    "8:30 ET Retail Sales Nov listed on MarketWatch calendar (prev +0.2%); actual not fetched this run",
+    "9:45 ET S&P Global Flash Manufacturing/Services PMI Dec (prev 54.5/54.7) - MarketWatch calendar 12/11",
+    "10:00 ET NAHB Housing Market Index Dec (prev 25) - MarketWatch/TradingEconomics calendar 12/11",
+    "10:00 ET Richmond Fed Manufacturing Index Dec (prev 3) - TradingEconomics calendar 12/11",
+    "2:00 PM ET Fed Governor Waller speech - MarketWatch calendar 12/11",
+    "2:15 PM ET Fed Governor Cook at NYABE event - MarketWatch calendar 12/11",
+    "No tier-1 event today: CPI printed 12/10 (-0.1% m/m, 3.7% y/y per MarketWatch calendar), FOMC hiked 12/9 to 4%-4.25%"
+  ]
+}
