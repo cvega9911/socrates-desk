@@ -1432,5 +1432,56 @@ ok("Momentum 1" in pa_txt and "Pullback 1" in pa_txt and "Significance withheld"
 ok("Of 12 stop-outs, 4 (33%) closed back at the entry" in pa_txt, "5d report counts stop-out recoveries correctly")
 ok("Wider stops:   +0.50R avg" in pa_txt, "5d report shows the wider-stop simulation")
 
+
+# ---------------- historical backtest (measurement only) ----------------
+print("backtest")
+import backtest as BT   # noqa: E402
+ok(abs(D.cost_r(100.0, 98.0, 5) - 0.05) < 1e-12, "trading cost in R: 5 bps a side on a $2 stop at $100 is 0.05R")
+bt_syms = ["SPY", "QQQ", "XLE", "XLF", "TLT", "GLD", "XLV", "IWM"]
+bt_frames = BT.synthetic_frames(bt_syms, start="2022-01-03", end="2024-06-28", seed=4)
+bt_P = BT.prepare(bt_frames)
+ok(BT.verify(bt_P, bt_syms, n=80) == 80, "backtest self-check: 80 samples match desk.factors, levels and simulate_path")
+bt_c = BT.build_candidates(bt_P, bt_syms, 5.0)
+ok(len(bt_c) > 0 and set(bt_c["direction"]) == {"long", "short"}, "backtest builds long and short candidates")
+ok(bool(bt_c["regime"].eq(1).all()), "backtest scores the regime as neutral")
+ok(int(bt_c["score"].max()) <= 9, "backtest top score is 9 (regime neutral)")
+done = bt_c.dropna(subset=["R"])
+ok(bool(((done["R_gross"] - done["R"]) > 0).all()), "every backtest result is charged a trading cost")
+
+# no look-ahead: changing anything after decision day d's open must not change what was decided on day d
+d_k = BT.D.MIN_BARS + 40
+d_day = bt_P["SPY"]["dates"][d_k]
+before = bt_c[bt_c["k"] == d_k][["symbol", "direction", "score", "entry", "stop", "target", "tier"]].reset_index(drop=True)
+mut = {}
+for s_, df_ in bt_frames.items():
+    df_ = df_.copy()
+    later = df_["date"] > d_day
+    df_.loc[later, ["open", "high", "low", "close"]] *= 3.0
+    df_.loc[later, "volume"] *= 7.0
+    same = df_["date"] == d_day          # the decision day itself: only its open may be known
+    df_.loc[same, "high"] *= 1.5
+    df_.loc[same, "low"] *= 0.5
+    df_.loc[same, "close"] *= 1.2
+    mut[s_] = df_
+after_c = BT.build_candidates(BT.prepare(mut), bt_syms, 5.0)
+after = after_c[after_c["k"] == d_k][["symbol", "direction", "score", "entry", "stop", "target", "tier"]].reset_index(drop=True)
+ok(len(before) > 0 and before.equals(after), "backtest has no look-ahead: decisions on a day ignore every later price")
+
+days_n = len(bt_P["SPY"]["dates"]) - BT.HORIZON
+cdone = bt_c[bt_c["k"] < days_n].dropna(subset=["R"])
+tr_s, cu_s = BT.run_portfolio(cdone, days_n, "strategy")
+ok(len(tr_s) > 0 and all(t["tier"] in ("A", "B") for t in tr_s), "backtest portfolio takes only tier A/B trades")
+by_date = {}
+for t in tr_s:
+    by_date.setdefault(t["date"], []).append(t)
+ok(all(len(v) <= D.MAX_POSITIONS for v in by_date.values()), "backtest never opens more than 5 trades in a day")
+ok(all(len({t["symbol"] for t in v}) == len(v) for v in by_date.values()), "backtest: one position per symbol")
+tr_r, _ = BT.run_portfolio(cdone, days_n, "random", seed=1)
+tr_r2, _ = BT.run_portfolio(cdone, days_n, "random", seed=1)
+ok(len(tr_r) > 0 and tr_r == tr_r2, "backtest random portfolios are reproducible from their seed")
+ok(all(t["rr"] >= D.MIN_RR for t in tr_r), "backtest random picks obey the R:R gate")
+ic = BT.block_test(BT.daily_ic(BT.best_per_symbol(cdone), "score"))
+ok(abs(ic[0]) < 0.1 and ic[1] > 10, "backtest on random data finds no strong score signal (as it should)")
+
 shutil.rmtree(TMP)
 print(f"\nALL {passed} CHECKS PASSED")

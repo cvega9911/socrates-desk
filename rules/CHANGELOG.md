@@ -54,3 +54,10 @@ trade, or changes to logging/measurement that do not affect which trades are tak
   - Stop placement: every matured candidate is also simulated with its stop 25% of the stop distance further away,
     and each stop-out is checked for a close back at the entry within 5 trading days.
   - Either one can only change the rules in a v1.1 after 40 closed trades, with Chris's approval and a version bump.
+- 2026-12-12 (measurement only; trades unchanged, still v1.0):
+  - scripts/backtest.py replays v1.0 on daily bars since 2016 with the live scoring, stop/target and simulation
+    code (checked against it on every run), the live risk engine and quota rule, and compares the result with 200
+    random portfolios under the same rules. Regime points are fixed at neutral; earnings blackout, shortable check
+    and daily halt are not modeled. It reads market data only: no orders, no journal writes.
+  - Estimated trading costs (desk.COST_BPS, 5 bps a side) are shown in review section 5c and charged in the
+    backtest. The primary test in 5b is unchanged.

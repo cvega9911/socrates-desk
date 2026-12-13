@@ -494,6 +494,15 @@ def r_multiple(direction, entry, stop, exit_price):
     return round(move / risk, 3)
 
 
+COST_BPS = 5.0   # estimated trading cost per side (spread + slippage), in basis points. Measurement only.
+
+
+def cost_r(entry, stop, cost_bps=COST_BPS):
+    """Round-trip trading cost expressed in R: 2 x cost x entry / risk per share. Measurement only (review, backtest)."""
+    risk = abs(entry - stop)
+    return 2 * cost_bps / 1e4 * entry / risk if risk > 0 else 0.0
+
+
 def simulate_path(df, direction, entry, stop, target, start_date, horizon=TIME_STOP_DAYS):
     """Walk completed daily bars AFTER start_date. Returns (R, reason) or None if still unresolved.
     Same-day target+stop counts as a stop; a gap through the stop fills at the open (can be worse than -1R);

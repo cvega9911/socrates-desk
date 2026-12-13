@@ -105,7 +105,8 @@ def simulate_cands(cands, frames):
         if res is not None:
             row = {"date": c["date"], "action": c.get("action"), "score": c["score"],
                    "direction": c["direction"], "earnings_unverified": c.get("earnings_unverified", False),
-                   "breakdown": c.get("breakdown") or {}, "R": res[0], "reason": res[1]}
+                   "breakdown": c.get("breakdown") or {}, "R": res[0], "reason": res[1],
+                   "cost_R": D.cost_r(c["entry"], c["stop"])}
             # Measurement only (section 5d): never used to pick or size trades.
             alt = c.get("alt") or {}
             row["pullback"] = alt.get("pullback") if alt.get("pullback") is not None \
@@ -378,6 +379,9 @@ def _run(offline):
         for label, lo, hi in (("10", 10, 10), ("9", 9, 9), ("8", 8, 8), ("7", 7, 7), ("5-6", 5, 6), ("4 or less", 0, 4)):
             b_ = [r["R"] for r in study if lo <= r["score"] <= hi]
             L.append(f"- Score {label}: " + (f"{len(b_)} trades, {sum(b_)/len(b_):+.2f}R avg, win {sum(r > 0 for r in b_)/len(b_):.0%}" if b_ else "none"))
+        costs = [r.get("cost_R") or 0.0 for r in study]
+        L.append(f"- These are before trading costs. At an estimated {D.COST_BPS:g} bps a side (spread and slippage), costs "
+                 f"average {sum(costs)/len(costs):.3f}R per trade; subtract that from every average above and below.")
         for factor, pts in (("trend", (0, 1, 2)), ("rs", (0, 1, 2)), ("regime", (0, 1, 2)), ("rr", (0, 1, 2)), ("momentum", (0, 1)), ("volume", (0, 1))):
             parts = []
             for v in pts:

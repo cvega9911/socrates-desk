@@ -7,9 +7,9 @@ A paper-trading research experiment run by Socrates (a locally deployed Hermes a
 ```
 socrates-desk/
   rules/      the system prompt (v1.0, read-only) + CHANGELOG.md
-  scripts/    score.py, place.py, sync.py, review.py, control.py, commit.sh, secret_scan.sh (+ broker.py, desk.py helpers)
+  scripts/    score.py, place.py, sync.py, review.py, control.py, backtest.py, commit.sh, secret_scan.sh (+ broker.py, desk.py helpers)
   journal/    candidates.jsonl, trades.jsonl, control.jsonl, weekly.md  (written only by scripts)
-  reports/    daily briefings, plans, regime files, weekly reports
+  reports/    daily briefings, plans, regime files, weekly reports, backtest reports
   tests/      offline test suites (no Alpaca needed): test_desk.py and test_commit.sh
 ```
 
@@ -79,10 +79,26 @@ To draw controls for a day where DECISION already ran without them (only while t
 ## 7. What the Friday review tells you
 
 - **5b Random baseline (the one primary test):** do the planned candidates beat random ones? Both are simulated the same way from the logged levels, so fills and timing can't tilt it. Each planned trade is compared with the controls drawn the same day in the same direction (so the market's move and direction can't pose as skill); those differences are averaged per fortnight and a sign-flip test runs on the fortnights. The test is only read at three looks set in advance: after 13, 26 and 52 closed fortnights. Each look uses exactly those fortnights, so checking the weekly review in between can't fish for a result. A look needs 20+ matched planned candidates over 10+ decision days and 50+ controls. "Better than random" needs p < 0.014 and "worse" p < 0.017 at a look; with no skill that comes out to a false call about 2.5% of the time or less each way across all three looks (`python tests/null_check.py` reruns that check). Real fills are shown alongside, descriptive only.
-- **5c Score study (exploratory):** simulates every scored candidate (about 31 a day, not just the 5 traded) for 10 days and shows average R by score and by each factor, including Socrates' regime points. Significance test (shuffled within each day) after 200+ matured candidates over 10+ days. Many tables are read at once with no correction, so a hit here is a lead, not a finding.
+- **5c Score study (exploratory):** simulates every scored candidate (about 31 a day, not just the 5 traded) for 10 days and shows average R by score and by each factor, including Socrates' regime points. Significance test (shuffled within each day) after 200+ matured candidates over 10+ days. Many tables are read at once with no correction, so a hit here is a lead, not a finding. The averages are before trading costs, and the review prints the estimated cost per trade (5 bps a side) right under them so that you can do the subtraction.
 - **6 Calibration:** Socrates' p_target is anchored to the neutral base rate 1/(1+R:R); place.py refuses values more than 15 points away, and the review scores him against the base rate on trades that ended at the target or the stop (time-stop exits and pre-rule trades are counted but left out).
 - **5d Price action (exploratory, nothing traded):** two ideas I picked up looking into Smart Money Concepts, tested on the same candidates as 5c. One swaps the 5-day momentum point for a pullback inside the trend (short-term moves tend to reverse, per the sources in section 9). The other reruns every candidate with the stop 25% further out and counts how often a stopped trade closed back at the entry within 5 days, since stops tend to bunch at obvious levels. Neither changes a trade. If one holds up, it's a candidate for v1.1 after 40 closed trades.
 - The SPY comparison (section 3) mostly reflects market exposure, not skill. Judge the edge on R and on 5b/5c.
+
+## 7b. Backtesting the rules on past data
+
+The live test takes months to say anything, so I added a backtest that replays v1.0 on daily bars going back to 2016 (that's as far back as Alpaca's free data goes). It uses the same scoring, stop, target and exit code as the live desk, and every run checks 300 random samples against that code so that the backtest can't quietly drift from the real rules. It never places an order and never touches the journal.
+
+```bash
+.venv/bin/python scripts/backtest.py --etfs-only    # the 21 ETFs (the fairer run)
+.venv/bin/python scripts/backtest.py                # all 31 symbols
+.venv/bin/python scripts/backtest.py --synthetic    # random data, should find nothing
+```
+
+Each run writes `reports/backtest_<date>_<run>.md` plus a CSV of every trade the desk would have taken. The headline question is the same one the live review asks: does v1.0 beat 200 random portfolios that follow the same entry, stop, target, exit and risk rules? It also breaks the results out by year, by side, by score and by factor, and it answers the two open questions from 5d (pullback vs momentum, wider stops) with years of data instead of weeks.
+
+What it can't test (no time machine for these): Socrates' regime points (every day is scored neutral, so the top score is 9), past earnings dates, the shortable check and the daily halt. The stock list also has hindsight baked in (NVDA didn't make the list by accident), which is why I trust the ETF run more. Costs are charged at 5 bps a side on top of the live entry slip, and `--cost-bps` changes that.
+
+A good backtest makes the live test worth continuing. It doesn't replace it.
 
 ## 8. Rules about the rules
 
