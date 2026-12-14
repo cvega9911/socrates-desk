@@ -1,0 +1,5 @@
+{"symbol": "TLT", "p_target": 0.33,
+ "thesis": "TLT scores 9/10 on the decision run with full marks on trend, relative strength, reward/risk, plus 5-day momentum and volume confirmation, fitting the post-hike regime where the 10Y around 4.9-5.2 leaves bond direction ambiguous (score factors: trend 2, rs 2, regime 1, rr 2, mom 1, vol 1).",
+ "invalidation": "Close below the 80.34 stop proves the long wrong.",
+ "dissent": "Fails if TLT closes below 80.34 on a renewed yield spike as hike expectations for 2027 build.",
+ "earnings_checked": false}
