@@ -1,0 +1,963 @@
+{
+  "date": "2026-12-14",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 103209.49,
+  "spy_ret20": -0.0685,
+  "regime_file": "reports/regime_2026-12-14.json",
+  "regime_sha": "37e87eb319d845d8",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-29",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.17,
+      "stop": 29.88,
+      "target": 30.75,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 105.80, +2.18% 30d, seven-week winning run (TradingEconomics 12/14)",
+      "atr": 0.15,
+      "close": 30.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0053
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 705.29,
+      "stop": 731.84,
+      "target": 652.19,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 7,105 +0.55% Monday morning but after -3% week; Dow worst day since Nov (TradingEconomics/CNBC 12/14)",
+      "atr": 13.28,
+      "close": 705.29,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0313
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 427.03,
+      "stop": 473.93,
+      "target": 333.23,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 25.91,
+      "close": 427.03,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0312
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 81.78,
+      "stop": 80.19,
+      "target": 84.97,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "Fed hiked 25bps Wed and signaled more 2027 hikes (TradingEconomics 12/11); 10Y around 4.9-5.2 per conflicting feeds; no clean direction",
+      "atr": 0.8,
+      "close": 81.78,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0158
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 128.87,
+      "stop": 137.85,
+      "target": 110.92,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $90.83 12/10 vs $101.36 12/08, -6% Friday on political shifts (EIA/CNBC); choppy both directions",
+      "atr": 4.49,
+      "close": 128.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0701
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.17,
+      "stop": 29.88,
+      "target": 30.75,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 105.80, +2.18% 30d, seven-week winning run (TradingEconomics 12/14)",
+      "atr": 0.15,
+      "close": 30.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0053
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 705.29,
+      "stop": 731.84,
+      "target": 652.19,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 7,105 +0.55% Monday morning but after -3% week; Dow worst day since Nov (TradingEconomics/CNBC 12/14)",
+      "atr": 13.28,
+      "close": 705.29,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0313
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 427.03,
+      "stop": 473.93,
+      "target": 333.23,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 25.91,
+      "close": 427.03,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0312
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 81.78,
+      "stop": 80.19,
+      "target": 84.97,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "Fed hiked 25bps Wed and signaled more 2027 hikes (TradingEconomics 12/11); 10Y around 4.9-5.2 per conflicting feeds; no clean direction",
+      "atr": 0.8,
+      "close": 81.78,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0158
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 128.87,
+      "stop": 137.85,
+      "target": 110.92,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $90.83 12/10 vs $101.36 12/08, -6% Friday on political shifts (EIA/CNBC); choppy both directions",
+      "atr": 4.49,
+      "close": 128.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0701
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 268.85,
+      "stop": 289.58,
+      "target": 227.38,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 10.37,
+      "close": 268.85,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.058
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 302.9,
+      "stop": 317.43,
+      "target": 273.84,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 7.27,
+      "close": 302.9,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.047
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 152.54,
+      "stop": 159.21,
+      "target": 139.2,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $90.83 12/10 vs $101.36 12/08, -6% Friday on political shifts (EIA/CNBC); choppy both directions",
+      "atr": 3.34,
+      "close": 152.54,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0601
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 58.82,
+      "stop": 61.36,
+      "target": 53.74,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $90.83 12/10 vs $101.36 12/08, -6% Friday on political shifts (EIA/CNBC); choppy both directions",
+      "atr": 1.27,
+      "close": 58.82,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.065
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 156.07,
+      "stop": 167.87,
+      "target": 132.46,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 5.9,
+      "close": 156.07,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0295
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 91.73,
+      "stop": 90.77,
+      "target": 93.65,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "Fed hiked 25bps Wed and signaled more 2027 hikes (TradingEconomics 12/11); 10Y around 4.9-5.2 per conflicting feeds; no clean direction",
+      "atr": 0.48,
+      "close": 91.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0094
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 439.91,
+      "stop": 471.19,
+      "target": 377.36,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 15.64,
+      "close": 439.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0224
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 127.53,
+      "stop": 150.1,
+      "target": 82.38,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 11.29,
+      "close": 127.53,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0813
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 350.8,
+      "stop": 314.24,
+      "target": 423.91,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 18.28,
+      "close": 350.8,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.106
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 39.32,
+      "stop": 42.55,
+      "target": 34.48,
+      "rr": 1.5,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "Silver 43.00, -8.49% 30d (TradingEconomics 12/14)",
+      "atr": 1.82,
+      "close": 39.32,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0575
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 640.57,
+      "stop": 675.47,
+      "target": 570.77,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 18.23,
+      "close": 640.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0211
+      }
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 263.25,
+      "stop": 273.28,
+      "target": 243.19,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 7,105 +0.55% Monday morning but after -3% week; Dow worst day since Nov (TradingEconomics/CNBC 12/14)",
+      "atr": 5.02,
+      "close": 263.25,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0455
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 490.21,
+      "stop": 506.02,
+      "target": 458.6,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 7,105 +0.55% Monday morning but after -3% week; Dow worst day since Nov (TradingEconomics/CNBC 12/14)",
+      "atr": 7.9,
+      "close": 490.21,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0342
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 349.17,
+      "stop": 391.05,
+      "target": 265.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 20.94,
+      "close": 349.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1497
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 687.34,
+      "stop": 632.92,
+      "target": 779.82,
+      "rr": 1.7,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 27.21,
+      "close": 687.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0985
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 41.81,
+      "stop": 41.17,
+      "target": 43.72,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.64,
+      "close": 41.81,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0585
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 89.28,
+      "stop": 87.89,
+      "target": 93.44,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.39,
+      "close": 89.28,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0361
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 340.79,
+      "stop": 352.91,
+      "target": 313.96,
+      "rr": 2.21,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold 3,712, -3.75% 30d, hike pressure (TradingEconomics 12/14)",
+      "atr": 8.33,
+      "close": 340.79,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0176
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 49.86,
+      "stop": 52.0,
+      "target": 45.59,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.07,
+      "close": 49.86,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0519
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 179.46,
+      "stop": 176.28,
+      "target": 189.0,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.18,
+      "close": 179.46,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0319
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 338.65,
+      "stop": 331.61,
+      "target": 359.78,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)",
+      "atr": 7.04,
+      "close": 338.65,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0209
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 163.53,
+      "stop": 160.08,
+      "target": 173.03,
+      "rr": 2.75,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.45,
+      "close": 163.53,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0417
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 115.27,
+      "stop": 112.88,
+      "target": 121.82,
+      "rr": 2.74,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.39,
+      "close": 115.27,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.039
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 54.31,
+      "stop": 56.17,
+      "target": 50.59,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.93,
+      "close": 54.31,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0379
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 78.86,
+      "stop": 84.36,
+      "target": 67.93,
+      "rr": 1.99,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,712, -3.75% month, pressure from rate-hike bets (TradingEconomics 12/14); silver -8.5% month",
+      "atr": 3.45,
+      "close": 78.86,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0483
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 252.39,
+      "stop": 243.86,
+      "target": 274.0,
+      "rr": 2.53,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 8.53,
+      "close": 252.39,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0084
+      },
+      "earnings_unverified": false
+    }
+  ]
+}

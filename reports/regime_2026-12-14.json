@@ -1,0 +1,15 @@
+{
+  "themes": {
+    "energy": {"long": 1, "short": 1, "why": "Brent $90.83 12/10 vs $101.36 12/08, -6% Friday on political shifts (EIA/CNBC); choppy both directions"},
+    "bonds": {"long": 1, "short": 1, "why": "Fed hiked 25bps Wed and signaled more 2027 hikes (TradingEconomics 12/11); 10Y around 4.9-5.2 per conflicting feeds; no clean direction"},
+    "tech": {"long": 1, "short": 1, "why": "Nasdaq +1.09% Friday to 23,587.96 but -2% week; NVDA -6% Thursday chip rout (CNBC 12/10)"},
+    "metals": {"long": 0, "short": 2, "why": "Gold $3,712, -3.75% month, pressure from rate-hike bets (TradingEconomics 12/14); silver -8.5% month"},
+    "dollar": {"long": 2, "short": 0, "why": "DXY 105.80 +0.28% day, +2.18% month, seven-week run (TradingEconomics 12/14)"},
+    "broad": {"long": 1, "short": 1, "why": "S&P 7,105 +0.55% Monday morning but after -3% week; Dow worst day since Nov (TradingEconomics/CNBC 12/14)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY 105.80, +2.18% 30d, seven-week winning run (TradingEconomics 12/14)"},
+    "GLD": {"long": 0, "short": 2, "why": "Gold 3,712, -3.75% 30d, hike pressure (TradingEconomics 12/14)"},
+    "SLV": {"long": 0, "short": 2, "why": "Silver 43.00, -8.49% 30d (TradingEconomics 12/14)"}
+  }
+}
