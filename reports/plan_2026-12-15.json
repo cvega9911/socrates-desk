@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-15",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 103795.72,
+  "spy_ret20": -0.0755,
+  "regime_file": "reports/regime_2026-12-15.json",
+  "regime_sha": "d862b815352dc73f",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-30",
+  "exclusions": {},
+  "warnings": [],
+  "trading_days_since_last_AB": 1,
+  "run": "decision",
+  "day_pnl_pct": 0.0002,
+  "halted": false,
+  "open_positions": 5,
+  "open_risk_dollars": 2010.67,
+  "plan": [],
+  "blocked": [
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 411.69,
+      "stop": 456.62,
+      "target": 321.84,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 22.46,
+      "close": 414.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0199
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.33,
+      "stop": 30.05,
+      "target": 30.9,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "Dollar index ~105, highest since early 2025 / 20-month high (Al Jazeera 12/14, FX Empire 12/15).",
+      "atr": 0.14,
+      "close": 30.3,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0124
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 694.06,
+      "stop": 717.2,
+      "target": 647.78,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 -1.15% Mon 12/14 at 6,984.58, two straight weekly losses (-3.2%), Dow -494 pts; back-to-back weekly declines (CNBC 12/14).",
+      "atr": 11.57,
+      "close": 697.43,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0329
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 152.42,
+      "stop": 162.78,
+      "target": 131.69,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 5.18,
+      "close": 153.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0257
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 429.59,
+      "stop": 459.5,
+      "target": 369.76,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 14.96,
+      "close": 428.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0662
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
