@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "catalysts": "8:30 AM ET November PPI + core PPI and Philadelphia Fed Business Outlook (MarketWatch calendar, BLS schedule). Tier-1: PPI is tier-1. PCE due 12/22 per Guggenheim calendar. No FOMC, CPI or NFP today.",
+  "themes": {
+    "broad": {"long": 0, "short": 2, "why": "S&P 500 -1.15% Mon 12/14 at 6,984.58, two straight weekly losses (-3.2%), Dow -494 pts; back-to-back weekly declines (CNBC 12/14)."},
+    "tech": {"long": 0, "short": 2, "why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14)."},
+    "consumer": {"long": 1, "short": 0, "why": "No clear directional signal today."},
+    "energy": {"long": 2, "short": 0, "why": "Energy best-performing S&P 500 sector 2026, +38% YTD per Bloomberg (Schwab sector outlook Dec 2026); crude pulled back sharply from October highs but sector leads."},
+    "financials": {"long": 1, "short": 1, "why": "Bank stocks floundered Monday (CNBC 12/14) but Wall Street earnings beat last week (Morningstar); mixed."},
+    "defensive": {"long": 1, "short": 0, "why": "No clear directional signal today."},
+    "cyclicals": {"long": 1, "short": 0, "why": "Schwab rates Industrials More Favored (Dec 2026) on AI data-center and defense demand; mixed near-term."},
+    "bonds": {"long": 0, "short": 2, "why": "10Y yield steady at 4.85% 12/15, down 0.29 pts over past month but still elevated (TradingEconomics 12/15); Treasury 12/10 curve showed 10Y 4.93%."},
+    "metals": {"long": 0, "short": 2, "why": "Gold at ~$3,675, 12-day closing low on 12/15 as dollar climbs (Vantage 12/15); dollar at 20-month high pressures gold (FX Empire 12/15)."},
+    "dollar": {"long": 2, "short": 0, "why": "DXY around 104.7-105.9, ~20-month high, safe-haven bounce intact (Barrons 12/15; FX Empire 12/15; Al Jazeera 12/14)."}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "Dollar index ~105, highest since early 2025 / 20-month high (Al Jazeera 12/14, FX Empire 12/15)."},
+    "GLD": {"long": 0, "short": 2, "why": "Gold fell to 12-day closing low, $3,675 area on 12/15 as dollar climbs (Vantage 12/15)."}
+  }
+}

@@ -1,0 +1,963 @@
+{
+  "date": "2026-12-15",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 103543.96,
+  "spy_ret20": -0.0755,
+  "regime_file": "reports/regime_2026-12-15.json",
+  "regime_sha": "d862b815352dc73f",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-30",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 414.88,
+      "stop": 459.81,
+      "target": 325.03,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 22.46,
+      "close": 414.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0199
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.3,
+      "stop": 30.02,
+      "target": 30.87,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "Dollar index ~105, highest since early 2025 / 20-month high (Al Jazeera 12/14, FX Empire 12/15).",
+      "atr": 0.14,
+      "close": 30.3,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0124
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 697.43,
+      "stop": 720.57,
+      "target": 651.15,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 -1.15% Mon 12/14 at 6,984.58, two straight weekly losses (-3.2%), Dow -494 pts; back-to-back weekly declines (CNBC 12/14).",
+      "atr": 11.57,
+      "close": 697.43,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0329
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 153.19,
+      "stop": 163.55,
+      "target": 132.46,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 5.18,
+      "close": 153.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0257
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 37.75,
+      "stop": 41.22,
+      "target": 30.82,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "Gold at ~$3,675, 12-day closing low on 12/15 as dollar climbs (Vantage 12/15); dollar at 20-month high pressures gold (FX Empire 12/15).",
+      "atr": 1.73,
+      "close": 37.75,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0768
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 414.88,
+      "stop": 459.81,
+      "target": 325.03,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 22.46,
+      "close": 414.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0199
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.3,
+      "stop": 30.02,
+      "target": 30.87,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "Dollar index ~105, highest since early 2025 / 20-month high (Al Jazeera 12/14, FX Empire 12/15).",
+      "atr": 0.14,
+      "close": 30.3,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0124
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 697.43,
+      "stop": 720.57,
+      "target": 651.15,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 -1.15% Mon 12/14 at 6,984.58, two straight weekly losses (-3.2%), Dow -494 pts; back-to-back weekly declines (CNBC 12/14).",
+      "atr": 11.57,
+      "close": 697.43,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0329
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 153.19,
+      "stop": 163.55,
+      "target": 132.46,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 5.18,
+      "close": 153.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0257
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 37.75,
+      "stop": 41.22,
+      "target": 30.82,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "Gold at ~$3,675, 12-day closing low on 12/15 as dollar climbs (Vantage 12/15); dollar at 20-month high pressures gold (FX Empire 12/15).",
+      "atr": 1.73,
+      "close": 37.75,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0768
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 428.19,
+      "stop": 458.1,
+      "target": 368.36,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 14.96,
+      "close": 428.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0662
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 123.62,
+      "stop": 140.5,
+      "target": 89.86,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 8.44,
+      "close": 123.62,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0554
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 266.59,
+      "stop": 285.73,
+      "target": 228.31,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 9.57,
+      "close": 266.59,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0735
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 294.09,
+      "stop": 308.74,
+      "target": 264.8,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "Bank stocks floundered Monday (CNBC 12/14) but Wall Street earnings beat last week (Morningstar); mixed.",
+      "atr": 7.32,
+      "close": 294.09,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0657
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 260.92,
+      "stop": 270.34,
+      "target": 242.09,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 -1.15% Mon 12/14 at 6,984.58, two straight weekly losses (-3.2%), Dow -494 pts; back-to-back weekly declines (CNBC 12/14).",
+      "atr": 4.71,
+      "close": 260.92,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0388
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 58.28,
+      "stop": 60.79,
+      "target": 53.25,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Energy best-performing S&P 500 sector 2026, +38% YTD per Bloomberg (Schwab sector outlook Dec 2026); crude pulled back sharply from October highs but sector leads.",
+      "atr": 1.26,
+      "close": 58.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0674
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 53.66,
+      "stop": 55.46,
+      "target": 50.06,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "Bank stocks floundered Monday (CNBC 12/14) but Wall Street earnings beat last week (Morningstar); mixed.",
+      "atr": 0.9,
+      "close": 53.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.046
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 659.14,
+      "stop": 622.45,
+      "target": 769.21,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 26.77,
+      "close": 659.14,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0131
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 631.8,
+      "stop": 663.88,
+      "target": 567.64,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 16.04,
+      "close": 631.8,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0192
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 485.31,
+      "stop": 499.71,
+      "target": 456.5,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 -1.15% Mon 12/14 at 6,984.58, two straight weekly losses (-3.2%), Dow -494 pts; back-to-back weekly declines (CNBC 12/14).",
+      "atr": 7.2,
+      "close": 485.31,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0379
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 82.34,
+      "stop": 80.75,
+      "target": 85.53,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield steady at 4.85% 12/15, down 0.29 pts over past month but still elevated (TradingEconomics 12/15); Treasury 12/10 curve showed 10Y 4.93%.",
+      "atr": 0.8,
+      "close": 82.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0212
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 92.03,
+      "stop": 91.07,
+      "target": 93.94,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield steady at 4.85% 12/15, down 0.29 pts over past month but still elevated (TradingEconomics 12/15); Treasury 12/10 curve showed 10Y 4.93%.",
+      "atr": 0.48,
+      "close": 92.03,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0117
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 129.57,
+      "stop": 137.89,
+      "target": 112.93,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Energy best-performing S&P 500 sector 2026, +38% YTD per Bloomberg (Schwab sector outlook Dec 2026); crude pulled back sharply from October highs but sector leads.",
+      "atr": 4.16,
+      "close": 129.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0436
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 332.67,
+      "stop": 346.63,
+      "target": 304.75,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 6.98,
+      "close": 332.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.048
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 151.23,
+      "stop": 157.85,
+      "target": 137.99,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Energy best-performing S&P 500 sector 2026, +38% YTD per Bloomberg (Schwab sector outlook Dec 2026); crude pulled back sharply from October highs but sector leads.",
+      "atr": 3.31,
+      "close": 151.23,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0673
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 348.12,
+      "stop": 311.84,
+      "target": 420.67,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.18% Mon at 23,308.75, -2.5% last week; tech under pressure into Oracle earnings (MarketWatch 12/14); rare Nasdaq-100 bear-market pattern flashed (WSJ 12/14).",
+      "atr": 18.14,
+      "close": 348.12,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1222
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 42.15,
+      "stop": 41.51,
+      "target": 44.07,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "No clear directional signal today.",
+      "atr": 0.64,
+      "close": 42.15,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0455
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 178.4,
+      "stop": 175.28,
+      "target": 187.75,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "No clear directional signal today.",
+      "atr": 3.12,
+      "close": 178.4,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0374
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 162.15,
+      "stop": 159.03,
+      "target": 171.52,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "Schwab rates Industrials More Favored (Dec 2026) on AI data-center and defense demand; mixed near-term.",
+      "atr": 3.12,
+      "close": 162.15,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0285
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 115.43,
+      "stop": 113.31,
+      "target": 121.81,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "No clear directional signal today.",
+      "atr": 2.12,
+      "close": 115.43,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0162
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 89.05,
+      "stop": 87.67,
+      "target": 93.19,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "No clear directional signal today.",
+      "atr": 1.38,
+      "close": 89.05,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0368
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 362.57,
+      "stop": 343.52,
+      "target": 419.73,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "No clear directional signal today.",
+      "atr": 19.05,
+      "close": 362.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0151
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 253.28,
+      "stop": 245.46,
+      "target": 274.0,
+      "rr": 2.65,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "No clear directional signal today.",
+      "atr": 7.82,
+      "close": 253.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0078
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 49.1,
+      "stop": 51.14,
+      "target": 45.02,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "Schwab rates Industrials More Favored (Dec 2026) on AI data-center and defense demand; mixed near-term.",
+      "atr": 1.02,
+      "close": 49.1,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0507
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 335.36,
+      "stop": 350.73,
+      "target": 313.96,
+      "rr": 1.39,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold fell to 12-day closing low, $3,675 area on 12/15 as dollar climbs (Vantage 12/15).",
+      "atr": 7.69,
+      "close": 335.36,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0318
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 75.91,
+      "stop": 82.38,
+      "target": 67.93,
+      "rr": 1.23,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold at ~$3,675, 12-day closing low on 12/15 as dollar climbs (Vantage 12/15); dollar at 20-month high pressures gold (FX Empire 12/15).",
+      "atr": 3.23,
+      "close": 75.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0765
+      }
+    }
+  ]
+}
