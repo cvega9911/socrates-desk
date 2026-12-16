@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-16",
+  "themes": {
+    "broad":      {"long": 0, "short": 2, "why": "S&P 500 down 11% from Oct 6 record; Dow -800pts Dec 15 wiped 2026 gains (Investopedia/CNBC 12/15-16)"},
+    "tech":       {"long": 0, "short": 1, "why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)"},
+    "energy":     {"long": 1, "short": 0, "why": "Brent $84.98 +2.18% today but -8.76% over past month, near Aug lows on oversupply expectations (TradingEconomics 12/16)"},
+    "bonds":      {"long": 0, "short": 1, "why": "10Y 4.85% +0.01 on the day, elevated but not spiking (TradingEconomics 12/16)"},
+    "metals":     {"long": 1, "short": 0, "why": "Gold ~$3,654-3,700/oz holding near records after strong run (BullionVault/Fortune 12/14-16)"},
+    "dollar":     {"long": 2, "short": 0, "why": "DXY 125.16, +4% y/y; EUR/USD fell to 1.0718 (Macrotrends 12/11, TradingEconomics 12/16)"},
+    "financials": {"long": 0, "short": 1, "why": "Bank stocks flounder, Dow -500pts Dec 13 (CNBC 12/13)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "Dollar strong, EUR/USD 1.0718 down 0.41% (TradingEconomics 12/16)"},
+    "GLD": {"long": 1, "short": 0, "why": "Gold ~$3,654/oz elevated (BullionVault 12/16)"},
+    "USO": {"long": 1, "short": 0, "why": "Brent $84.98 intraday bounce but monthly downtrend (TradingEconomics 12/16)"}
+  },
+  "catalysts": ["Advance Retail Sales Nov 2026, 8:30 AM ET (Census via BLS/NYFed calendar)", "Weekly jobless claims 8:30 AM ET"]
+}

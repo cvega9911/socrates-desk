@@ -1,0 +1,964 @@
+{
+  "date": "2026-12-16",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 103788.48,
+  "spy_ret20": -0.0694,
+  "regime_file": "reports/regime_2026-12-16.json",
+  "regime_sha": "8a40dd15f7c2bdca",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-31",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 688.57,
+      "stop": 712.18,
+      "target": 641.35,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down 11% from Oct 6 record; Dow -800pts Dec 15 wiped 2026 gains (Investopedia/CNBC 12/15-16)",
+      "atr": 11.81,
+      "close": 688.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0494
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 477.56,
+      "stop": 492.19,
+      "target": 448.3,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down 11% from Oct 6 record; Dow -800pts Dec 15 wiped 2026 gains (Investopedia/CNBC 12/15-16)",
+      "atr": 7.31,
+      "close": 477.56,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.059
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 52.81,
+      "stop": 54.59,
+      "target": 49.25,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "Bank stocks flounder, Dow -500pts Dec 13 (CNBC 12/13)",
+      "atr": 0.89,
+      "close": 52.81,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0632
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 30.26,
+      "stop": 29.99,
+      "target": 30.8,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "Dollar strong, EUR/USD 1.0718 down 0.41% (TradingEconomics 12/16)",
+      "atr": 0.14,
+      "close": 30.26,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0104
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 422.28,
+      "stop": 452.41,
+      "target": 362.03,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 15.06,
+      "close": 422.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1145
+      },
+      "earnings_unverified": false
+    }
+  ],
+  "all": [
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 688.57,
+      "stop": 712.18,
+      "target": 641.35,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down 11% from Oct 6 record; Dow -800pts Dec 15 wiped 2026 gains (Investopedia/CNBC 12/15-16)",
+      "atr": 11.81,
+      "close": 688.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0494
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 477.56,
+      "stop": 492.19,
+      "target": 448.3,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down 11% from Oct 6 record; Dow -800pts Dec 15 wiped 2026 gains (Investopedia/CNBC 12/15-16)",
+      "atr": 7.31,
+      "close": 477.56,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.059
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 52.81,
+      "stop": 54.59,
+      "target": 49.25,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "Bank stocks flounder, Dow -500pts Dec 13 (CNBC 12/13)",
+      "atr": 0.89,
+      "close": 52.81,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0632
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 30.26,
+      "stop": 29.99,
+      "target": 30.8,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "Dollar strong, EUR/USD 1.0718 down 0.41% (TradingEconomics 12/16)",
+      "atr": 0.14,
+      "close": 30.26,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0104
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 422.28,
+      "stop": 452.41,
+      "target": 362.03,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 15.06,
+      "close": 422.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1145
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 290.41,
+      "stop": 304.97,
+      "target": 261.28,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "Bank stocks flounder, Dow -500pts Dec 13 (CNBC 12/13)",
+      "atr": 7.28,
+      "close": 290.41,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0678
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 56.96,
+      "stop": 59.54,
+      "target": 51.81,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $84.98 +2.18% today but -8.76% over past month, near Aug lows on oversupply expectations (TradingEconomics 12/16)",
+      "atr": 1.29,
+      "close": 56.96,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.091
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 409.58,
+      "stop": 450.43,
+      "target": 327.88,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 20.42,
+      "close": 409.58,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0315
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 119.22,
+      "stop": 134.67,
+      "target": 88.33,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 7.72,
+      "close": 119.22,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0819
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 146.63,
+      "stop": 153.59,
+      "target": 132.71,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $84.98 +2.18% today but -8.76% over past month, near Aug lows on oversupply expectations (TradingEconomics 12/16)",
+      "atr": 3.48,
+      "close": 146.63,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.099
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 256.57,
+      "stop": 266.11,
+      "target": 237.49,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down 11% from Oct 6 record; Dow -800pts Dec 15 wiped 2026 gains (Investopedia/CNBC 12/15-16)",
+      "atr": 4.77,
+      "close": 256.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0515
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 152.0,
+      "stop": 161.76,
+      "target": 132.48,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 4.88,
+      "close": 152.0,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0473
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 159.19,
+      "stop": 165.64,
+      "target": 146.29,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.23,
+      "close": 159.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0455
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 48.0,
+      "stop": 50.1,
+      "target": 43.8,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.05,
+      "close": 48.0,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0612
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 82.33,
+      "stop": 80.75,
+      "target": 85.48,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 4.85% +0.01 on the day, elevated but not spiking (TradingEconomics 12/16)",
+      "atr": 0.79,
+      "close": 82.33,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0243
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 92.17,
+      "stop": 91.2,
+      "target": 94.11,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 4.85% +0.01 on the day, elevated but not spiking (TradingEconomics 12/16)",
+      "atr": 0.48,
+      "close": 92.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0143
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 127.39,
+      "stop": 135.48,
+      "target": 111.21,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $84.98 intraday bounce but monthly downtrend (TradingEconomics 12/16)",
+      "atr": 4.04,
+      "close": 127.39,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0713
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 262.57,
+      "stop": 282.0,
+      "target": 223.71,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 9.72,
+      "close": 262.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0772
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 349.95,
+      "stop": 314.34,
+      "target": 421.18,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 17.81,
+      "close": 349.95,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1215
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 366.18,
+      "stop": 343.6,
+      "target": 430.5,
+      "rr": 2.85,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 19.18,
+      "close": 366.18,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0041
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLU",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 41.89,
+      "stop": 43.17,
+      "target": 39.03,
+      "rr": 2.24,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.64,
+      "close": 41.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0419
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 626.53,
+      "stop": 657.61,
+      "target": 564.37,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 15.54,
+      "close": 626.53,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0357
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 327.68,
+      "stop": 341.25,
+      "target": 300.55,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 6.78,
+      "close": 327.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0745
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 175.89,
+      "stop": 172.95,
+      "target": 184.72,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.94,
+      "close": 175.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0498
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 113.66,
+      "stop": 111.43,
+      "target": 120.35,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.23,
+      "close": 113.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0301
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 657.72,
+      "stop": 622.45,
+      "target": 763.53,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 27.1,
+      "close": 657.72,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0044
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 87.9,
+      "stop": 90.59,
+      "target": 80.1,
+      "rr": 2.9,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.35,
+      "close": 87.9,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0444
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 250.87,
+      "stop": 242.79,
+      "target": 274.0,
+      "rr": 2.86,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 8.08,
+      "close": 250.87,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.033
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GDX",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 76.47,
+      "stop": 73.28,
+      "target": 84.36,
+      "rr": 2.47,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold ~$3,654-3,700/oz holding near records after strong run (BullionVault/Fortune 12/14-16)",
+      "atr": 3.19,
+      "close": 76.47,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0616
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 339.13,
+      "stop": 331.6,
+      "target": 356.53,
+      "rr": 2.31,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold ~$3,654/oz elevated (BullionVault 12/16)",
+      "atr": 7.53,
+      "close": 339.13,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0159
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 38.58,
+      "stop": 41.93,
+      "target": 34.48,
+      "rr": 1.22,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold ~$3,654-3,700/oz holding near records after strong run (BullionVault/Fortune 12/14-16)",
+      "atr": 1.68,
+      "close": 38.58,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0526
+      }
+    }
+  ]
+}
