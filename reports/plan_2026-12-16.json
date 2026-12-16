@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-16",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 103854.45,
+  "spy_ret20": -0.0694,
+  "regime_file": "reports/regime_2026-12-16.json",
+  "regime_sha": "8a40dd15f7c2bdca",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2026-12-31",
+  "exclusions": {},
+  "warnings": [],
+  "trading_days_since_last_AB": 2,
+  "run": "decision",
+  "day_pnl_pct": -0.0017,
+  "halted": false,
+  "open_positions": 5,
+  "open_risk_dollars": 2010.67,
+  "plan": [],
+  "blocked": [
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 691.1,
+      "stop": 714.71,
+      "target": 643.88,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down 11% from Oct 6 record; Dow -800pts Dec 15 wiped 2026 gains (Investopedia/CNBC 12/15-16)",
+      "atr": 11.81,
+      "close": 688.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0494
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 476.92,
+      "stop": 491.55,
+      "target": 447.66,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 down 11% from Oct 6 record; Dow -800pts Dec 15 wiped 2026 gains (Investopedia/CNBC 12/15-16)",
+      "atr": 7.31,
+      "close": 477.56,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.059
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 52.75,
+      "stop": 54.53,
+      "target": 49.19,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "Bank stocks flounder, Dow -500pts Dec 13 (CNBC 12/13)",
+      "atr": 0.89,
+      "close": 52.81,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0632
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 30.48,
+      "stop": 30.21,
+      "target": 31.02,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "Dollar strong, EUR/USD 1.0718 down 0.41% (TradingEconomics 12/16)",
+      "atr": 0.14,
+      "close": 30.26,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0104
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 421.49,
+      "stop": 451.62,
+      "target": 361.24,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 15.06,
+      "close": 422.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1145
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "META",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 676.47,
+      "stop": 703.57,
+      "target": 595.16,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "Nasdaq -2.5% last week, tech selloff into/before Oracle earnings (CNBC 12/13-14); futures slightly up premarket 12/16 (Yahoo)",
+      "atr": 27.1,
+      "close": 657.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0044
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
