@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-17",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 102813.07,
+  "spy_ret20": -0.0495,
+  "regime_file": "reports/regime_2026-12-17.json",
+  "regime_sha": "2cd20295b26c9870",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-04",
+  "exclusions": {},
+  "warnings": [],
+  "trading_days_since_last_AB": 3,
+  "run": "decision",
+  "day_pnl_pct": -0.0086,
+  "halted": false,
+  "open_positions": 4,
+  "open_risk_dollars": 1837.42,
+  "plan": [
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 48.21,
+      "stop": 50.17,
+      "target": 44.3,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "Industrials and materials fell ~2% Tue on growth concerns (Schwab 12/15)",
+      "atr": 0.98,
+      "close": 47.94,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0742
+      },
+      "quota": false,
+      "shares": 262,
+      "risk_dollars": 513.52,
+      "action": "planned",
+      "block_reason": null,
+      "risk_pct": 0.005,
+      "equity_at_plan": 102813.07
+    }
+  ],
+  "blocked": [
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 297.28,
+      "stop": 311.17,
+      "target": 269.5,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed",
+      "atr": 6.94,
+      "close": 292.01,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0661
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 381.67,
+      "stop": 346.73,
+      "target": 451.55,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 17.47,
+      "close": 360.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1401
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 53.74,
+      "stop": 55.45,
+      "target": 50.33,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed",
+      "atr": 0.85,
+      "close": 53.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0539
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 30.45,
+      "stop": 30.16,
+      "target": 31.03,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 106.14 near 52-wk high 106.65 (MarketWatch 12/17) but down 0.45% today",
+      "atr": 0.14,
+      "close": 30.5,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0194
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 435.8,
+      "stop": 464.34,
+      "target": 378.72,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 14.27,
+      "close": 422.29,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0777
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 115.08,
+      "stop": 112.5,
+      "target": 121.82,
+      "rr": 2.61,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.02,
+      "close": 113.33,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.029
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 135.66,
+      "stop": 143.29,
+      "target": 126.79,
+      "rr": 1.16,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "Brent $88.07 +2.20% (TradingEconomics 12/17); WTI futures $79.85 +4.96% (Google Finance 12/16)",
+      "atr": 4.09,
+      "close": 132.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0356
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 3,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 380.19,
+      "stop": 343.87,
+      "target": 430.5,
+      "rr": 1.38,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 18.16,
+      "close": 363.56,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0417
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}

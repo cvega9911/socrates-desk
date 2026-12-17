@@ -1,0 +1,8 @@
+{
+  "symbol": "XLB",
+  "p_target": 0.33,
+  "thesis": "Tier A short scoring 9/10 on trend 2 and regime 2: materials are in a confirmed downtrend (industrial/materials fell ~2% Tue per Schwab 12/15) with reward/risk 2.0 and volume confirming, shorting the sector rebound attempt at 48.21.",
+  "invalidation": "XLB closing back above the 50.17 stop, or a sustained reclaim of the 10-day swing high that would negate the downtrend.",
+  "dissent": "Fails if XLB closes above 48.21 on a broad risk-on day with cyclical buying, or if a materials-specific catalyst (tariff relief on inputs, China stimulus) lifts the sector before 44.30 is reached.",
+  "earnings_checked": false
+}

@@ -1,19 +1,63 @@
 {
   "date": "2026-12-17",
   "themes": {
-    "broad": {"long": 1, "short": 1, "why": "S&P -1.30% Tue to 6,893, correction -11.8% from Oct 6 high (Schwab 12/15); futures +1.67% Wed (Google Finance 12/16)"},
-    "tech": {"long": 2, "short": 0, "why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)"},
-    "energy": {"long": 2, "short": 0, "why": "Brent $88.07 +2.20% (TradingEconomics 12/17); WTI futures $79.85 +4.96% (Google Finance 12/16)"},
-    "bonds": {"long": 0, "short": 2, "why": "10Y yield 4.94% +4bp Wed (TradingEconomics 12/17); prices falling, yields rising"},
-    "dollar": {"long": 1, "short": 1, "why": "DXY near 52-wk high 106.65 but -0.45% Wed to 106.14 (MarketWatch 12/17)"},
-    "metals": {"long": 1, "short": 1, "why": "Gold $3,676 -1.46% Tue, +0.5% Wed (USA Today / NDTV 12/17); dollar strength headwind"},
-    "financials": {"long": 1, "short": 1, "why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed"},
-    "cyclicals": {"long": 0, "short": 2, "why": "Industrials and materials fell ~2% Tue on growth concerns (Schwab 12/15)"}
+    "broad": {
+      "long": 1,
+      "short": 1,
+      "why": "S&P -1.30% Tue to 6,893, futures +0.98% premarket (CNN 8:45 AM); correction -11.8% from Oct high"
+    },
+    "tech": {
+      "long": 2,
+      "short": 0,
+      "why": "XLK leading Wed, semis +4.66% premarket (CNN 8:45 AM); NVDA up, chip rally continues"
+    },
+    "energy": {
+      "long": 2,
+      "short": 0,
+      "why": "Brent 8.86 +3.11% (CNN 8:50 AM), WTI 1.21 +3.66%; oil continuing rally"
+    },
+    "bonds": {
+      "long": 0,
+      "short": 2,
+      "why": "10Y yield 4.947% +0.059% (CNN 9:00 AM); rates rising, prices falling"
+    },
+    "dollar": {
+      "long": 1,
+      "short": 1,
+      "why": "DXY 106.14 near 52-wk high 106.65 but -0.45% Wed (MarketWatch 12/17)"
+    },
+    "metals": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold ,694.70 +1.54% (CNN 8:50 AM); silver 3.57 +4.31%; dollar steady"
+    },
+    "financials": {
+      "long": 1,
+      "short": 1,
+      "why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed"
+    },
+    "cyclicals": {
+      "long": 0,
+      "short": 2,
+      "why": "Industrials -2% Tue, today rebounding with futures +0.38% (CNN 8:45 AM); mixed tone"
+    }
   },
   "symbols": {
-    "UUP": {"long": 1, "short": 1, "why": "DXY 106.14 near 52-wk high 106.65 (MarketWatch 12/17) but down 0.45% today"},
-    "GLD": {"long": 1, "short": 1, "why": "Gold $3,676.28 (USA Today 12/17), -2% Tue then steadying; dollar strong"},
-    "NVDA": {"long": 2, "short": 0, "why": "NVDA +4.65% premarket Thu (Yahoo Finance 12/17), leading chip rebound"}
+    "UUP": {
+      "long": 1,
+      "short": 1,
+      "why": "DXY near 52-wk high but down 0.45% Wed; stable tone"
+    },
+    "GLD": {
+      "long": 1,
+      "short": 1,
+      "why": "Gold ,694.70 +1.54% premarket (CNN 8:50 AM); stabilizing after -2% Tue"
+    },
+    "NVDA": {
+      "long": 2,
+      "short": 0,
+      "why": "NVDA +4.66% premarket (CNN 8:45 AM), chip rally continues"
+    }
   },
   "catalysts": [
     "Micron (MU) fiscal Q1 earnings after close 12/17, options pricing ~7% move (Yahoo Finance 12/16)",
