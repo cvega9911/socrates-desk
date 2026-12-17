@@ -1483,5 +1483,38 @@ ok(all(t["rr"] >= D.MIN_RR for t in tr_r), "backtest random picks obey the R:R g
 ic = BT.block_test(BT.daily_ic(BT.best_per_symbol(cdone), "score"))
 ok(abs(ic[0]) < 0.1 and ic[1] > 10, "backtest on random data finds no strong score signal (as it should)")
 
+# ---------------- slow trend comparison (never trades) ----------------
+print("trend comparison")
+import trend_compare as TC   # noqa: E402
+import pandas as pd   # noqa: E402
+tc_frames = BT.synthetic_frames(bt_syms, start="2018-01-02", end="2022-12-30", seed=8)
+tc_px = BT.closes_table(tc_frames)
+me_rows = TC.month_end_rows(tc_px.index)
+ok(len(me_rows) > 50 and all(tc_px.index[i].month != tc_px.index[i + 1].month for i in me_rows),
+   "trend comparison rebalances on the last trading day of each month")
+tg12 = TC.targets(tc_px, "tsmom12")
+ok(min(tg12) >= 240, "trend comparison waits for a full year of history before its first 12-month signal")
+ok(all(abs(w).sum() <= TC.MAX_GROSS["tsmom12"] + 1e-9 for w in tg12.values()), "long/short trend never exceeds 2x exposure")
+tgl = TC.targets(tc_px, "long12")
+ok(all((w >= 0).all() and w.sum() <= 1 + 1e-9 for w in tgl.values()), "long-only trend never shorts and never uses margin")
+i_mid = me_rows[30]
+mut_px = tc_px.copy()
+mut_px.iloc[i_mid + 1:] *= 2.5
+mut_px.iloc[i_mid + 40:] *= 0.3
+for kind in ("tsmom12", "blend", "long12"):
+    a_, b_ = TC.targets(tc_px, kind), TC.targets(mut_px, kind)
+    ok(all(np.allclose(a_[i], b_[i]) for i in a_ if i <= i_mid), f"trend comparison ({kind}) has no look-ahead")
+r0, t0, _ = TC.run_weights(tc_px, tg12, 0.0)
+r5, t5, _ = TC.run_weights(tc_px, tg12, 50.0)
+ok(t0 > 0 and r5.sum() < r0.sum(), "trend comparison charges costs on what it trades")
+dd_s = pd.Series([0.10, -0.5] + [0.0] * 80, index=pd.bdate_range("2020-01-01", periods=82))
+ok(abs(TC.perf(dd_s)["maxdd"] + 0.5) < 1e-9, "trend comparison measures worst drawdown correctly")
+v1d = BT.v1_daily_returns(bt_P["SPY"]["dates"], int(cdone["k"].min()), days_n - 1, cu_s)
+ok(len(v1d) == days_n - 1 - int(cdone["k"].min()), "v1.0 equity converts to one return per trading day")
+tc_rows, tc_start, tc_end = TC.compare(tc_px, 5.0, tc_px["SPY"].pct_change().dropna() * 0.5, tc_px["SPY"].pct_change().dropna())
+ok(all(len(r["daily"]) and r["daily"].index[0] > tc_start and r["daily"].index[-1] <= tc_end for r in tc_rows),
+   "every line in the trend comparison is measured on the same window")
+ok(any("2b." in x for x in TC.report_lines(tc_rows, tc_start, tc_end, 5.0)), "trend comparison writes its report section")
+
 shutil.rmtree(TMP)
 print(f"\nALL {passed} CHECKS PASSED")

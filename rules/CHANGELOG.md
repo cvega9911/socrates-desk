@@ -61,3 +61,9 @@ trade, or changes to logging/measurement that do not affect which trades are tak
     and daily halt are not modeled. It reads market data only: no orders, no journal writes.
   - Estimated trading costs (desk.COST_BPS, 5 bps a side) are shown in review section 5c and charged in the
     backtest. The primary test in 5b is unchanged.
+- 2026-12-16 (measurement only; trades unchanged, still v1.0):
+  - The backtest also runs a slow trend comparison on the 21 ETFs (scripts/trend_compare.py): 12-month time series
+    momentum (Moskowitz, Ooi & Pedersen 2012), the 1/3/12-month blend (Hurst, Ooi & Pedersen 2017) and a long-only
+    version, rebalanced monthly, rules taken from the papers with nothing tuned. It never trades. It answers whether
+    the slow version of the desk's one working factor beats v1.0's 10-day version.
+  - backtest.py skips a symbol that returns no bars (and says which) instead of crashing.

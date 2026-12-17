@@ -28,6 +28,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import desk as D  # noqa: E402
+import trend_compare as TC  # noqa: E402
 
 HORIZON = D.TIME_STOP_DAYS
 REGIME_PTS = 1               # neutral: the backtest can't know what Socrates would have written
@@ -66,6 +67,28 @@ def fetch_frames(start, symbols, refresh=False):
     if missing:
         print("WARNING: no price bars came back for " + ", ".join(missing) + ". They are left out of this run.")
     return frames, feed
+
+
+def fetch_total_return_closes(start, symbols, refresh=False):
+    """Closes adjusted for splits AND dividends, for the slow trend comparison only (positions held for months)."""
+    CACHE.mkdir(exist_ok=True)
+    today = D.today_str()
+    path = CACHE / f"backtest_closes_tr_{start}_{today}.json"
+    if path.exists() and not refresh:
+        raw = json.loads(path.read_text())
+    else:
+        raw = D.broker().daily_bars(list(symbols), start + "T00:00:00Z", D.bars_end(), adjustment="all")
+        if all(raw.get(s) for s in symbols):
+            path.write_text(json.dumps(raw))
+    return closes_table({s: D.completed(D.bars_to_df(raw[s]), dt.date.fromisoformat(today))
+                         for s in symbols if raw.get(s)})
+
+
+def closes_table(frames):
+    """{symbol: bars DataFrame} -> one close per day per symbol (DatetimeIndex rows)."""
+    cols = {s: pd.Series(df["close"].astype(float).values, index=pd.to_datetime(df["date"]))
+            for s, df in frames.items() if not df.empty}
+    return pd.DataFrame(cols).sort_index()
 
 
 def synthetic_frames(symbols, start="2016-01-01", end="2026-06-30", seed=11):
@@ -399,6 +422,26 @@ def bucket_table(df, col, label):
 
 
 # ---------------------------------------------------------------- report
+def v1_daily_returns(days, first_k, last_k, curve):
+    """v1.0's paper equity as daily returns (the curve has one value per day from first_k, plus a final one)."""
+    idx = pd.to_datetime([days[k] for k in range(first_k, last_k + 1)])
+    eq = pd.Series(curve[:len(idx)], index=idx)
+    return eq.pct_change().dropna()
+
+
+def trend_section(args, frames, days, first_k, last_k, curve):
+    etfs = [s for s in D.ETFS]
+    if args.synthetic:
+        px = closes_table({s: frames[s] for s in etfs if s in frames})
+    else:
+        px = fetch_total_return_closes(args.start, etfs, args.refresh)
+    if "SPY" not in px:
+        return ["## 2b. Comparison: slow trend following", "", "Skipped: no SPY closes.", ""], []
+    rows, start, end = TC.compare(px, args.cost_bps, v1_daily_returns(days, first_k, last_k, curve),
+                                  px["SPY"].pct_change().dropna())
+    return TC.report_lines(rows, start, end, args.cost_bps), rows
+
+
 def run(args):
     symbols = list(D.ETFS) if args.etfs_only else list(D.UNIVERSE)
     if "SPY" not in symbols:
@@ -440,6 +483,8 @@ def run(args):
     spy_ret = float(spy_c[k1] / spy_c[k0] - 1)
     spy_cagr = (1 + spy_ret) ** (1 / years) - 1 if years > 0 else float("nan")
 
+    trend_L, trend_rows = trend_section(args, frames, days, int(cands["k"].min()), k1, strat_curve)
+
     bp = best_per_symbol(cands)
     bp = bp.assign(score_pullback=bp["score"] - bp["momentum"] + bp["pullback"])
     ic_cur = block_test(daily_ic(bp, "score"))
@@ -479,6 +524,7 @@ def run(args):
           f"- SPY buy-and-hold over the same days: {spy_ret:+.0%} total, {spy_cagr:+.1%} a year. Not a fair race: the "
           "desk risks under 2.5% of the account at a time and is long and short, so it should be judged on R.",
           ""]
+    L += trend_L
     if len(st_df):
         st_df["year"] = st_df["date"].str[:4]
         L += ["## 3. v1.0 trades by year (does it hold up in different markets?)", "",
@@ -529,6 +575,9 @@ def run(args):
     if len(st_df):
         st_df.drop(columns=["year"]).to_csv(D.REPORTS / f"backtest_{today}_{tag}_trades.csv", index=False)
     print("\n".join(L[:16]))
+    for r in trend_rows:
+        if r["key"] in ("tsmom12", "blend", "long12", "v1", "spy"):
+            print(f"  {r['label']:<45s} Sharpe {r['sharpe']:+.2f}  {r['cagr']:+.1%} a year  worst drawdown {r['maxdd']:.0%}")
     print(f"\nFull report: {out.relative_to(D.ROOT)}")
     return {"strategy": S, "random_avg": ravg, "pct": pct, "p": p_one, "ic": ic_cur, "ic_alt": ic_alt,
             "cands": cands, "report": out}

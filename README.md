@@ -7,7 +7,7 @@ A paper-trading research experiment run by Socrates (a locally deployed Hermes a
 ```
 socrates-desk/
   rules/      the system prompt (v1.0, read-only) + CHANGELOG.md
-  scripts/    score.py, place.py, sync.py, review.py, control.py, backtest.py, commit.sh, secret_scan.sh (+ broker.py, desk.py helpers)
+  scripts/    score.py, place.py, sync.py, review.py, control.py, backtest.py, trend_compare.py, commit.sh, secret_scan.sh (+ broker.py, desk.py helpers)
   journal/    candidates.jsonl, trades.jsonl, control.jsonl, weekly.md  (written only by scripts)
   reports/    daily briefings, plans, regime files, weekly reports, backtest reports
   tests/      offline test suites (no Alpaca needed): test_desk.py and test_commit.sh
@@ -97,6 +97,8 @@ The live test takes months to say anything, so I added a backtest that replays v
 Each run writes `reports/backtest_<date>_<run>.md` plus a CSV of every trade the desk would have taken. The headline question is the same one the live review asks: does v1.0 beat 200 random portfolios that follow the same entry, stop, target, exit and risk rules? It also breaks the results out by year, by side, by score and by factor, and it answers the two open questions from 5d (pullback vs momentum, wider stops) with years of data instead of weeks.
 
 What it can't test (no time machine for these): Socrates' regime points (every day is scored neutral, so the top score is 9), past earnings dates, the shortable check and the daily halt. The stock list also has hindsight baked in (NVDA didn't make the list by accident), which is why I trust the ETF run more. Costs are charged at 5 bps a side on top of the live entry slip, and `--cost-bps` changes that.
+
+Every run also adds a comparison (section 2b of the report) that never trades: trend following done the way the research does it, on the same 21 ETFs. That means a 12 month signal, positions held a month at a time, no stops, and every ETF sized to the same risk (Moskowitz 2012, plus the 1/3/12 month blend from Hurst 2017 and a long only version). Trend was the one factor that held up in v1.0, and the papers behind it hold for months, not 10 days. This line shows whether the slow version beats the fast one on the same history (nothing in it was tuned to this data, so that the comparison stays honest).
 
 A good backtest makes the live test worth continuing. It doesn't replace it.
 
