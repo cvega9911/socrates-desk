@@ -100,6 +100,27 @@ What it can't test (no time machine for these): Socrates' regime points (every d
 
 A good backtest makes the live test worth continuing. It doesn't replace it.
 
+### What the first backtest found (December 2026)
+
+I ran both versions on April 2016 through November 2026 (full reports: [ETFs](reports/backtest_2026-12-16_etfs.md) and [all 31 symbols](reports/backtest_2026-12-16_all.md)). Short answer: no proven edge.
+
+| Run | Trades | v1.0 avg per trade | Random portfolios (median) | v1.0 beat | p |
+|---|---|---|---|---|---|
+| 21 ETFs | 1,743 | -0.080R | -0.105R | 82% of them | 0.19 |
+| All 31 symbols | 1,735 | -0.059R | -0.096R | 88% of them | 0.12 |
+
+R is one unit of planned risk (-0.080R means losing, on average, 8% of what each trade put at risk). Both runs are after costs. The bar I set ahead of time was beating 95% of the random portfolios, and neither run cleared it. v1.0 lost less than random picking did, but losing a little slower than a coin flip isn't a strategy. The random portfolios lost money too, which tells me the setup itself (tight stops, the 10 day time stop and trading costs) is a headwind before the score even gets a say.
+
+Three things showed up in both runs:
+
+- **Trend is the one factor that earned its points.** Candidates with no trend points averaged -0.130R in the full run, against -0.056R for full trend points (-0.112R vs -0.078R on the ETFs).
+- **The volume point didn't help.** Candidates that got it did a little worse than the ones that didn't.
+- **Shorts lost money.** Longs came out around break even and shorts lost 0.18R to 0.19R a trade. Ten years of mostly rising markets will do that (and this data shows dividends as price drops, which flatters the shorts and probably makes the real gap wider).
+
+On the two open questions from 5d, pullback did worse than momentum in both runs, and stops 25% wider did slightly better (about 0.02R a trade). Higher scores also lined up with slightly better results, but the effect is tiny (a correlation of about 0.02) and I looked at a lot of tables to find it.
+
+What changes because of this: nothing yet. v1.0 stays frozen until 40 closed live trades. After that, these findings are the starting point for a v1.1 proposal (volume and shorts are the first things I'd question), and the live trades get to say whether I'm right. Rewriting the rules now to fit what one stretch of history did would be the exact mistake the random control group is there to catch.
+
 ## 8. Rules about the rules
 
 No trading-rule changes until 40 closed A+B trades. A change means: edit the prompt, bump `rules_version.txt` AND `RULES_VERSION` in `scripts/desk.py` together (v1.1; the scripts refuse to run if they disagree, so the text file alone can't reset the scorecard), record it in `rules/CHANGELOG.md`, commit. The review compares only trades from the current version. Measurement only changes (logging, reports) are recorded in the changelog but don't change which trades are taken (for continuity purposes).
