@@ -52,10 +52,20 @@ def fetch_frames(start, symbols, refresh=False):
         b = D.broker()
         raw = b.daily_bars(list(symbols), start + "T00:00:00Z", D.bars_end(), adjustment="split")
         feed = getattr(b, "bars_feed", "?")
-        path.write_text(json.dumps(raw))
+        if all(raw.get(s) for s in symbols):      # never cache a download with a hole in it
+            path.write_text(json.dumps(raw))
     today_d = dt.date.fromisoformat(today)
-    frames = {s: D.completed(D.bars_to_df(raw.get(s, [])), today_d) for s in symbols}
-    return {s: df for s, df in frames.items() if not df.empty}, feed
+    frames, missing = {}, []
+    for s in symbols:
+        bars = raw.get(s) or []
+        df = D.completed(D.bars_to_df(bars), today_d) if bars else None
+        if df is None or df.empty:
+            missing.append(s)
+        else:
+            frames[s] = df
+    if missing:
+        print("WARNING: no price bars came back for " + ", ".join(missing) + ". They are left out of this run.")
+    return frames, feed
 
 
 def synthetic_frames(symbols, start="2016-01-01", end="2026-06-30", seed=11):
