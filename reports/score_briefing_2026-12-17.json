@@ -1,0 +1,965 @@
+{
+  "date": "2026-12-17",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 103242.44,
+  "spy_ret20": -0.0495,
+  "regime_file": "reports/regime_2026-12-17.json",
+  "regime_sha": "2cd20295b26c9870",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-04",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 696.15,
+      "stop": 717.98,
+      "target": 652.49,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P -1.30% Tue to 6,893, correction -11.8% from Oct 6 high (Schwab 12/15); futures +1.67% Wed (Google Finance 12/16)",
+      "atr": 10.92,
+      "close": 696.15,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0395
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 47.94,
+      "stop": 49.9,
+      "target": 44.03,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "Industrials and materials fell ~2% Tue on growth concerns (Schwab 12/15)",
+      "atr": 0.98,
+      "close": 47.94,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0742
+      }
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 292.01,
+      "stop": 305.9,
+      "target": 264.23,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed",
+      "atr": 6.94,
+      "close": 292.01,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0661
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 360.68,
+      "stop": 325.74,
+      "target": 430.56,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 17.47,
+      "close": 360.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1401
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 53.17,
+      "stop": 54.88,
+      "target": 49.76,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed",
+      "atr": 0.85,
+      "close": 53.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0539
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 696.15,
+      "stop": 717.98,
+      "target": 652.49,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P -1.30% Tue to 6,893, correction -11.8% from Oct 6 high (Schwab 12/15); futures +1.67% Wed (Google Finance 12/16)",
+      "atr": 10.92,
+      "close": 696.15,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0395
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 47.94,
+      "stop": 49.9,
+      "target": 44.03,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "Industrials and materials fell ~2% Tue on growth concerns (Schwab 12/15)",
+      "atr": 0.98,
+      "close": 47.94,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0742
+      }
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 292.01,
+      "stop": 305.9,
+      "target": 264.23,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed",
+      "atr": 6.94,
+      "close": 292.01,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0661
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 360.68,
+      "stop": 325.74,
+      "target": 430.56,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 17.47,
+      "close": 360.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1401
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 53.17,
+      "stop": 54.88,
+      "target": 49.76,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed",
+      "atr": 0.85,
+      "close": 53.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0539
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 160.12,
+      "stop": 166.04,
+      "target": 148.28,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "Industrials and materials fell ~2% Tue on growth concerns (Schwab 12/15)",
+      "atr": 2.96,
+      "close": 160.12,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0502
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 81.64,
+      "stop": 80.1,
+      "target": 84.72,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield 4.94% +4bp Wed (TradingEconomics 12/17); prices falling, yields rising",
+      "atr": 0.77,
+      "close": 81.64,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.007
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 91.79,
+      "stop": 90.87,
+      "target": 93.62,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield 4.94% +4bp Wed (TradingEconomics 12/17); prices falling, yields rising",
+      "atr": 0.46,
+      "close": 91.79,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0058
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 30.5,
+      "stop": 30.21,
+      "target": 31.08,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 106.14 near 52-wk high 106.65 (MarketWatch 12/17) but down 0.45% today",
+      "atr": 0.14,
+      "close": 30.5,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0194
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 422.29,
+      "stop": 450.83,
+      "target": 365.21,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 14.27,
+      "close": 422.29,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0777
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 146.9,
+      "stop": 153.72,
+      "target": 133.26,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $88.07 +2.20% (TradingEconomics 12/17); WTI futures $79.85 +4.96% (Google Finance 12/16)",
+      "atr": 3.41,
+      "close": 146.9,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1005
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 258.54,
+      "stop": 267.37,
+      "target": 240.88,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P -1.30% Tue to 6,893, correction -11.8% from Oct 6 high (Schwab 12/15); futures +1.67% Wed (Google Finance 12/16)",
+      "atr": 4.41,
+      "close": 258.54,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.051
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 479.43,
+      "stop": 492.78,
+      "target": 452.74,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P -1.30% Tue to 6,893, correction -11.8% from Oct 6 high (Schwab 12/15); futures +1.67% Wed (Google Finance 12/16)",
+      "atr": 6.67,
+      "close": 479.43,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0555
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 57.19,
+      "stop": 59.63,
+      "target": 52.32,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent $88.07 +2.20% (TradingEconomics 12/17); WTI futures $79.85 +4.96% (Google Finance 12/16)",
+      "atr": 1.22,
+      "close": 57.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0896
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 432.29,
+      "stop": 472.23,
+      "target": 352.41,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 19.97,
+      "close": 432.29,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.008
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 326.57,
+      "stop": 339.23,
+      "target": 301.25,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 6.33,
+      "close": 326.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.073
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 123.28,
+      "stop": 137.58,
+      "target": 94.68,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "NVDA +4.65% premarket Thu (Yahoo Finance 12/17), leading chip rebound",
+      "atr": 7.15,
+      "close": 123.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0718
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 677.91,
+      "stop": 626.52,
+      "target": 779.82,
+      "rr": 1.98,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 25.69,
+      "close": 677.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0411
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 250.29,
+      "stop": 242.93,
+      "target": 272.38,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 7.36,
+      "close": 250.29,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0282
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 638.94,
+      "stop": 624.47,
+      "target": 676.49,
+      "rr": 2.59,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 14.47,
+      "close": 638.94,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0226
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 132.34,
+      "stop": 140.51,
+      "target": 115.99,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Brent $88.07 +2.20% (TradingEconomics 12/17); WTI futures $79.85 +4.96% (Google Finance 12/16)",
+      "atr": 4.09,
+      "close": 132.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0356
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 266.0,
+      "stop": 284.21,
+      "target": 229.59,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 9.1,
+      "close": 266.0,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0585
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 38.25,
+      "stop": 41.4,
+      "target": 34.48,
+      "rr": 1.2,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,676 -1.46% Tue, +0.5% Wed (USA Today / NDTV 12/17); dollar strength headwind",
+      "atr": 1.57,
+      "close": 38.25,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1002
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 176.34,
+      "stop": 173.37,
+      "target": 185.25,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.97,
+      "close": 176.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0406
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 363.56,
+      "stop": 343.6,
+      "target": 423.44,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 18.16,
+      "close": 363.56,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0417
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 87.72,
+      "stop": 90.48,
+      "target": 80.1,
+      "rr": 2.77,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.38,
+      "close": 87.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0402
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 156.54,
+      "stop": 151.89,
+      "target": 169.31,
+      "rr": 2.75,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)",
+      "atr": 4.65,
+      "close": 156.54,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0269
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 41.96,
+      "stop": 43.23,
+      "target": 39.03,
+      "rr": 2.3,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.64,
+      "close": 41.96,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0403
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 335.09,
+      "stop": 349.22,
+      "target": 313.96,
+      "rr": 1.5,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,676.28 (USA Today 12/17), -2% Tue then steadying; dollar strong",
+      "atr": 7.06,
+      "close": 335.09,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.05
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 113.33,
+      "stop": 111.31,
+      "target": 119.39,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.02,
+      "close": 113.33,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.029
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 75.78,
+      "stop": 72.88,
+      "target": 84.36,
+      "rr": 2.96,
+      "tier": "shadow",
+      "theme": "metals",
+      "regime_why": "Gold $3,676 -1.46% Tue, +0.5% Wed (USA Today / NDTV 12/17); dollar strength headwind",
+      "atr": 2.9,
+      "close": 75.78,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.1007
+      }
+    }
+  ]
+}

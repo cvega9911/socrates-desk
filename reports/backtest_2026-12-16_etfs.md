@@ -1,6 +1,6 @@
 # Backtest of rules v1.0: etfs, 2016-04-01 to 2026-12-01
 
-Run 2026-12-16. Data: sip daily bars, split-adjusted. 21 symbols. Costs 5 bps per side on top of the live 0.05% entry slip. Regime points fixed at neutral (1), so the top score is 9. Self-check: 300 samples matched the live code exactly.
+Run 2026-12-16. Data: cache daily bars, split-adjusted. 21 symbols. Costs 5 bps per side on top of the live 0.05% entry slip. Regime points fixed at neutral (1), so the top score is 9. Self-check: 300 samples matched the live code exactly.
 
 ## 1. The verdict: v1.0 vs random picks under the same rules
 
@@ -14,6 +14,39 @@ Run 2026-12-16. Data: sip daily bars, split-adjusted. 21 symbols. Costs 5 bps pe
 - v1.0: ending equity $53,382, -5.7% a year, worst drawdown -49.0%. Exits: 168 targets, 705 stops, 870 time stops.
 - Random portfolios: median -5.4% a year (every random pick sized like a tier A trade).
 - SPY buy-and-hold over the same days: +257% total, +12.7% a year. Not a fair race: the desk risks under 2.5% of the account at a time and is long and short, so it should be judged on R.
+
+## 2b. Comparison: slow trend following on the same 21 ETFs (never trades)
+
+Trend was the one v1.0 factor that held up, but the research behind it holds positions for months, with no tight stops. These lines run that version, rules taken straight from the papers with nothing tuned on this data, at the same cost (5 bps per side on every dollar traded). Prices include dividends here. Window: 2017-01-31 to 2026-12-01 (the 12-month signal needs a year of history first), the same for every line.
+
+| Strategy | per year (CAGR) | volatility | Sharpe | worst drawdown | traded / yr | avg exposure |
+|---|---|---|---|---|---|---|
+| Trend 12m, long and short (Moskowitz 2012) | +5.5% | 13.4% | 0.43 | -30.1% | 6.5x | 1.95x |
+| Trend 1/3/12m blend (Hurst 2017) | +2.1% | 13.6% | 0.17 | -34.3% | 16.2x | 1.66x |
+| Trend 12m, long only (cash when down) | +8.3% | 8.9% | 0.91 | -17.0% | 3.0x | 0.96x |
+| Buy and hold, 21 ETFs equal weight | +12.8% | 12.7% | 1.00 | -28.9% | 0.5x | 1.00x |
+| Rules v1.0 (this backtest) | -4.7% | 7.0% | -0.68 | -43.4% | n/a | n/a |
+| SPY buy and hold | +14.4% | 15.5% | 0.93 | -33.8% | n/a | n/a |
+
+By year:
+
+| Year | Trend 12m, long and short | Trend 1/3/12m blend | Trend 12m, long only | Rules v1.0 | SPY buy and hold |
+|---|---|---|---|---|---|
+| 2017 | +19.5% | +25.7% | +16.2% | -10.7% | +19.6% |
+| 2018 | -9.6% | -6.3% | -7.3% | -0.3% | -5.0% |
+| 2019 | +6.4% | -4.1% | +15.5% | -2.7% | +31.1% |
+| 2020 | -2.3% | +14.9% | +6.7% | +3.9% | +18.5% |
+| 2021 | +16.0% | +1.0% | +17.1% | -13.9% | +28.6% |
+| 2022 | -6.3% | -11.2% | -7.4% | -2.1% | -18.2% |
+| 2023 | -14.7% | -14.3% | +4.9% | -3.7% | +26.2% |
+| 2024 | +22.0% | +8.8% | +14.4% | -12.7% | +24.9% |
+| 2025 | +16.0% | +13.9% | +15.9% | -4.6% | +17.7% |
+| 2026 | +14.4% | -1.0% | +9.8% | +2.6% | +9.2% |
+
+- Compare on Sharpe (return per unit of risk) more than on yearly return: the lines carry very different amounts of risk. A Sharpe of 0.5 or more held for a decade is good for a single strategy.
+- Long/short trend is capped at 2x exposure (what a margin account allows overnight), long only at 1x. Cash earns nothing here; real cash earns T-bill interest, so long only is understated.
+- v1.0's equity books each trade when it closes and uses split-adjusted prices, same as section 2.
+- This is a benchmark, not a proposal. Switching the desk to it would be a new experiment with its own frozen rules and its own live test.
 
 ## 3. v1.0 trades by year (does it hold up in different markets?)
 

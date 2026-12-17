@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17",
+  "themes": {
+    "broad": {"long": 1, "short": 1, "why": "S&P -1.30% Tue to 6,893, correction -11.8% from Oct 6 high (Schwab 12/15); futures +1.67% Wed (Google Finance 12/16)"},
+    "tech": {"long": 2, "short": 0, "why": "XLK +2.99% Wed leading sector (SSGA 12/16); NVDA +4.65% premarket, chip rally (Yahoo 12/17)"},
+    "energy": {"long": 2, "short": 0, "why": "Brent $88.07 +2.20% (TradingEconomics 12/17); WTI futures $79.85 +4.96% (Google Finance 12/16)"},
+    "bonds": {"long": 0, "short": 2, "why": "10Y yield 4.94% +4bp Wed (TradingEconomics 12/17); prices falling, yields rising"},
+    "dollar": {"long": 1, "short": 1, "why": "DXY near 52-wk high 106.65 but -0.45% Wed to 106.14 (MarketWatch 12/17)"},
+    "metals": {"long": 1, "short": 1, "why": "Gold $3,676 -1.46% Tue, +0.5% Wed (USA Today / NDTV 12/17); dollar strength headwind"},
+    "financials": {"long": 1, "short": 1, "why": "XLF +0.68% Wed (SSGA 12/16); rates backdrop mixed"},
+    "cyclicals": {"long": 0, "short": 2, "why": "Industrials and materials fell ~2% Tue on growth concerns (Schwab 12/15)"}
+  },
+  "symbols": {
+    "UUP": {"long": 1, "short": 1, "why": "DXY 106.14 near 52-wk high 106.65 (MarketWatch 12/17) but down 0.45% today"},
+    "GLD": {"long": 1, "short": 1, "why": "Gold $3,676.28 (USA Today 12/17), -2% Tue then steadying; dollar strong"},
+    "NVDA": {"long": 2, "short": 0, "why": "NVDA +4.65% premarket Thu (Yahoo Finance 12/17), leading chip rebound"}
+  },
+  "catalysts": [
+    "Micron (MU) fiscal Q1 earnings after close 12/17, options pricing ~7% move (Yahoo Finance 12/16)",
+    "Lutnick Commerce hearing 12/17 (Yahoo Finance 12/17)",
+    "Q3 GDP 3rd estimate 12/23 8:30 AM ET (MarketWatch)"
+  ]
+}
