@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-18",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 102220.69,
+  "spy_ret20": -0.0151,
+  "regime_file": "reports/regime_2026-12-18.json",
+  "regime_sha": "f2739cff4ebd4859",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-05",
+  "exclusions": {},
+  "warnings": [],
+  "trading_days_since_last_AB": 1,
+  "run": "decision",
+  "day_pnl_pct": -0.002,
+  "halted": false,
+  "open_positions": 5,
+  "open_risk_dollars": 2350.94,
+  "plan": [],
+  "blocked": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.48,
+      "stop": 30.18,
+      "target": 31.07,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 106.2 +0.17% Dec 18, +2.25% over past month, +7.74% y/y (TradingEconomics 12/18)",
+      "atr": 0.15,
+      "close": 30.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0023
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 384.02,
+      "stop": 346.69,
+      "target": 458.67,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 18.66,
+      "close": 389.05,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.2058
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 667.36,
+      "stop": 636.8,
+      "target": 759.04,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 15.28,
+      "close": 667.39,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.055
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "SMH",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 456.05,
+      "stop": 413.51,
+      "target": 583.67,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 21.27,
+      "close": 468.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1325
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 48.58,
+      "stop": 50.48,
+      "target": 44.78,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.95,
+      "close": 48.47,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0257
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "GLD",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 332.73,
+      "stop": 325.78,
+      "target": 352.91,
+      "rr": 2.9,
+      "tier": "shadow",
+      "theme": "metals",
+      "regime_why": "Gold $3,656 -1.01% Dec 18, down 15.8% y/y and off Jan ATH $5,608 (TradingEconomics 12/18)",
+      "atr": 6.95,
+      "close": 339.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0031
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "XLI",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 164.76,
+      "stop": 170.8,
+      "target": 155.7,
+      "rr": 1.5,
+      "tier": "shadow",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.02,
+      "close": 163.64,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0073
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 388.18,
+      "stop": 424.01,
+      "target": 343.6,
+      "rr": 1.24,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 17.91,
+      "close": 376.03,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0809
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
