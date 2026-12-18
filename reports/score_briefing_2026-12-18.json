@@ -1,0 +1,964 @@
+{
+  "date": "2026-12-18",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 102457.64,
+  "spy_ret20": -0.0151,
+  "regime_file": "reports/regime_2026-12-18.json",
+  "regime_sha": "f2739cff4ebd4859",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-05",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.34,
+      "stop": 30.04,
+      "target": 30.93,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 106.2 +0.17% Dec 18, +2.25% over past month, +7.74% y/y (TradingEconomics 12/18)",
+      "atr": 0.15,
+      "close": 30.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0023
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 389.05,
+      "stop": 351.72,
+      "target": 463.7,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 18.66,
+      "close": 389.05,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.2058
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 667.39,
+      "stop": 636.83,
+      "target": 759.07,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 15.28,
+      "close": 667.39,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.055
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 468.28,
+      "stop": 425.74,
+      "target": 595.9,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 21.27,
+      "close": 468.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1325
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 58.69,
+      "stop": 61.19,
+      "target": 53.7,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Mixed: WTI $80.84 -0.82% on Dec 18 (TradingEconomics), but Iran tanker-attack wave keeps supply-risk bid alive (12/17-18)",
+      "atr": 1.25,
+      "close": 58.69,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0502
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.34,
+      "stop": 30.04,
+      "target": 30.93,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "DXY 106.2 +0.17% Dec 18, +2.25% over past month, +7.74% y/y (TradingEconomics 12/18)",
+      "atr": 0.15,
+      "close": 30.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0023
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 389.05,
+      "stop": 351.72,
+      "target": 463.7,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 18.66,
+      "close": 389.05,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.2058
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 667.39,
+      "stop": 636.83,
+      "target": 759.07,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 15.28,
+      "close": 667.39,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.055
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 468.28,
+      "stop": 425.74,
+      "target": 595.9,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 21.27,
+      "close": 468.28,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1325
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 58.69,
+      "stop": 61.19,
+      "target": 53.7,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Mixed: WTI $80.84 -0.82% on Dec 18 (TradingEconomics), but Iran tanker-attack wave keeps supply-risk bid alive (12/17-18)",
+      "atr": 1.25,
+      "close": 58.69,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0502
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 48.47,
+      "stop": 50.37,
+      "target": 44.67,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.95,
+      "close": 48.47,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0257
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 328.73,
+      "stop": 341.54,
+      "target": 303.11,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 6.4,
+      "close": 328.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0372
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 439.2,
+      "stop": 468.89,
+      "target": 379.82,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 14.84,
+      "close": 439.2,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0054
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 300.9,
+      "stop": 314.97,
+      "target": 272.75,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 7.04,
+      "close": 300.9,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0075
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 150.13,
+      "stop": 156.99,
+      "target": 136.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Mixed: WTI $80.84 -0.82% on Dec 18 (TradingEconomics), but Iran tanker-attack wave keeps supply-risk bid alive (12/17-18)",
+      "atr": 3.43,
+      "close": 150.13,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0676
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLK",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 165.48,
+      "stop": 155.55,
+      "target": 195.28,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 4.97,
+      "close": 165.48,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0732
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 42.72,
+      "stop": 44.07,
+      "target": 39.03,
+      "rr": 2.72,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.68,
+      "close": 42.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0037
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 80.58,
+      "stop": 82.13,
+      "target": 76.43,
+      "rr": 2.68,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield 4.99% on Dec 18, near cycle highs, only -0.06pt over past month (TradingEconomics 12/18)",
+      "atr": 0.78,
+      "close": 80.58,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0119
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 137.77,
+      "stop": 145.53,
+      "target": 118.25,
+      "rr": 2.51,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "+11.86% Thursday to $137.77, biggest single-stock lift of the S&P rally (Moomoo 12/18); -3.1% premarket pullback noted",
+      "atr": 7.76,
+      "close": 137.77,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0972
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 703.8,
+      "stop": 651.3,
+      "target": 779.82,
+      "rr": 1.45,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 26.25,
+      "close": 703.8,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0839
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 54.25,
+      "stop": 56.0,
+      "target": 52.49,
+      "rr": 1.01,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.87,
+      "close": 54.25,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0077
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 88.02,
+      "stop": 90.82,
+      "target": 80.1,
+      "rr": 2.83,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.4,
+      "close": 88.02,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.021
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 91.17,
+      "stop": 90.68,
+      "target": 92.49,
+      "rr": 2.69,
+      "tier": "B",
+      "theme": "bonds",
+      "regime_why": "10Y yield 4.99% on Dec 18, near cycle highs, only -0.06pt over past month (TradingEconomics 12/18)",
+      "atr": 0.48,
+      "close": 91.17,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0038
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 136.02,
+      "stop": 140.27,
+      "target": 126.79,
+      "rr": 2.17,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Mixed: WTI $80.84 -0.82% on Dec 18 (TradingEconomics), but Iran tanker-attack wave keeps supply-risk bid alive (12/17-18)",
+      "atr": 4.25,
+      "close": 136.02,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0023
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 177.8,
+      "stop": 183.78,
+      "target": 165.19,
+      "rr": 2.11,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.99,
+      "close": 177.8,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0102
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 77.26,
+      "stop": 82.57,
+      "target": 67.93,
+      "rr": 1.76,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,656 -1.01% Dec 18, down 15.8% y/y and off Jan ATH $5,608 (TradingEconomics 12/18)",
+      "atr": 2.66,
+      "close": 77.26,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0157
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 39.29,
+      "stop": 42.25,
+      "target": 34.48,
+      "rr": 1.63,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3,656 -1.01% Dec 18, down 15.8% y/y and off Jan ATH $5,608 (TradingEconomics 12/18)",
+      "atr": 1.48,
+      "close": 39.29,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0005
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 490.23,
+      "stop": 504.2,
+      "target": 475.61,
+      "rr": 1.05,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 6.99,
+      "close": 490.23,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0027
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 259.43,
+      "stop": 266.73,
+      "target": 237.52,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 7.3,
+      "close": 259.43,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0382
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SPY",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 719.14,
+      "stop": 695.79,
+      "target": 781.62,
+      "rr": 2.68,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 11.68,
+      "close": 719.14,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0222
+      }
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 264.92,
+      "stop": 273.94,
+      "target": 255.45,
+      "rr": 1.05,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 4.51,
+      "close": 264.92,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.003
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 115.36,
+      "stop": 112.5,
+      "target": 121.82,
+      "rr": 2.26,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.99,
+      "close": 115.36,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0087
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 339.19,
+      "stop": 352.91,
+      "target": 313.96,
+      "rr": 1.84,
+      "tier": "shadow",
+      "theme": "metals",
+      "regime_why": "Gold $3,656 -1.01% Dec 18, down 15.8% y/y and off Jan ATH $5,608 (TradingEconomics 12/18)",
+      "atr": 6.95,
+      "close": 339.19,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0031
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 163.64,
+      "stop": 158.31,
+      "target": 173.03,
+      "rr": 1.76,
+      "tier": "shadow",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.02,
+      "close": 163.64,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0073
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 279.92,
+      "stop": 260.96,
+      "target": 301.68,
+      "rr": 1.15,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)",
+      "atr": 9.48,
+      "close": 279.92,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0292
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 376.03,
+      "stop": 411.86,
+      "target": 338.15,
+      "rr": 1.06,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 17.91,
+      "close": 376.03,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0809
+      },
+      "earnings_unverified": false
+    }
+  ]
+}

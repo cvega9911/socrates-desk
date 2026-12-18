@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-18",
+  "catalysts": [
+    "No confirmed tier-1 US data release today (CPI/PPI/FOMC/NFP/PCE all checked; FOMC decision was Dec 9, next FOMC minutes Dec 30). Verify before DECISION run.",
+    "Geopolitical: Iran launched most aggressive wave of strikes on commercial vessels in the Middle East since start of war (TradingEconomics news, 2026-12-17/18) - oil supply risk premium."
+  ],
+  "themes": {
+    "bonds":      {"long": 0, "short": 2, "why": "10Y yield 4.99% on Dec 18, near cycle highs, only -0.06pt over past month (TradingEconomics 12/18)"},
+    "tech":       {"long": 2, "short": 0, "why": "Tech-led rally: S&P 500 +3.19% Thu to 7,196.60, second-largest one-day gain of year, NVDA +11.86% to $137.77 (Moomoo/Investing.com 12/18)"},
+    "energy":     {"long": 1, "short": 1, "why": "Mixed: WTI $80.84 -0.82% on Dec 18 (TradingEconomics), but Iran tanker-attack wave keeps supply-risk bid alive (12/17-18)"},
+    "metals":     {"long": 0, "short": 2, "why": "Gold $3,656 -1.01% Dec 18, down 15.8% y/y and off Jan ATH $5,608 (TradingEconomics 12/18)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY 106.2 +0.17% Dec 18, +2.25% over past month, +7.74% y/y (TradingEconomics 12/18)"},
+    "NVDA": {"long": 2, "short": 0, "why": "+11.86% Thursday to $137.77, biggest single-stock lift of the S&P rally (Moomoo 12/18); -3.1% premarket pullback noted"}
+  }
+}
