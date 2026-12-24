@@ -1,0 +1,966 @@
+{
+  "date": "2026-12-23",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 101509.17,
+  "spy_ret20": 0.0089,
+  "regime_file": "reports/regime_2026-12-23.json",
+  "regime_sha": "6b1b5eab03210a99",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-08",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 732.04,
+      "stop": 680.86,
+      "target": 834.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 25.59,
+      "close": 732.04,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.113
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 388.94,
+      "stop": 351.73,
+      "target": 463.35,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 18.6,
+      "close": 388.94,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1114
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.88,
+      "stop": 81.22,
+      "target": 76.43,
+      "rr": 2.58,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.02-5.03% near cycle highs after hot Nov core PCE 3.4% YoY; 30Y 5.42% (Treasury.gov / CNBC 12/23); 85% odds of Jan hike",
+      "atr": 0.67,
+      "close": 79.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0298
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 272.83,
+      "stop": 259.37,
+      "target": 299.76,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 6.73,
+      "close": 272.83,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0875
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.76,
+      "stop": 91.58,
+      "target": 88.64,
+      "rr": 2.6,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.02-5.03% near cycle highs after hot Nov core PCE 3.4% YoY; 30Y 5.42% (Treasury.gov / CNBC 12/23); 85% odds of Jan hike",
+      "atr": 0.41,
+      "close": 90.76,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0153
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 732.04,
+      "stop": 680.86,
+      "target": 834.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 25.59,
+      "close": 732.04,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.113
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 388.94,
+      "stop": 351.73,
+      "target": 463.35,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 18.6,
+      "close": 388.94,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1114
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.88,
+      "stop": 81.22,
+      "target": 76.43,
+      "rr": 2.58,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.02-5.03% near cycle highs after hot Nov core PCE 3.4% YoY; 30Y 5.42% (Treasury.gov / CNBC 12/23); 85% odds of Jan hike",
+      "atr": 0.67,
+      "close": 79.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0298
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 272.83,
+      "stop": 259.37,
+      "target": 299.76,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 6.73,
+      "close": 272.83,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0875
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.76,
+      "stop": 91.58,
+      "target": 88.64,
+      "rr": 2.6,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.02-5.03% near cycle highs after hot Nov core PCE 3.4% YoY; 30Y 5.42% (Treasury.gov / CNBC 12/23); 85% odds of Jan hike",
+      "atr": 0.41,
+      "close": 90.76,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0153
+      }
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 307.5,
+      "stop": 315.3,
+      "target": 288.09,
+      "rr": 2.49,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "XLF +0.49% Wed (SSGA sector tracker 12/23); hawkish-Fed repricing (85% Jan hike odds, CME via CNBC 12/23) supports net interest margins",
+      "atr": 6.9,
+      "close": 307.5,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0588
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 48.89,
+      "stop": 50.81,
+      "target": 45.05,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.96,
+      "close": 48.89,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0185
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 164.74,
+      "stop": 154.6,
+      "target": 195.16,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 5.07,
+      "close": 164.74,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0838
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 142.59,
+      "stop": 134.96,
+      "target": 165.49,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Brent $90 -0.71% (TradingEconomics 12/24) but XLE +0.15% to 61.54 Wed (Yahoo 12/23); energy still best 2026 sector at +37% YTD (Schwab/Bloomberg 12/2026)",
+      "atr": 3.82,
+      "close": 142.59,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1193
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 289.92,
+      "stop": 272.73,
+      "target": 341.48,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 8.59,
+      "close": 289.92,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.1042
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 669.19,
+      "stop": 637.72,
+      "target": 762.86,
+      "rr": 2.98,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 15.73,
+      "close": 669.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0681
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 458.91,
+      "stop": 473.75,
+      "target": 418.67,
+      "rr": 2.71,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 14.84,
+      "close": 458.91,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0867
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 87.96,
+      "stop": 90.9,
+      "target": 80.1,
+      "rr": 2.67,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.47,
+      "close": 87.96,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0007
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 178.54,
+      "stop": 184.15,
+      "target": 165.19,
+      "rr": 2.38,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.8,
+      "close": 178.54,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0151
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 37.42,
+      "stop": 40.33,
+      "target": 34.48,
+      "rr": 1.01,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold rebounded to ~$3,600 after 15-month low (TradingEconomics 12/23); spot $3,625.86, silver $42.07 (goldprice.org / Kitco 12/23); DXY 106.35 near 52-wk high 106.65 keeps metals capped",
+      "atr": 1.45,
+      "close": 37.42,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0301
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 443.85,
+      "stop": 409.41,
+      "target": 547.17,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 21.69,
+      "close": 443.85,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0837
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 29.68,
+      "stop": 29.48,
+      "target": 30.28,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "dollar",
+      "regime_why": "DXY 106.35 Dec 23 close, +0.23%, near 52-wk high 106.65 (Investing.com 12/23); hot core PCE 3.4% lifts Jan-hike odds to 85% (CNBC 12/23)",
+      "atr": 0.2,
+      "close": 29.68,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0192
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 728.7,
+      "stop": 704.29,
+      "target": 781.62,
+      "rr": 2.17,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 500 +0.8% Wed to finish the holiday-shortened week higher (AP 12/23); SPY closed 734.44 +0.79% (Yahoo Finance 12/23)",
+      "atr": 12.21,
+      "close": 728.7,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0583
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 134.93,
+      "stop": 145.93,
+      "target": 118.25,
+      "rr": 1.52,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Closed $140.81 +4.36% Wed on reports of $250B SpaceX chip order (Motley Fool 12/23); 52-wk high $243.37 leaves room but momentum is the bid",
+      "atr": 7.69,
+      "close": 134.93,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.1318
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLY",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 118.08,
+      "stop": 114.05,
+      "target": 122.92,
+      "rr": 1.2,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.02,
+      "close": 118.08,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0389
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 329.68,
+      "stop": 343.35,
+      "target": 313.96,
+      "rr": 1.15,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold rebounded to ~$3,600 after 15-month low (TradingEconomics 12/23); spot $3,625.86, silver $42.07 (goldprice.org / Kitco 12/23); DXY 106.35 near 52-wk high 106.65 keeps metals capped",
+      "atr": 6.83,
+      "close": 329.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0279
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 392.16,
+      "stop": 355.96,
+      "target": 430.5,
+      "rr": 1.06,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 18.1,
+      "close": 392.16,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0709
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GDX",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 76.05,
+      "stop": 73.33,
+      "target": 84.22,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "metals",
+      "regime_why": "Gold rebounded to ~$3,600 after 15-month low (TradingEconomics 12/23); spot $3,625.86, silver $42.07 (goldprice.org / Kitco 12/23); DXY 106.35 near 52-wk high 106.65 keeps metals capped",
+      "atr": 2.72,
+      "close": 76.05,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0055
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 61.45,
+      "stop": 63.16,
+      "target": 56.71,
+      "rr": 2.78,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "Brent $90 -0.71% (TradingEconomics 12/24) but XLE +0.15% to 61.54 Wed (Yahoo 12/23); energy still best 2026 sector at +37% YTD (Schwab/Bloomberg 12/2026)",
+      "atr": 1.24,
+      "close": 61.45,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0788
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 43.09,
+      "stop": 43.89,
+      "target": 41.67,
+      "rr": 1.78,
+      "tier": "shadow",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.65,
+      "close": 43.09,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0286
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 55.25,
+      "stop": 56.83,
+      "target": 52.49,
+      "rr": 1.75,
+      "tier": "shadow",
+      "theme": "financials",
+      "regime_why": "XLF +0.49% Wed (SSGA sector tracker 12/23); hawkish-Fed repricing (85% Jan hike odds, CME via CNBC 12/23) supports net interest margins",
+      "atr": 0.88,
+      "close": 55.25,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0462
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 497.12,
+      "stop": 509.99,
+      "target": 475.61,
+      "rr": 1.67,
+      "tier": "shadow",
+      "theme": "broad",
+      "regime_why": "S&P 500 +0.8% Wed to finish the holiday-shortened week higher (AP 12/23); SPY closed 734.44 +0.79% (Yahoo Finance 12/23)",
+      "atr": 7.19,
+      "close": 497.12,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.041
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 341.54,
+      "stop": 353.85,
+      "target": 323.2,
+      "rr": 1.49,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)",
+      "atr": 6.99,
+      "close": 341.54,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0423
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 166.44,
+      "stop": 160.67,
+      "target": 173.03,
+      "rr": 1.14,
+      "tier": "shadow",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.88,
+      "close": 166.44,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0455
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 3,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 158.67,
+      "stop": 164.3,
+      "target": 145.68,
+      "rr": 2.31,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "Brent $90 -0.71% (TradingEconomics 12/24) but XLE +0.15% to 61.54 Wed (Yahoo 12/23); energy still best 2026 sector at +37% YTD (Schwab/Bloomberg 12/2026)",
+      "atr": 3.36,
+      "close": 158.67,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0821
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 3,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 265.58,
+      "stop": 273.32,
+      "target": 255.45,
+      "rr": 1.31,
+      "tier": "shadow",
+      "theme": "broad",
+      "regime_why": "S&P 500 +0.8% Wed to finish the holiday-shortened week higher (AP 12/23); SPY closed 734.44 +0.79% (Yahoo Finance 12/23)",
+      "atr": 4.46,
+      "close": 265.58,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0351
+      }
+    }
+  ]
+}

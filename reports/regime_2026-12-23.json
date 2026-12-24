@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-23",
+  "catalysts": [
+    "Released today 8:30 AM ET (BEA): Q3 GDP third estimate + November Personal Income and Outlays; November core PCE came in at 3.4% YoY (+0.2% MoM), hotter than expected (BEA/CNBC, 2026-12-23).",
+    "CME FedWatch (via CNBC 2026-12-23): 85% odds of a 25bp hike at the Jan 26-27 FOMC, taking target range to 4.25-4.50%.",
+    "Thu Dec 24 8:30 AM ET: initial jobless claims (tier-2); no tier-1 US data (CPI/PPI/FOMC/NFP) before the Dec 25 holiday. Next FOMC decision Jan 26-27."
+  ],
+  "themes": {
+    "broad":        {"long": 1, "short": 0, "why": "S&P 500 +0.8% Wed to finish the holiday-shortened week higher (AP 12/23); SPY closed 734.44 +0.79% (Yahoo Finance 12/23)"},
+    "tech":         {"long": 2, "short": 0, "why": "NVDA +4.36% to $140.81 on reports of $250B SpaceX chip order (Motley Fool 12/23); XLK +1.26% Wed (SSGA sector tracker 12/23); ~$4.5B weekly tech ETF inflows (ETF Channel via TradingView 12/17)"},
+    "energy":       {"long": 1, "short": 0, "why": "Brent $90 -0.71% (TradingEconomics 12/24) but XLE +0.15% to 61.54 Wed (Yahoo 12/23); energy still best 2026 sector at +37% YTD (Schwab/Bloomberg 12/2026)"},
+    "bonds":        {"long": 0, "short": 2, "why": "10Y 5.02-5.03% near cycle highs after hot Nov core PCE 3.4% YoY; 30Y 5.42% (Treasury.gov / CNBC 12/23); 85% odds of Jan hike"},
+    "financials":   {"long": 2, "short": 0, "why": "XLF +0.49% Wed (SSGA sector tracker 12/23); hawkish-Fed repricing (85% Jan hike odds, CME via CNBC 12/23) supports net interest margins"},
+    "metals":       {"long": 0, "short": 1, "why": "Gold rebounded to ~$3,600 after 15-month low (TradingEconomics 12/23); spot $3,625.86, silver $42.07 (goldprice.org / Kitco 12/23); DXY 106.35 near 52-wk high 106.65 keeps metals capped"},
+    "dollar":       {"long": 2, "short": 0, "why": "DXY closed 106.33-106.35 Wed +0.23% after hot PCE, stalled below 52-wk high 106.65 (Investing.com / Yahoo 12/23); +2.48% over past month (TradingEconomics)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY 106.35 Dec 23 close, +0.23%, near 52-wk high 106.65 (Investing.com 12/23); hot core PCE 3.4% lifts Jan-hike odds to 85% (CNBC 12/23)"},
+    "NVDA": {"long": 2, "short": 0, "why": "Closed $140.81 +4.36% Wed on reports of $250B SpaceX chip order (Motley Fool 12/23); 52-wk high $243.37 leaves room but momentum is the bid"}
+  }
+}
