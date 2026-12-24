@@ -1,0 +1,966 @@
+{
+  "date": "2026-12-24",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 101451.73,
+  "spy_ret20": 0.0218,
+  "regime_file": "reports/regime_2026-12-24.json",
+  "regime_sha": "a6faf94b00815b81",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-11",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 273.24,
+      "stop": 260.32,
+      "target": 299.08,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 6.46,
+      "close": 273.24,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0917
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 730.22,
+      "stop": 680.05,
+      "target": 830.56,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 25.09,
+      "close": 730.22,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0772
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 399.65,
+      "stop": 361.18,
+      "target": 476.58,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 19.23,
+      "close": 399.65,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.108
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 677.26,
+      "stop": 645.89,
+      "target": 762.86,
+      "rr": 2.73,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 15.68,
+      "close": 677.26,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.06
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.75,
+      "stop": 91.55,
+      "target": 88.64,
+      "rr": 2.62,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.02% on 12/24 per TradingEconomics; Fed hiked 12/9 to 4%-4.25%; core PCE at 3.4% y/y is 3-year high per MarketWatch 12/23; yields near multi-year highs",
+      "atr": 0.4,
+      "close": 90.75,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0113
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 273.24,
+      "stop": 260.32,
+      "target": 299.08,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 6.46,
+      "close": 273.24,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0917
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 730.22,
+      "stop": 680.05,
+      "target": 830.56,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 25.09,
+      "close": 730.22,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0772
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 399.65,
+      "stop": 361.18,
+      "target": 476.58,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 19.23,
+      "close": 399.65,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.108
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 677.26,
+      "stop": 645.89,
+      "target": 762.86,
+      "rr": 2.73,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 15.68,
+      "close": 677.26,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.06
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.75,
+      "stop": 91.55,
+      "target": 88.64,
+      "rr": 2.62,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.02% on 12/24 per TradingEconomics; Fed hiked 12/9 to 4%-4.25%; core PCE at 3.4% y/y is 3-year high per MarketWatch 12/23; yields near multi-year highs",
+      "atr": 0.4,
+      "close": 90.75,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0113
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.89,
+      "stop": 81.23,
+      "target": 76.43,
+      "rr": 2.59,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.02% on 12/24 per TradingEconomics; Fed hiked 12/9 to 4%-4.25%; core PCE at 3.4% y/y is 3-year high per MarketWatch 12/23; yields near multi-year highs",
+      "atr": 0.67,
+      "close": 79.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0214
+      }
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 266.77,
+      "stop": 271.16,
+      "target": 255.45,
+      "rr": 2.58,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 record close Tue 12/22 at ~6,930, up 0.5%; Dow +0.2%; but today Christmas Eve half-session thin trading, futures flat to slightly lower; market closed 12/25",
+      "atr": 4.39,
+      "close": 266.77,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0318
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 342.43,
+      "stop": 351.78,
+      "target": 323.2,
+      "rr": 2.06,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 6.67,
+      "close": 342.43,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0486
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 168.57,
+      "stop": 162.87,
+      "target": 179.98,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.85,
+      "close": 168.57,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0528
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 500.17,
+      "stop": 507.24,
+      "target": 478.97,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 500 record close Tue 12/22 at ~6,930, up 0.5%; Dow +0.2%; but today Christmas Eve half-session thin trading, futures flat to slightly lower; market closed 12/25",
+      "atr": 7.07,
+      "close": 500.17,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0433
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 166.81,
+      "stop": 156.79,
+      "target": 196.86,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 5.01,
+      "close": 166.81,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0656
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 88.37,
+      "stop": 90.97,
+      "target": 80.59,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "risk-on environment with S&P at record; defensives underperforming in rally",
+      "atr": 1.43,
+      "close": 88.37,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0074
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 451.68,
+      "stop": 409.41,
+      "target": 578.49,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 21.45,
+      "close": 451.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0449
+      }
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 308.99,
+      "stop": 315.52,
+      "target": 289.4,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "XLF +0.55% recent period per SSGA tracker; rates environment supportive for bank margins",
+      "atr": 6.53,
+      "close": 308.99,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0581
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 140.81,
+      "stop": 148.61,
+      "target": 118.25,
+      "rr": 2.89,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 7.8,
+      "close": 140.81,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.1422
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 460.21,
+      "stop": 474.67,
+      "target": 418.67,
+      "rr": 2.87,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 14.46,
+      "close": 460.21,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0898
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GDX",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 77.18,
+      "stop": 74.21,
+      "target": 84.36,
+      "rr": 2.42,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.62,
+      "close": 77.18,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0185
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 179.76,
+      "stop": 183.35,
+      "target": 173.55,
+      "rr": 1.73,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "risk-on environment with S&P at record; defensives underperforming in rally",
+      "atr": 2.72,
+      "close": 179.76,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0194
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 55.52,
+      "stop": 56.33,
+      "target": 53.08,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "XLF +0.55% recent period per SSGA tracker; rates environment supportive for bank margins",
+      "atr": 0.81,
+      "close": 55.52,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0442
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 29.75,
+      "stop": 29.55,
+      "target": 30.36,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "dollar",
+      "regime_why": "DXY 106.29 on 12/24 per Yahoo Finance and Investing.com; near 52-week high of 106.65 set 12/16; dollar firm on hawkish Fed posture and elevated inflation",
+      "atr": 0.2,
+      "close": 29.75,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0246
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 289.42,
+      "stop": 272.24,
+      "target": 340.97,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "XLK -2.28% over past week per SSGA sector tracker as of 12/23; NVDA and GOOGL flashing buy signals per IBD 12/24; mixed sentiment with tech lagging energy",
+      "atr": 8.59,
+      "close": 289.42,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.088
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLU",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 43.35,
+      "stop": 43.99,
+      "target": 41.67,
+      "rr": 2.63,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "risk-on environment with S&P at record; defensives underperforming in rally",
+      "atr": 0.64,
+      "close": 43.35,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0331
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 734.44,
+      "stop": 710.01,
+      "target": 781.62,
+      "rr": 1.93,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 500 record close Tue 12/22 at ~6,930, up 0.5%; Dow +0.2%; but today Christmas Eve half-session thin trading, futures flat to slightly lower; market closed 12/25",
+      "atr": 12.22,
+      "close": 734.44,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.055
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 331.31,
+      "stop": 344.24,
+      "target": 313.96,
+      "rr": 1.34,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 6.47,
+      "close": 331.31,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0113
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 49.31,
+      "stop": 51.18,
+      "target": 47.34,
+      "rr": 1.06,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.94,
+      "close": 49.31,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0286
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 394.02,
+      "stop": 358.19,
+      "target": 430.5,
+      "rr": 1.02,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 17.91,
+      "close": 394.02,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0838
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLE",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 61.54,
+      "stop": 62.89,
+      "target": 57.49,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "XLE +1.49% over recent period per SSGA tracker; WTI ~$83.21 per Barchart 12/24; oil fell from 1-week highs on Iran de-escalation but still elevated vs year-ago",
+      "atr": 1.24,
+      "close": 61.54,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0761
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 118.39,
+      "stop": 120.34,
+      "target": 112.54,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.95,
+      "close": 118.39,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0446
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 37.86,
+      "stop": 36.47,
+      "target": 42.04,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "metals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.39,
+      "close": 37.86,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0102
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 159.18,
+      "stop": 163.64,
+      "target": 145.8,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "XLE +1.49% over recent period per SSGA tracker; WTI ~$83.21 per Barchart 12/24; oil fell from 1-week highs on Iran de-escalation but still elevated vs year-ago",
+      "atr": 3.38,
+      "close": 159.18,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0836
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 137.47,
+      "stop": 143.04,
+      "target": 126.79,
+      "rr": 1.92,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "XLE +1.49% over recent period per SSGA tracker; WTI ~$83.21 per Barchart 12/24; oil fell from 1-week highs on Iran de-escalation but still elevated vs year-ago",
+      "atr": 3.89,
+      "close": 137.47,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0388
+      }
+    }
+  ]
+}
