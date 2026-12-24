@@ -1,0 +1,5 @@
+{"symbol": "AMZN", "p_target": 0.33,
+ "thesis": "Score 8/10 driven by trend 2, relative strength vs SPY 2 and reward/risk 2, a top-tier long setup with confirmed 10-day uptrend and strong RS.",
+ "invalidation": "Close below 261.05 (the stop) on rising volume invalidates the uptrend structure.",
+ "dissent": "Fails if AMZN closes below 261.05 before year-end on broad risk-off or consumer-weakness data.",
+ "earnings_checked": false}

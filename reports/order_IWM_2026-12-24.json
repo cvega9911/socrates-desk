@@ -1,0 +1,5 @@
+{"symbol": "IWM", "p_target": 0.25,
+ "thesis": "Score 7/10 short driven by trend 2, relative strength vs SPY 2 and reward/risk 2.98, a breakdown setup with small-cap weakness against large caps.",
+ "invalidation": "Close above 272.94 (the stop) invalidates the short thesis and the downtrend structure.",
+ "dissent": "Fails if IWM closes above 272.94 on a risk-on rotation back into small caps or holiday-driven short covering.",
+ "earnings_checked": false}

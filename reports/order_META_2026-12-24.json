@@ -1,0 +1,5 @@
+{"symbol": "META", "p_target": 0.33,
+ "thesis": "Score 8/10 driven by trend 2, relative strength vs SPY 2 and reward/risk 2, a high-conviction long with clean trend and RS structure.",
+ "invalidation": "Close below 691.72 (the stop) invalidates the trend and the long thesis.",
+ "dissent": "Fails if META closes below 691.72 on tech-sector selling or a broader risk-off reversal.",
+ "earnings_checked": false}
