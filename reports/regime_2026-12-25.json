@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-25",
+  "themes": {
+    "energy": {"long": 2, "short": 0, "why": "Brent $91.47 (Fortune 12/24), energy sector +38.46% YTD best of 11 (S&P Global 12/24)"},
+    "bonds": {"long": 0, "short": 2, "why": "10Y ~4.88-5.0% near multi-year highs (TradingEconomics 12/24, Morningstar 12/09 4.936%)"},
+    "tech": {"long": 2, "short": 0, "why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)"},
+    "broad": {"long": 2, "short": 0, "why": "S&P 500 +0.71% to 7430, Dow +0.86% to 50539, Nasdaq +0.63% to 25187 (CNBC 12/24)"},
+    "dollar": {"long": 2, "short": 0, "why": "DXY 106.06 near 21-month highs (Yahoo Finance/TradingEconomics 12/24)"},
+    "metals": {"long": 1, "short": 0, "why": "Gold $3637 (Fortune 12/24) but down 19.7% YoY, neutral trend"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY 106.06 near 21-month highs (Yahoo Finance 12/24)"},
+    "XLE": {"long": 2, "short": 0, "why": "Energy +38.46% YTD best sector (S&P Global 12/24), Brent $91.47 (Fortune 12/24)"},
+    "TLT": {"long": 0, "short": 2, "why": "10Y yield ~4.88-5.0% near multi-year highs, rate pressure on bonds (TradingEconomics 12/24)"}
+  },
+  "catalysts": ["China trade truce extended 6 months (MarketWatch 12/24)", "Santa Claus rally period begins (CNBC 12/24)", "Markets closed Dec 25 Christmas Day, resume Dec 28"]
+}

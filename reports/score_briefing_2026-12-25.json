@@ -1,0 +1,968 @@
+{
+  "date": "2026-12-25",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 101375.29,
+  "spy_ret20": 0.0328,
+  "regime_file": "reports/regime_2026-12-25.json",
+  "regime_sha": "000bb0e90433ecb9",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-11",
+  "exclusions": {},
+  "warnings": [
+    "2026-12-25 is not a trading day; this briefing scores the last completed session."
+  ],
+  "top": [
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.67,
+      "stop": 80.91,
+      "target": 76.43,
+      "rr": 2.61,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield ~4.88-5.0% near multi-year highs, rate pressure on bonds (TradingEconomics 12/24)",
+      "atr": 0.62,
+      "close": 79.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0113
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 736.89,
+      "stop": 688.68,
+      "target": 833.32,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 24.11,
+      "close": 736.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.047
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 398.38,
+      "stop": 363.69,
+      "target": 467.76,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 17.35,
+      "close": 398.38,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.024
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 292.91,
+      "stop": 276.72,
+      "target": 341.47,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 8.09,
+      "close": 292.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0464
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.73,
+      "stop": 91.46,
+      "target": 88.64,
+      "rr": 2.86,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y ~4.88-5.0% near multi-year highs (TradingEconomics 12/24, Morningstar 12/09 4.936%)",
+      "atr": 0.37,
+      "close": 90.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0048
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.67,
+      "stop": 80.91,
+      "target": 76.43,
+      "rr": 2.61,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield ~4.88-5.0% near multi-year highs, rate pressure on bonds (TradingEconomics 12/24)",
+      "atr": 0.62,
+      "close": 79.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0113
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 736.89,
+      "stop": 688.68,
+      "target": 833.32,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 24.11,
+      "close": 736.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.047
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 398.38,
+      "stop": 363.69,
+      "target": 467.76,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 17.35,
+      "close": 398.38,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.024
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 292.91,
+      "stop": 276.72,
+      "target": 341.47,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 8.09,
+      "close": 292.91,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0464
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.73,
+      "stop": 91.46,
+      "target": 88.64,
+      "rr": 2.86,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y ~4.88-5.0% near multi-year highs (TradingEconomics 12/24, Morningstar 12/09 4.936%)",
+      "atr": 0.37,
+      "close": 90.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0048
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 680.84,
+      "stop": 651.45,
+      "target": 762.86,
+      "rr": 2.79,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 14.69,
+      "close": 680.84,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0202
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 274.21,
+      "stop": 261.95,
+      "target": 298.72,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 6.13,
+      "close": 274.21,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.057
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLK",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 167.56,
+      "stop": 158.32,
+      "target": 195.28,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 4.62,
+      "close": 167.56,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0126
+      }
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 49.73,
+      "stop": 50.64,
+      "target": 47.34,
+      "rr": 2.62,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.91,
+      "close": 49.73,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.026
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 740.23,
+      "stop": 716.87,
+      "target": 781.62,
+      "rr": 1.77,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "S&P 500 +0.71% to 7430, Dow +0.86% to 50539, Nasdaq +0.63% to 25187 (CNBC 12/24)",
+      "atr": 11.68,
+      "close": 740.23,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0293
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 56.1,
+      "stop": 56.89,
+      "target": 53.72,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.79,
+      "close": 56.1,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0341
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 181.48,
+      "stop": 184.06,
+      "target": 173.75,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.58,
+      "close": 181.48,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0207
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 448.65,
+      "stop": 409.41,
+      "target": 566.37,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 19.78,
+      "close": 448.65,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0419
+      }
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 311.5,
+      "stop": 317.83,
+      "target": 292.52,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 6.33,
+      "close": 311.5,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0352
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 268.07,
+      "stop": 272.4,
+      "target": 255.45,
+      "rr": 2.91,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 500 +0.71% to 7430, Dow +0.86% to 50539, Nasdaq +0.63% to 25187 (CNBC 12/24)",
+      "atr": 4.33,
+      "close": 268.07,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0119
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 332.44,
+      "stop": 341.62,
+      "target": 313.96,
+      "rr": 2.01,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "Gold $3637 (Fortune 12/24) but down 19.7% YoY, neutral trend",
+      "atr": 6.15,
+      "close": 332.44,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0199
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 169.66,
+      "stop": 164.01,
+      "target": 180.97,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.83,
+      "close": 169.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0368
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 43.69,
+      "stop": 42.44,
+      "target": 46.18,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.62,
+      "close": 43.69,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0227
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 504.53,
+      "stop": 511.42,
+      "target": 483.87,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 500 +0.71% to 7430, Dow +0.86% to 50539, Nasdaq +0.63% to 25187 (CNBC 12/24)",
+      "atr": 6.89,
+      "close": 504.53,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0292
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 62.08,
+      "stop": 59.6,
+      "target": 69.52,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Energy +38.46% YTD best sector (S&P Global 12/24), Brent $91.47 (Fortune 12/24)",
+      "atr": 1.24,
+      "close": 62.08,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0578
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 29.68,
+      "stop": 29.48,
+      "target": 30.29,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "dollar",
+      "regime_why": "DXY 106.06 near 21-month highs (Yahoo Finance 12/24)",
+      "atr": 0.2,
+      "close": 29.68,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0218
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 345.67,
+      "stop": 352.11,
+      "target": 326.35,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 6.44,
+      "close": 345.67,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0515
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 466.63,
+      "stop": 480.07,
+      "target": 426.31,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 13.44,
+      "close": 466.63,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0625
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 141.83,
+      "stop": 148.89,
+      "target": 120.66,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "S&P 500 +6.55% over 6 sessions best pre-Christmas rally on record, all 11 sectors green (Barrons/Investopedia 12/24)",
+      "atr": 7.06,
+      "close": 141.83,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0295
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 160.16,
+      "stop": 153.54,
+      "target": 180.03,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Brent $91.47 (Fortune 12/24), energy sector +38.46% YTD best of 11 (S&P Global 12/24)",
+      "atr": 3.31,
+      "close": 160.16,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0668
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 393.52,
+      "stop": 359.11,
+      "target": 430.5,
+      "rr": 1.07,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 17.21,
+      "close": 393.52,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0465
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLY",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 119.01,
+      "stop": 120.88,
+      "target": 113.39,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.87,
+      "close": 119.01,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0316
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 89.01,
+      "stop": 86.86,
+      "target": 93.75,
+      "rr": 2.21,
+      "tier": "shadow",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.33,
+      "close": 89.01,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0112
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 77.72,
+      "stop": 74.21,
+      "target": 84.36,
+      "rr": 1.89,
+      "tier": "shadow",
+      "theme": "metals",
+      "regime_why": "Gold $3637 (Fortune 12/24) but down 19.7% YoY, neutral trend",
+      "atr": 2.52,
+      "close": 77.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.006
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 136.02,
+      "stop": 143.04,
+      "target": 126.79,
+      "rr": 1.31,
+      "tier": "shadow",
+      "theme": "energy",
+      "regime_why": "Brent $91.47 (Fortune 12/24), energy sector +38.46% YTD best of 11 (S&P Global 12/24)",
+      "atr": 3.72,
+      "close": 136.02,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 38.3,
+      "stop": 39.66,
+      "target": 36.74,
+      "rr": 1.15,
+      "tier": "shadow",
+      "theme": "metals",
+      "regime_why": "Gold $3637 (Fortune 12/24) but down 19.7% YoY, neutral trend",
+      "atr": 1.36,
+      "close": 38.3,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0252
+      }
+    }
+  ]
+}
