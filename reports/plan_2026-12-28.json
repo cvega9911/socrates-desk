@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-28",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 101314.63,
+  "spy_ret20": 0.0328,
+  "regime_file": "reports/regime_2026-12-28.json",
+  "regime_sha": "77492e0d91d54f9a",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-12",
+  "exclusions": {},
+  "warnings": [],
+  "trading_days_since_last_AB": 1,
+  "run": "decision",
+  "day_pnl_pct": -0.0006,
+  "halted": false,
+  "open_positions": 5,
+  "open_risk_dollars": 2339.0,
+  "plan": [],
+  "blocked": [
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.64,
+      "stop": 80.88,
+      "target": 76.43,
+      "rr": 2.59,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.03% and FOMC hiking to 4.00-4.25% (CNBC/MarketWatch 12/28)",
+      "atr": 0.62,
+      "close": 79.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0113
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.68,
+      "stop": 91.41,
+      "target": 88.64,
+      "rr": 2.79,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.02-5.03% near cycle highs (CNBC 12/28 8:44AM ET); FOMC raised 25bp to 4.00-4.25% at Dec meeting (MarketWatch 12/28)",
+      "atr": 0.37,
+      "close": 90.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0048
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 274.76,
+      "stop": 262.5,
+      "target": 299.27,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "no strong signal; XLY -0.33% YTD laggard (thetrading.tools 12/24)",
+      "atr": 6.13,
+      "close": 274.21,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.057
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 49.75,
+      "stop": 50.66,
+      "target": 47.34,
+      "rr": 2.64,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "mixed: XLI was strongest RS sector at Dec 4 close (momoedge), no fresh confirmation this week",
+      "atr": 0.91,
+      "close": 49.73,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.026
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 730.37,
+      "stop": 682.16,
+      "target": 826.8,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq futures -0.91%, chip stocks hit by looming export-restriction measure (WSJ/Reuters 12/28); XLK lagged Friday +0.45% vs XLC +1.21% (SSGA 12/24)",
+      "atr": 24.11,
+      "close": 736.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.047
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "XLY",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 118.4,
+      "stop": 120.27,
+      "target": 112.78,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "consumer",
+      "regime_why": "no strong signal; XLY -0.33% YTD laggard (thetrading.tools 12/24)",
+      "atr": 1.87,
+      "close": 119.01,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0316
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "SMH",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 447.63,
+      "stop": 409.41,
+      "target": 562.29,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "semis premarket weak on export-restriction measure (WSJ 12/28)",
+      "atr": 19.78,
+      "close": 448.65,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0419
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 89.31,
+      "stop": 90.74,
+      "target": 86.86,
+      "rr": 1.71,
+      "tier": "shadow",
+      "theme": "defensive",
+      "regime_why": "risk-off tone premarket on Cuba strike headlines (Reuters 12/28), but no confirmed defensive leadership",
+      "atr": 1.33,
+      "close": 89.01,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0112
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
