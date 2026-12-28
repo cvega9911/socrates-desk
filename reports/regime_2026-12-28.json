@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "themes": {
+    "broad":      {"long": 1, "short": 0, "why": "SPY 7,430.93 Friday close +0.71%, 14 new 52-wk highs (Yahoo Finance 12/28), but futures -0.57% premarket on Cuba strikes (WSJ 12/28)"},
+    "tech":       {"long": 0, "short": 1, "why": "Nasdaq futures -0.91%, chip stocks hit by looming export-restriction measure (WSJ/Reuters 12/28); XLK lagged Friday +0.45% vs XLC +1.21% (SSGA 12/24)"},
+    "consumer":   {"long": 1, "short": 1, "why": "no strong signal; XLY -0.33% YTD laggard (thetrading.tools 12/24)"},
+    "energy":     {"long": 2, "short": 0, "why": "XLE +38.85% YTD leader, +32.7pp vs SPY 1Y (thetrading.tools 12/24); Brent $90.94, WTI $81.17 (oilpriceapi 12/28)"},
+    "financials": {"long": 1, "short": 1, "why": "no strong signal; FOMC hiking cycle supports NII but sector rotation weakening (momoedge 12/4 map)"},
+    "defensive":  {"long": 1, "short": 0, "why": "risk-off tone premarket on Cuba strike headlines (Reuters 12/28), but no confirmed defensive leadership"},
+    "cyclicals":  {"long": 1, "short": 1, "why": "mixed: XLI was strongest RS sector at Dec 4 close (momoedge), no fresh confirmation this week"},
+    "bonds":      {"long": 0, "short": 2, "why": "10Y 5.02-5.03% near cycle highs (CNBC 12/28 8:44AM ET); FOMC raised 25bp to 4.00-4.25% at Dec meeting (MarketWatch 12/28)"},
+    "metals":     {"long": 0, "short": 1, "why": "gold -1.2% to ~$3,603 on firmer dollar and hike bets (Reuters 12/28, WSJ 12/28)"},
+    "dollar":     {"long": 2, "short": 0, "why": "DXY 106.37, +0.21%, stalled just below 52-wk high 106.65; +8.2% y/y (Investing.com/TradingEconomics 12/28)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY 106.37 near 52-wk high on Fed hike expectations (Investing.com 12/28)"},
+    "GLD": {"long": 0, "short": 1, "why": "gold -1.2% Monday on firm dollar and ~85% hike odds into FOMC minutes (Reuters/fxempire 12/28)"},
+    "TLT": {"long": 0, "short": 2, "why": "10Y 5.03% and FOMC hiking to 4.00-4.25% (CNBC/MarketWatch 12/28)"},
+    "XLE": {"long": 2, "short": 0, "why": "XLE 1Y leader +39.9% vs SPY +7.2% (thetrading.tools 12/24); Brent $90.94 (oilpriceapi 12/28)"},
+    "SMH": {"long": 0, "short": 1, "why": "semis premarket weak on export-restriction measure (WSJ 12/28)"}
+  },
+  "catalysts": "No tier-1 event today (Hyperstocks 12/28: 0 high-impact; 8:30AM ET advance goods trade balance, 11:30AM 2Y auction, 1:00PM 5Y auction). This week: FOMC minutes Wed 12/30 2:00PM ET (MarketWatch); Chicago PMI Tue 9:45AM; jobless claims Thu 8:30AM."
+}
