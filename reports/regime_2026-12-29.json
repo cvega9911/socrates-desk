@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "themes": {
+    "broad": {"long": 2, "short": 0, "why": "SPX 7,418.97 near records, 7 new 52-wk highs and no new lows on 12/28; Santa rally intact +0.4% since last Wed (Yahoo Finance 12/29)"},
+    "tech": {"long": 1, "short": 1, "why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)"},
+    "consumer": {"long": 0, "short": 1, "why": "XLY worst of 11 sectors YTD at -0.33% vs SPY +8.55% (thetrading.tools 12/28); only mildly negative, not a breakdown"},
+    "energy": {"long": 2, "short": 0, "why": "XLE leads all sectors +38.85% YTD (insiderfinance 12/24); Brent holds near $90, WTI near $80 (TradingEconomics 12/29)"},
+    "financials": {"long": 1, "short": 1, "why": "XLF +2.43% YTD lags SPY (insiderfinance 12/24) but 10Y at 5.07% +4bp supports bank NII (TradingEconomics 12/29)"},
+    "defensive": {"long": 2, "short": 0, "why": "XLV +17.2% and XLP +14.6% YTD, 2nd/3rd best sectors; staples jumped Mon heading for double-digit 2026 (CNBC 12/28, insiderfinance 12/24)"},
+    "cyclicals": {"long": 1, "short": 1, "why": "XLI +9.4% / XLB +9.7% YTD only ~1pt ahead of SPY +8.55% (insiderfinance 12/24); mild support, nothing decisive"},
+    "bonds": {"long": 0, "short": 2, "why": "10Y yield 5.07% on 12/29, +4bp on the session, near multi-year highs (TradingEconomics 12/29; WSJ 12/29 5.070%)"},
+    "metals": {"long": 1, "short": 1, "why": "mixed: gold $3,609 +0.44% day but -0.49% month (TradingEconomics 12/29); Reuters 12/29 has spot ~$3,591 little changed; silver +1.27% (markets.com 12/29)"},
+    "dollar": {"long": 2, "short": 0, "why": "DXY 106.49, highest since early March 2025, +2.01% month +8.40% 12mo, best dollar year since 2022 (TradingEconomics 12/29)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY 106.49 at 2025-03 high, Fed-tightening expectations supporting (TradingEconomics 12/29)"},
+    "XLE": {"long": 2, "short": 0, "why": "top sector YTD +38.85% with Brent near $90 (insiderfinance 12/24, TradingEconomics 12/29)"},
+    "TLT": {"long": 0, "short": 2, "why": "10Y 5.07% rising, +4bp on session (TradingEconomics 12/29)"}
+  },
+  "catalysts": [
+    "2026-12-29 13:00 ET Baker Hughes US oil rig count (stonex.com) - not tier-1",
+    "2026-12-30 10:30 ET EIA Weekly Petroleum Status Report (financecalendar.com, checked 12/28)",
+    "2026-12-30 14:00 ET FOMC Minutes covering Dec 8-9 meeting (federalreserve.gov) - high impact, not a tier-1 release",
+    "No tier-1 event (CPI/PPI/FOMC decision/NFP/PCE) today"
+  ]
+}

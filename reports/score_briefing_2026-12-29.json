@@ -1,0 +1,965 @@
+{
+  "date": "2026-12-29",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 101331.04,
+  "spy_ret20": 0.0141,
+  "regime_file": "reports/regime_2026-12-29.json",
+  "regime_sha": "3737c78f5407f8b6",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-13",
+  "exclusions": {},
+  "warnings": [],
+  "top": [
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.67,
+      "stop": 80.91,
+      "target": 76.43,
+      "rr": 2.62,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.07% rising, +4bp on session (TradingEconomics 12/29)",
+      "atr": 0.62,
+      "close": 79.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0083
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 76.66,
+      "stop": 79.17,
+      "target": 69.13,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "mixed: gold $3,609 +0.44% day but -0.49% month (TradingEconomics 12/29); Reuters 12/29 has spot ~$3,591 little changed; silver +1.27% (markets.com 12/29)",
+      "atr": 2.51,
+      "close": 76.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0053
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.72,
+      "stop": 91.46,
+      "target": 88.66,
+      "rr": 2.79,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield 5.07% on 12/29, +4bp on the session, near multi-year highs (TradingEconomics 12/29; WSJ 12/29 5.070%)",
+      "atr": 0.37,
+      "close": 90.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0025
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 729.11,
+      "stop": 683.55,
+      "target": 820.22,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 22.78,
+      "close": 729.11,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0234
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 404.12,
+      "stop": 370.2,
+      "target": 471.96,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 16.96,
+      "close": 404.12,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0334
+      },
+      "earnings_unverified": false
+    }
+  ],
+  "all": [
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.67,
+      "stop": 80.91,
+      "target": 76.43,
+      "rr": 2.62,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.07% rising, +4bp on session (TradingEconomics 12/29)",
+      "atr": 0.62,
+      "close": 79.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0083
+      }
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 76.66,
+      "stop": 79.17,
+      "target": 69.13,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "mixed: gold $3,609 +0.44% day but -0.49% month (TradingEconomics 12/29); Reuters 12/29 has spot ~$3,591 little changed; silver +1.27% (markets.com 12/29)",
+      "atr": 2.51,
+      "close": 76.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0053
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.72,
+      "stop": 91.46,
+      "target": 88.66,
+      "rr": 2.79,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y yield 5.07% on 12/29, +4bp on the session, near multi-year highs (TradingEconomics 12/29; WSJ 12/29 5.070%)",
+      "atr": 0.37,
+      "close": 90.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0025
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 729.11,
+      "stop": 683.55,
+      "target": 820.22,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 22.78,
+      "close": 729.11,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0234
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 404.12,
+      "stop": 370.2,
+      "target": 471.96,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 16.96,
+      "close": 404.12,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0334
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 49.87,
+      "stop": 50.73,
+      "target": 47.34,
+      "rr": 2.94,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "XLI +9.4% / XLB +9.7% YTD only ~1pt ahead of SPY +8.55% (insiderfinance 12/24); mild support, nothing decisive",
+      "atr": 0.86,
+      "close": 49.87,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0186
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 678.67,
+      "stop": 649.92,
+      "target": 762.86,
+      "rr": 2.93,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 14.37,
+      "close": 678.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0011
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 169.66,
+      "stop": 164.51,
+      "target": 179.96,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "XLI +9.4% / XLB +9.7% YTD only ~1pt ahead of SPY +8.55% (insiderfinance 12/24); mild support, nothing decisive",
+      "atr": 2.57,
+      "close": 169.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0222
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 274.04,
+      "stop": 261.88,
+      "target": 298.37,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "XLY worst of 11 sectors YTD at -0.33% vs SPY +8.55% (thetrading.tools 12/28); only mildly negative, not a breakdown",
+      "atr": 6.08,
+      "close": 274.04,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0365
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 37.72,
+      "stop": 39.49,
+      "target": 34.48,
+      "rr": 1.83,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "mixed: gold $3,609 +0.44% day but -0.49% month (TradingEconomics 12/29); Reuters 12/29 has spot ~$3,591 little changed; silver +1.27% (markets.com 12/29)",
+      "atr": 1.31,
+      "close": 37.72,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0205
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 55.98,
+      "stop": 56.74,
+      "target": 53.7,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "XLF +2.43% YTD lags SPY (insiderfinance 12/24) but 10Y at 5.07% +4bp supports bank NII (TradingEconomics 12/29)",
+      "atr": 0.76,
+      "close": 55.98,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0195
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 343.76,
+      "stop": 350.09,
+      "target": 324.77,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 6.33,
+      "close": 343.76,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0178
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 463.73,
+      "stop": 476.83,
+      "target": 424.42,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 13.1,
+      "close": 463.73,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0256
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 141.85,
+      "stop": 148.36,
+      "target": 122.33,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 6.51,
+      "close": 141.85,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0045
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 290.16,
+      "stop": 274.06,
+      "target": 338.47,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 8.05,
+      "close": 290.16,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0272
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 311.42,
+      "stop": 317.56,
+      "target": 292.99,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "XLF +2.43% YTD lags SPY (insiderfinance 12/24) but 10Y at 5.07% +4bp supports bank NII (TradingEconomics 12/29)",
+      "atr": 6.14,
+      "close": 311.42,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0236
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 267.21,
+      "stop": 271.31,
+      "target": 255.45,
+      "rr": 2.87,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "SPX 7,418.97 near records, 7 new 52-wk highs and no new lows on 12/28; Santa rally intact +0.4% since last Wed (Yahoo Finance 12/29)",
+      "atr": 4.1,
+      "close": 267.21,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0015
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 385.83,
+      "stop": 406.2,
+      "target": 343.6,
+      "rr": 2.07,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "XLY worst of 11 sectors YTD at -0.33% vs SPY +8.55% (thetrading.tools 12/28); only mildly negative, not a breakdown",
+      "atr": 14.41,
+      "close": 385.83,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0191
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SPY",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 738.58,
+      "stop": 715.75,
+      "target": 781.62,
+      "rr": 1.89,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "SPX 7,418.97 near records, 7 new 52-wk highs and no new lows on 12/28; Santa rally intact +0.4% since last Wed (Yahoo Finance 12/29)",
+      "atr": 11.42,
+      "close": 738.58,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0154
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 329.02,
+      "stop": 341.32,
+      "target": 313.96,
+      "rr": 1.22,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "mixed: gold $3,609 +0.44% day but -0.49% month (TradingEconomics 12/29); Reuters 12/29 has spot ~$3,591 little changed; silver +1.27% (markets.com 12/29)",
+      "atr": 6.19,
+      "close": 329.02,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0149
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 504.08,
+      "stop": 510.72,
+      "target": 484.15,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "SPX 7,418.97 near records, 7 new 52-wk highs and no new lows on 12/28; Santa rally intact +0.4% since last Wed (Yahoo Finance 12/29)",
+      "atr": 6.64,
+      "close": 504.08,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0176
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 62.3,
+      "stop": 59.93,
+      "target": 69.41,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "top sector YTD +38.85% with Brent near $90 (insiderfinance 12/24, TradingEconomics 12/29)",
+      "atr": 1.19,
+      "close": 62.3,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0375
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 167.34,
+      "stop": 158.44,
+      "target": 194.06,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 4.45,
+      "close": 167.34,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0055
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 181.35,
+      "stop": 183.86,
+      "target": 173.83,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "XLV +17.2% and XLP +14.6% YTD, 2nd/3rd best sectors; staples jumped Mon heading for double-digit 2026 (CNBC 12/28, insiderfinance 12/24)",
+      "atr": 2.51,
+      "close": 181.35,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0186
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 118.51,
+      "stop": 120.26,
+      "target": 113.25,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "XLY worst of 11 sectors YTD at -0.33% vs SPY +8.55% (thetrading.tools 12/28); only mildly negative, not a breakdown",
+      "atr": 1.75,
+      "close": 118.51,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0071
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 29.78,
+      "stop": 29.58,
+      "target": 30.39,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "dollar",
+      "regime_why": "DXY 106.49 at 2025-03 high, Fed-tightening expectations supporting (TradingEconomics 12/29)",
+      "atr": 0.2,
+      "close": 29.78,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0233
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 161.4,
+      "stop": 155.0,
+      "target": 180.61,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "XLE leads all sectors +38.85% YTD (insiderfinance 12/24); Brent holds near $90, WTI near $80 (TradingEconomics 12/29)",
+      "atr": 3.2,
+      "close": 161.4,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0459
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 451.88,
+      "stop": 471.09,
+      "target": 409.41,
+      "rr": 2.21,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: Nasdaq -0.4% Mon with 188 new 52-wk lows vs 59 highs (Yahoo 12/29); AI chip export curbs weigh (TradingEconomics 12/28); XLK still +16.4% YTD (insiderfinance 12/24)",
+      "atr": 18.95,
+      "close": 451.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0398
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 89.29,
+      "stop": 90.56,
+      "target": 86.86,
+      "rr": 1.91,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "XLV +17.2% and XLP +14.6% YTD, 2nd/3rd best sectors; staples jumped Mon heading for double-digit 2026 (CNBC 12/28, insiderfinance 12/24)",
+      "atr": 1.27,
+      "close": 89.29,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0017
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 135.5,
+      "stop": 142.74,
+      "target": 126.79,
+      "rr": 1.2,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "XLE leads all sectors +38.85% YTD (insiderfinance 12/24); Brent holds near $90, WTI near $80 (TradingEconomics 12/29)",
+      "atr": 3.62,
+      "close": 135.5,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0082
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 43.63,
+      "stop": 42.42,
+      "target": 44.91,
+      "rr": 1.06,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "XLV +17.2% and XLP +14.6% YTD, 2nd/3rd best sectors; staples jumped Mon heading for double-digit 2026 (CNBC 12/28, insiderfinance 12/24)",
+      "atr": 0.6,
+      "close": 43.63,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0154
+      }
+    }
+  ]
+}
