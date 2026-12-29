@@ -1,0 +1,5 @@
+{"symbol": "TLT", "p_target": 0.30,
+ "thesis": "Highest-scored candidate (trend 2, RS 2, regime 2, RR 2, mom 1) as the 10Y yield sits at 5.07% after a +4bp session (TradingEconomics 12/29, WSJ 12/29), regime scores bonds short 2/2 and the rulebook's trend and relative-strength factors all point down.",
+ "invalidation": "TLT closes back above 80.63 (the stop level) or the 10Y yield drops decisively back below the pre-12/29 range.",
+ "dissent": "Fails if the 12/30 FOMC minutes or a soft bond auction force yields back down and TLT closes above 80.63 before the 76.43 target is tagged.",
+ "earnings_checked": false}
