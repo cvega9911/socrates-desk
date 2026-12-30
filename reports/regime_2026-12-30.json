@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "themes": {
+    "broad": {"long": 0, "short": 2, "why": "SPY -5.44% below Oct 6 record, closed down 0.34% 12/29 (portfolio-terminal.com 12/30), second straight losing session, thin year-end volume"},
+    "tech": {"long": 0, "short": 2, "why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline"},
+    "consumer": {"long": 1, "short": 1, "why": "no strong directional read this morning"},
+    "energy": {"long": 2, "short": 0, "why": "Brent +50% YTD 2026 (Reuters via Business Recorder 12/29), EIA 2027 forecast $86/bbl suggests sustained tightness"},
+    "financials": {"long": 1, "short": 1, "why": "10Y above 5% supports NIM, but weak 7Y auction 12/29 signals demand caution"},
+    "defensive": {"long": 1, "short": 1, "why": "mixed, no clear rotation signal"},
+    "cyclicals": {"long": 0, "short": 1, "why": "Russell 2000 -0.56% on week (Yahoo 12/29), rate sensitivity weighs"},
+    "bonds": {"long": 0, "short": 2, "why": "10Y 5.074% morning 12/30, highest since early Dec (Morningstar/Dow Jones 12/30), weak auction demand"},
+    "metals": {"long": 0, "short": 1, "why": "gold $3,568 -1% on 12/29, -36% from high, worst year since 2013 (TheStreet Pro 12/29), 5% yields压制"},
+    "dollar": {"long": 2, "short": 0, "why": "DXY 106.71 12/29, 21-month high (Reuters via TheStreet Pro 12/29), Fed hike expectations persist"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY at 21-month high 106.71 (12/29), dollar strength driven by Fed hawkish stance and higher-for-longer"}
+  },
+  "exclude": {}
+}

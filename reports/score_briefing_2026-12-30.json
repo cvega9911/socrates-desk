@@ -1,0 +1,968 @@
+{
+  "date": "2026-12-30",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 101378.88,
+  "spy_ret20": 0.0046,
+  "regime_file": "reports/regime_2026-12-30.json",
+  "regime_sha": "678e09dc0b703764",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-14",
+  "exclusions": {},
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): JPM"
+  ],
+  "top": [
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 266.58,
+      "stop": 270.6,
+      "target": 255.45,
+      "rr": 2.77,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "SPY -5.44% below Oct 6 record, closed down 0.34% 12/29 (portfolio-terminal.com 12/30), second straight losing session, thin year-end volume",
+      "atr": 4.02,
+      "close": 266.58,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0038
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.45,
+      "stop": 80.64,
+      "target": 76.43,
+      "rr": 2.53,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.074% morning 12/30, highest since early Dec (Morningstar/Dow Jones 12/30), weak auction demand",
+      "atr": 0.6,
+      "close": 79.45,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0066
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 140.11,
+      "stop": 146.59,
+      "target": 120.67,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 6.48,
+      "close": 140.11,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0094
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.51,
+      "stop": 91.24,
+      "target": 88.66,
+      "rr": 2.54,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.074% morning 12/30, highest since early Dec (Morningstar/Dow Jones 12/30), weak auction demand",
+      "atr": 0.36,
+      "close": 90.51,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0023
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 285.55,
+      "stop": 296.69,
+      "target": 259.0,
+      "rr": 2.38,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 8.0,
+      "close": 285.55,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0159
+      },
+      "earnings_unverified": false
+    }
+  ],
+  "all": [
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 266.58,
+      "stop": 270.6,
+      "target": 255.45,
+      "rr": 2.77,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "SPY -5.44% below Oct 6 record, closed down 0.34% 12/29 (portfolio-terminal.com 12/30), second straight losing session, thin year-end volume",
+      "atr": 4.02,
+      "close": 266.58,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0038
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.45,
+      "stop": 80.64,
+      "target": 76.43,
+      "rr": 2.53,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.074% morning 12/30, highest since early Dec (Morningstar/Dow Jones 12/30), weak auction demand",
+      "atr": 0.6,
+      "close": 79.45,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0066
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 140.11,
+      "stop": 146.59,
+      "target": 120.67,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 6.48,
+      "close": 140.11,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0094
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.51,
+      "stop": 91.24,
+      "target": 88.66,
+      "rr": 2.54,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.074% morning 12/30, highest since early Dec (Morningstar/Dow Jones 12/30), weak auction demand",
+      "atr": 0.36,
+      "close": 90.51,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0023
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 285.55,
+      "stop": 296.69,
+      "target": 259.0,
+      "rr": 2.38,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 8.0,
+      "close": 285.55,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0159
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 75.25,
+      "stop": 78.44,
+      "target": 67.93,
+      "rr": 2.29,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "gold $3,568 -1% on 12/29, -36% from high, worst year since 2013 (TheStreet Pro 12/29), 5% yields\u538b\u5236",
+      "atr": 2.51,
+      "close": 75.25,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.016
+      }
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 324.24,
+      "stop": 336.8,
+      "target": 299.11,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "gold $3,568 -1% on 12/29, -36% from high, worst year since 2013 (TheStreet Pro 12/29), 5% yields\u538b\u5236",
+      "atr": 6.28,
+      "close": 324.24,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0213
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 273.99,
+      "stop": 262.4,
+      "target": 297.16,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "consumer",
+      "regime_why": "no strong directional read this morning",
+      "atr": 5.79,
+      "close": 273.99,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0162
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 49.98,
+      "stop": 50.79,
+      "target": 47.55,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "Russell 2000 -0.56% on week (Yahoo 12/29), rate sensitivity weighs",
+      "atr": 0.81,
+      "close": 49.98,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0231
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 343.4,
+      "stop": 349.52,
+      "target": 325.05,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 6.12,
+      "close": 343.4,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0041
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 461.84,
+      "stop": 473.99,
+      "target": 425.38,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 12.15,
+      "close": 461.84,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0067
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLE",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 63.11,
+      "stop": 60.7,
+      "target": 70.15,
+      "rr": 2.93,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent +50% YTD 2026 (Reuters via Business Recorder 12/29), EIA 2027 forecast $86/bbl suggests sustained tightness",
+      "atr": 1.2,
+      "close": 63.11,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0423
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 133.13,
+      "stop": 140.5,
+      "target": 118.4,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent +50% YTD 2026 (Reuters via Business Recorder 12/29), EIA 2027 forecast $86/bbl suggests sustained tightness",
+      "atr": 3.68,
+      "close": 133.13,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0349
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 503.8,
+      "stop": 510.25,
+      "target": 484.45,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "SPY -5.44% below Oct 6 record, closed down 0.34% 12/29 (portfolio-terminal.com 12/30), second straight losing session, thin year-end volume",
+      "atr": 6.45,
+      "close": 503.8,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0129
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 166.3,
+      "stop": 170.66,
+      "target": 153.22,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 4.36,
+      "close": 166.3,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0136
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 55.97,
+      "stop": 56.7,
+      "target": 53.77,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "10Y above 5% supports NIM, but weak 7Y auction 12/29 signals demand caution",
+      "atr": 0.73,
+      "close": 55.97,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0186
+      }
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 311.19,
+      "stop": 316.73,
+      "target": 294.57,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "10Y above 5% supports NIM, but weak 7Y auction 12/29 signals demand caution",
+      "atr": 5.54,
+      "close": 311.19,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0172
+      },
+      "earnings_unverified": false,
+      "flag": "EARNINGS BLACKOUT"
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 162.84,
+      "stop": 156.34,
+      "target": 182.35,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Brent +50% YTD 2026 (Reuters via Business Recorder 12/29), EIA 2027 forecast $86/bbl suggests sustained tightness",
+      "atr": 3.25,
+      "close": 162.84,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0445
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 29.92,
+      "stop": 29.64,
+      "target": 30.53,
+      "rr": 2.18,
+      "tier": "B",
+      "theme": "dollar",
+      "regime_why": "DXY at 21-month high 106.71 (12/29), dollar strength driven by Fed hawkish stance and higher-for-longer",
+      "atr": 0.21,
+      "close": 29.92,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0077
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 169.13,
+      "stop": 164.17,
+      "target": 179.05,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "Russell 2000 -0.56% on week (Yahoo 12/29), rate sensitivity weighs",
+      "atr": 2.48,
+      "close": 169.13,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0143
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 397.98,
+      "stop": 364.26,
+      "target": 465.42,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 16.86,
+      "close": 397.98,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0045
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 89.24,
+      "stop": 90.51,
+      "target": 86.86,
+      "rr": 1.87,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "mixed, no clear rotation signal",
+      "atr": 1.27,
+      "close": 89.24,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0227
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 37.08,
+      "stop": 39.49,
+      "target": 34.48,
+      "rr": 1.08,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "gold $3,568 -1% on 12/29, -36% from high, worst year since 2013 (TheStreet Pro 12/29), 5% yields\u538b\u5236",
+      "atr": 1.35,
+      "close": 37.08,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0216
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 736.27,
+      "stop": 747.52,
+      "target": 702.52,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "SPY -5.44% below Oct 6 record, closed down 0.34% 12/29 (portfolio-terminal.com 12/30), second straight losing session, thin year-end volume",
+      "atr": 11.25,
+      "close": 736.27,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0065
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 674.72,
+      "stop": 646.29,
+      "target": 760.02,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 14.22,
+      "close": 674.72,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0048
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 181.71,
+      "stop": 184.21,
+      "target": 174.22,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "mixed, no clear rotation signal",
+      "atr": 2.5,
+      "close": 181.71,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0205
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 118.42,
+      "stop": 120.15,
+      "target": 113.22,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "no strong directional read this morning",
+      "atr": 1.73,
+      "close": 118.42,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0075
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 722.07,
+      "stop": 744.64,
+      "target": 654.36,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 22.12,
+      "close": 722.07,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0006
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 384.24,
+      "stop": 406.2,
+      "target": 343.6,
+      "rr": 1.85,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "no strong directional read this morning",
+      "atr": 13.72,
+      "close": 384.24,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0186
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 444.03,
+      "stop": 471.09,
+      "target": 409.41,
+      "rr": 1.28,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.0% on week, -0.61% 12/29 to 24,936.33 (Yahoo Finance 12/29), Big Tech pullback led decline",
+      "atr": 18.75,
+      "close": 444.03,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.047
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 43.59,
+      "stop": 44.18,
+      "target": 41.82,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "defensive",
+      "regime_why": "mixed, no clear rotation signal",
+      "atr": 0.59,
+      "close": 43.59,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0175
+      }
+    }
+  ]
+}
