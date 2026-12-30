@@ -9,7 +9,7 @@
     "defensive": {"long": 1, "short": 1, "why": "mixed, no clear rotation signal"},
     "cyclicals": {"long": 0, "short": 1, "why": "Russell 2000 -0.56% on week (Yahoo 12/29), rate sensitivity weighs"},
     "bonds": {"long": 0, "short": 2, "why": "10Y 5.074% morning 12/30, highest since early Dec (Morningstar/Dow Jones 12/30), weak auction demand"},
-    "metals": {"long": 0, "short": 1, "why": "gold $3,568 -1% on 12/29, -36% from high, worst year since 2013 (TheStreet Pro 12/29), 5% yields压制"},
+    "metals": {"long": 0, "short": 1, "why": "gold $3,568 -1% on 12/29, -36% from high, worst year since 2013 (TheStreet Pro 12/29), 5% yields cap non-yielding assets"},
     "dollar": {"long": 2, "short": 0, "why": "DXY 106.71 12/29, 21-month high (Reuters via TheStreet Pro 12/29), Fed hike expectations persist"}
   },
   "symbols": {
