@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "themes": {
+    "energy":     {"long": 2, "short": 0, "why": "WTI $78.88 +3.30% premarket (xauusdglobal.com board 12/31 08:36 UTC; stockstracker 12/31); reports US weighing strikes on Iran (NYT via stockstracker 12/31), EIA crude build 5.0M bbl week ended Dec 25 (EIA 12/30) offset by geopolitics"},
+    "bonds":      {"short": 2, "long": 0, "why": "10Y 5.056% (-0.8bp) with DXY at 107.01 and Fed hawkish minutes; median dot shows two more hikes in 2027, 8 of 19 see three (Fed minutes 12/30, Yahoo/Zacks 12/31)"},
+    "tech":       {"short": 2, "long": 0, "why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership"},
+    "defensive":  {"short": 1, "long": 0, "why": "risk-off tone: DXY highest close since April 15, gold/silver at lows since at least April 15 (MIB Daily 12/31); defensives not leading rotation"},
+    "cyclicals":  {"short": 1, "long": 0, "why": "all 11 S&P sectors fell Wednesday; Russell 2000 -2.1% on the week (WTOP/AP 12/30)"},
+    "financials": {"short": 1, "long": 0, "why": "rising yields pressure banks' funding, but 10Y only 5.056% with 2Y easing to 4.854% (MIB 12/30); mixed"},
+    "metals":     {"short": 2, "long": 0, "why": "gold $3,537 -0.76% and silver $40.65 -1.98%, lowest closes since at least April 15 on hawkish Fed (MIB Daily 12/31)"},
+    "dollar":     {"long": 2, "short": 0, "why": "DXY 107.01, highest since at least April 15, firming on hawkish minutes (MIB 12/30-12/31, xauusdglobal board 12/31)"},
+    "consumer":   {"short": 1, "long": 0, "why": "broad selling Wed, consumer names not showing relative strength (WTOP/AP 12/30)"},
+    "broad":      {"short": 2, "long": 0, "why": "S&P 500 -0.84% to 7,331.44, Dow -1% below 50,000, third consecutive down session (WTOP/AP 12/30)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "DXY 107.01 highest close since at least April 15 (MIB 12/31)"},
+    "XLE": {"long": 2, "short": 0, "why": "oil +3-5% premarket on Iran strike reports (stockstracker/ndaq 12/31)"},
+    "GLD": {"short": 2, "long": 0, "why": "gold at lowest close since at least April 15, dollar at highs (MIB 12/31)"},
+    "SLV": {"short": 2, "long": 0, "why": "silver -1.98% to $40.65, lowest since at least April 15 (MIB 12/31)"},
+    "QQQ": {"short": 1, "long": 0, "why": "Nasdaq -1.8% week, but QQQ had 57 new highs Wed (Yahoo/Zacks 12/31); mixed"},
+    "TLT": {"short": 2, "long": 0, "why": "10Y 5.056%, Fed dots show more hikes ahead (Fed minutes 12/30)"},
+    "SPY": {"short": 1, "long": 0, "why": "three straight down sessions but S&P still near records for the year (WTOP/AP 12/30)"},
+    "NVDA": {"short": 1, "long": 0, "why": "chips led Wed selling; NVDA lost top cap weight, history favors rebound (Yahoo 12/31)"},
+    "USO": {"long": 2, "short": 0, "why": "WTI +3.30% premarket on Iran reports (stockstracker 12/31)"},
+    "IWM": {"short": 1, "long": 0, "why": "Russell -2.1% week, worst of the majors (WTOP/AP 12/30)"}
+  },
+  "catalysts": [
+    "8:30 AM ET: Initial jobless claims week ended Dec 26 (consensus ~188K vs 181K prior; investing.com/ndaq 12/31)",
+    "10:30 AM ET: natural gas storage (consensus -92B vs -101B prior; ndaq 12/31)",
+    "Bond market closes 2:00 PM ET early; full stock session; markets closed Fri Jan 1 for New Year's (ndaq 12/31)",
+    "No major US earnings today (ndaq 12/31); Jan 4 has PENG, EPAC, ANGO earnings per INDmoney 12/31"
+  ]
+}

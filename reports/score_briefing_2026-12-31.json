@@ -1,0 +1,968 @@
+{
+  "date": "2026-12-31",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 101747.74,
+  "spy_ret20": -0.0128,
+  "regime_file": "reports/regime_2026-12-31.json",
+  "regime_sha": "dab0481d3ca89fb3",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-15",
+  "exclusions": {},
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): JPM"
+  ],
+  "top": [
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 36.42,
+      "stop": 38.94,
+      "target": 31.38,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "silver -1.98% to $40.65, lowest since at least April 15 (MIB 12/31)",
+      "atr": 1.26,
+      "close": 36.42,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0267
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 339.98,
+      "stop": 347.99,
+      "target": 323.2,
+      "rr": 2.09,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 6.07,
+      "close": 339.98,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0046
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 322.23,
+      "stop": 333.61,
+      "target": 299.47,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "gold at lowest close since at least April 15, dollar at highs (MIB 12/31)",
+      "atr": 5.69,
+      "close": 322.23,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0226
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 130.31,
+      "stop": 137.91,
+      "target": 115.11,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "WTI +3.30% premarket on Iran reports (stockstracker 12/31)",
+      "atr": 3.8,
+      "close": 130.31,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0861
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 282.05,
+      "stop": 296.69,
+      "target": 259.0,
+      "rr": 1.57,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 7.93,
+      "close": 282.05,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0271
+      },
+      "earnings_unverified": false
+    }
+  ],
+  "all": [
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 10,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 36.42,
+      "stop": 38.94,
+      "target": 31.38,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "silver -1.98% to $40.65, lowest since at least April 15 (MIB 12/31)",
+      "atr": 1.26,
+      "close": 36.42,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0267
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 339.98,
+      "stop": 347.99,
+      "target": 323.2,
+      "rr": 2.09,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 6.07,
+      "close": 339.98,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0046
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 322.23,
+      "stop": 333.61,
+      "target": 299.47,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "gold at lowest close since at least April 15, dollar at highs (MIB 12/31)",
+      "atr": 5.69,
+      "close": 322.23,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0226
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 130.31,
+      "stop": 137.91,
+      "target": 115.11,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "WTI +3.30% premarket on Iran reports (stockstracker 12/31)",
+      "atr": 3.8,
+      "close": 130.31,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0861
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 282.05,
+      "stop": 296.69,
+      "target": 259.0,
+      "rr": 1.57,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 7.93,
+      "close": 282.05,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0271
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 90.54,
+      "stop": 91.21,
+      "target": 88.66,
+      "rr": 2.81,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.056% (-0.8bp) with DXY at 107.01 and Fed hawkish minutes; median dot shows two more hikes in 2027, 8 of 19 see three (Fed minutes 12/30, Yahoo/Zacks 12/31)",
+      "atr": 0.33,
+      "close": 90.54,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0024
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 79.17,
+      "stop": 80.26,
+      "target": 76.43,
+      "rr": 2.52,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.056%, Fed dots show more hikes ahead (Fed minutes 12/30)",
+      "atr": 0.54,
+      "close": 79.17,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0089
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 393.69,
+      "stop": 359.96,
+      "target": 461.15,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 16.86,
+      "close": 393.69,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0122
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 74.08,
+      "stop": 78.44,
+      "target": 67.93,
+      "rr": 1.41,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "gold $3,537 -0.76% and silver $40.65 -1.98%, lowest closes since at least April 15 on hawkish Fed (MIB Daily 12/31)",
+      "atr": 2.34,
+      "close": 74.08,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0259
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 437.14,
+      "stop": 471.09,
+      "target": 393.88,
+      "rr": 1.27,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 18.58,
+      "close": 437.14,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0151
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 498.8,
+      "stop": 505.11,
+      "target": 479.87,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "S&P 500 -0.84% to 7,331.44, Dow -1% below 50,000, third consecutive down session (WTOP/AP 12/30)",
+      "atr": 6.31,
+      "close": 498.8,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0034
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 62.67,
+      "stop": 60.32,
+      "target": 69.73,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "oil +3-5% premarket on Iran strike reports (stockstracker/ndaq 12/31)",
+      "atr": 1.18,
+      "close": 62.67,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0199
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 88.1,
+      "stop": 89.83,
+      "target": 82.89,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "risk-off tone: DXY highest close since April 15, gold/silver at lows since at least April 15 (MIB Daily 12/31); defensives not leading rotation",
+      "atr": 1.25,
+      "close": 88.1,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0016
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 462.17,
+      "stop": 473.33,
+      "target": 428.68,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 11.16,
+      "close": 462.17,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0071
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 308.22,
+      "stop": 313.57,
+      "target": 292.16,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "rising yields pressure banks' funding, but 10Y only 5.056% with 2Y easing to 4.854% (MIB 12/30); mixed",
+      "atr": 5.35,
+      "close": 308.22,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0023
+      },
+      "earnings_unverified": false,
+      "flag": "EARNINGS BLACKOUT"
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 161.81,
+      "stop": 155.47,
+      "target": 180.84,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "WTI $78.88 +3.30% premarket (xauusdglobal.com board 12/31 08:36 UTC; stockstracker 12/31); reports US weighing strikes on Iran (NYT via stockstracker 12/31), EIA crude build 5.0M bbl week ended Dec 25 (EIA 12/30) offset by geopolitics",
+      "atr": 3.17,
+      "close": 161.81,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0198
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 387.54,
+      "stop": 406.2,
+      "target": 343.6,
+      "rr": 2.35,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "broad selling Wed, consumer names not showing relative strength (WTOP/AP 12/30)",
+      "atr": 13.13,
+      "close": 387.54,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0118
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 271.84,
+      "stop": 260.43,
+      "target": 294.66,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "broad selling Wed, consumer names not showing relative strength (WTOP/AP 12/30)",
+      "atr": 5.71,
+      "close": 271.84,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0036
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 49.13,
+      "stop": 50.08,
+      "target": 47.34,
+      "rr": 1.9,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "all 11 S&P sectors fell Wednesday; Russell 2000 -2.1% on the week (WTOP/AP 12/30)",
+      "atr": 0.8,
+      "close": 49.13,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0049
+      }
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 29.96,
+      "stop": 29.64,
+      "target": 30.53,
+      "rr": 1.78,
+      "tier": "B",
+      "theme": "dollar",
+      "regime_why": "DXY 107.01 highest close since at least April 15 (MIB 12/31)",
+      "atr": 0.2,
+      "close": 29.96,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0094
+      }
+    },
+    {
+      "symbol": "XLU",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 43.0,
+      "stop": 43.85,
+      "target": 41.67,
+      "rr": 1.56,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "risk-off tone: DXY highest close since April 15, gold/silver at lows since at least April 15 (MIB Daily 12/31); defensives not leading rotation",
+      "atr": 0.59,
+      "close": 43.0,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0021
+      }
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 262.45,
+      "stop": 268.88,
+      "target": 255.45,
+      "rr": 1.09,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "Russell -2.1% week, worst of the majors (WTOP/AP 12/30)",
+      "atr": 4.05,
+      "close": 262.45,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0118
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 729.61,
+      "stop": 740.64,
+      "target": 696.52,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "three straight down sessions but S&P still near records for the year (WTOP/AP 12/30)",
+      "atr": 11.03,
+      "close": 729.61,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0012
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 165.25,
+      "stop": 169.67,
+      "target": 151.99,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 4.34,
+      "close": 165.25,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0031
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 55.43,
+      "stop": 56.13,
+      "target": 53.34,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "financials",
+      "regime_why": "rising yields pressure banks' funding, but 10Y only 5.056% with 2Y easing to 4.854% (MIB 12/30); mixed",
+      "atr": 0.7,
+      "close": 55.43,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0033
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 117.68,
+      "stop": 119.38,
+      "target": 112.59,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "broad selling Wed, consumer names not showing relative strength (WTOP/AP 12/30)",
+      "atr": 1.7,
+      "close": 117.68,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0034
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 705.19,
+      "stop": 744.64,
+      "target": 622.45,
+      "rr": 2.1,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 22.11,
+      "close": 705.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0367
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 136.67,
+      "stop": 145.93,
+      "target": 118.25,
+      "rr": 1.99,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "chips led Wed selling; NVDA lost top cap weight, history favors rebound (Yahoo 12/31)",
+      "atr": 6.45,
+      "close": 136.67,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0129
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 669.63,
+      "stop": 641.41,
+      "target": 754.29,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.8% week, but QQQ had 57 new highs Wed (Yahoo/Zacks 12/31); mixed",
+      "atr": 14.11,
+      "close": 669.63,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0007
+      }
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 180.7,
+      "stop": 183.15,
+      "target": 173.55,
+      "rr": 2.91,
+      "tier": "shadow",
+      "theme": "defensive",
+      "regime_why": "risk-off tone: DXY highest close since April 15, gold/silver at lows since at least April 15 (MIB Daily 12/31); defensives not leading rotation",
+      "atr": 2.45,
+      "close": 180.7,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0121
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 0,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 167.89,
+      "stop": 162.96,
+      "target": 173.03,
+      "rr": 1.04,
+      "tier": "shadow",
+      "theme": "cyclicals",
+      "regime_why": "all 11 S&P sectors fell Wednesday; Russell 2000 -2.1% on the week (WTOP/AP 12/30)",
+      "atr": 2.46,
+      "close": 167.89,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0087
+      }
+    }
+  ]
+}
