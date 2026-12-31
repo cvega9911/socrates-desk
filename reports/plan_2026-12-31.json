@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-31",
+  "mode": "decision",
+  "rules_version": "v1.0",
+  "equity": 101860.94,
+  "spy_ret20": -0.0128,
+  "regime_file": "reports/regime_2026-12-31.json",
+  "regime_sha": "dab0481d3ca89fb3",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-15",
+  "exclusions": {},
+  "warnings": [
+    "EARNINGS BLACKOUT (blocked automatically): JPM"
+  ],
+  "trading_days_since_last_AB": 2,
+  "run": "decision",
+  "day_pnl_pct": 0.002,
+  "halted": false,
+  "open_positions": 5,
+  "open_risk_dollars": 2164.55,
+  "plan": [],
+  "blocked": [
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 76.12,
+      "stop": 78.46,
+      "target": 69.11,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "gold $3,537 -0.76% and silver $40.65 -1.98%, lowest closes since at least April 15 on hawkish Fed (MIB Daily 12/31)",
+      "atr": 2.34,
+      "close": 74.08,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0259
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 38.56,
+      "stop": 39.82,
+      "target": 36.29,
+      "rr": 1.8,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "silver -1.98% to $40.65, lowest since at least April 15 (MIB 12/31)",
+      "atr": 1.26,
+      "close": 36.42,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0267
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 260.34,
+      "stop": 268.44,
+      "target": 244.14,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "Russell -2.1% week, worst of the majors (WTOP/AP 12/30)",
+      "atr": 4.05,
+      "close": 262.45,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0118
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 49.3,
+      "stop": 50.1,
+      "target": 47.34,
+      "rr": 2.45,
+      "tier": "A",
+      "theme": "cyclicals",
+      "regime_why": "all 11 S&P sectors fell Wednesday; Russell 2000 -2.1% on the week (WTOP/AP 12/30)",
+      "atr": 0.8,
+      "close": 49.13,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0049
+      },
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 391.27,
+      "stop": 357.54,
+      "target": 458.73,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 16.86,
+      "close": 393.69,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0122
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "blocked",
+      "block_reason": "risk rule 2: max 5 open positions"
+    }
+  ],
+  "shadow_top": [
+    {
+      "symbol": "QQQ",
+      "direction": "long",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 666.17,
+      "stop": 637.95,
+      "target": 750.83,
+      "rr": 3.0,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "Nasdaq -1.8% week, but QQQ had 57 new highs Wed (Yahoo/Zacks 12/31); mixed",
+      "atr": 14.11,
+      "close": 669.63,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0007
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 179.86,
+      "stop": 182.99,
+      "target": 173.55,
+      "rr": 2.02,
+      "tier": "shadow",
+      "theme": "defensive",
+      "regime_why": "risk-off tone: DXY highest close since April 15, gold/silver at lows since at least April 15 (MIB Daily 12/31); defensives not leading rotation",
+      "atr": 2.45,
+      "close": 180.7,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0121
+      },
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    },
+    {
+      "symbol": "META",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 699.9,
+      "stop": 744.13,
+      "target": 622.45,
+      "rr": 1.75,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "Nasdaq -0.8% Wed to 24,729.82, third straight down session, chips led selling (WTOP/AP 12/30); MIB notes fifth straight session of narrow mega-cap leadership",
+      "atr": 22.11,
+      "close": 705.19,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0367
+      },
+      "earnings_unverified": false,
+      "quota": false,
+      "action": "shadow",
+      "block_reason": null
+    }
+  ],
+  "controls_drawn": 5,
+  "controls_note": "5 drawn"
+}
