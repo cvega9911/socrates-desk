@@ -786,3 +786,105 @@
 
 ### 8. Proposed rule changes
 - (Socrates: list proposals here with reasoning. Do NOT apply. Changes need 40 closed A+B trades, Chris's approval, and a version bump.)
+
+## Weekly review 2027-01-01 (rules v1.0)
+
+### 1. Activity
+- This week: 1 opened (A 1, B 0, quota 0), 1 closed
+- To date: 34 placed (A 34, B 0, quota 0), 29 closed, 0 unfilled, 5 still open/pending, 0 rejected or failed to submit
+
+### 2. Performance to date (real fills)
+- Win rate 44.8% | expectancy (avg R per trade) +0.22R | total P/L $1,792.53 | realized max drawdown -3.0% (closed trades only)
+- Tier A: 29 trades, win 44.8%, +0.22R avg
+
+### 3. Benchmark vs SPY
+- Since 2026-10-16: account 2.2% vs SPY price -6.3% (ahead by 8.4%)
+- Note: the account is mostly cash and mixes longs with shorts, so this line mostly reflects market exposure, not skill. Judge the edge on R and on the random baseline (5b), not this line.
+
+### 4. Score buckets (closed trades)
+- Score 4: none
+- Score 5: none
+- Score 6: none
+- Score 7: none
+- Score 8+: 29 trades, +0.22R avg, win 44.8%
+
+### 5. Shadow book (simulated, 10-day horizon, same-day ties counted as stops) [exploratory]
+- planned: 29 matured, +0.16R avg, win 48%
+- blocked: 1165 matured, -0.07R avg, win 38%
+- shadow: 77 matured, -0.01R avg, win 39%
+- Planned minus shadow (direction-matched, 4 fortnights): -0.42R (two-sided p = 0.495). No evidence yet that the score filter adds value.
+
+### 5b. Random baseline (control group) [PRIMARY TEST]
+- Control entries logged: 235 (206 resolved, 29 still open). Same universe, entry, stop/target rules, 10-day exit and hard gates as the real trades; random symbol and direction; score ignored.
+- Random controls (all resolved): 206, +0.05R avg, win 38%
+- Real trades (actual fills, descriptive only): 29, +0.22R avg, win 45%
+- Verdict withheld: the test is read only at 13, 26, 52 closed fortnights (fixed in advance). Closed fortnights with planned and control data so far: 3. Numbers above are for tracking only.
+- Caveats: simulations assume a fill at the logged entry and exit on the first stop/target touch in daily bars (gaps fill at the open); each planned trade is compared with same-day, same-direction controls and the test treats fortnights as independent, which is close but not exact; one stretch of market is not every regime; a pass here is evidence, not proof.
+
+### 5c. Does the score predict forward R? (all scored candidates, matured only) [exploratory]
+- 1271 matured candidate-trades across 41 decision days (217 not matured yet).
+- Score 10: 68 trades, -0.03R avg, win 43%
+- Score 9: 197 trades, -0.24R avg, win 34%
+- Score 8: 234 trades, -0.06R avg, win 38%
+- Score 7: 230 trades, -0.02R avg, win 41%
+- Score 5-6: 465 trades, -0.02R avg, win 39%
+- Score 4 or less: 77 trades, -0.01R avg, win 39%
+- These are before trading costs. At an estimated 5 bps a side (spread and slippage), costs average 0.035R per trade; subtract that from every average above and below.
+- Factor trend: 0 -> -0.15R (n=156); 1 -> +0.09R (n=387); 2 -> -0.12R (n=728)
+- Factor rs: 0 -> -0.23R (n=188); 1 -> -0.19R (n=173); 2 -> -0.00R (n=910)
+- Factor regime: 0 -> -0.16R (n=149); 1 -> -0.01R (n=825); 2 -> -0.17R (n=297)
+- Factor rr: 0 -> -0.04R (n=156); 1 -> +0.11R (n=134); 2 -> -0.09R (n=981)
+- Factor momentum: 0 -> +0.14R (n=331); 1 -> -0.13R (n=940)
+- Factor volume: 0 -> +0.01R (n=732); 1 -> -0.15R (n=539)
+- Score vs R correlation -0.044; within-day permutation p = 0.651 (no reliable predictive power shown yet).
+- Caveats: candidates on consecutive days overlap in time, so the effective sample is much smaller than the row count and the p-value is optimistic; the rr factor changes the size of winning R by construction; the regime rows test Socrates' macro research (regime 2 vs 1 vs 0); several tables are read at once, so expect some false leads.
+
+### 5d. Price-action measurements (logged only, not traded) [exploratory]
+- A. Momentum point (current score) vs pullback-in-trend point (alternative), 1271 matured candidates:
+    - Momentum 1 (5-day move with the trade): -0.13R avg, win 37% (n=940)
+    - Pullback 1 (5-day move against it, inside the trend): +0.20R avg, win 44% (n=273)
+    - Neither: -0.11R avg, win 34% (n=58)
+    - Score vs forward R correlation: current -0.044; with pullback instead of momentum +0.012.
+    - Within-day permutation p: current 0.651; alternative 0.152 (below 0.05 = exploratory hint only).
+- B. Our stops vs stops 25% further away (same entry and target; R measured on each version's own risk), 1271 matured candidates:
+    - Current stops: -0.06R avg, win 39% (n=1271), stopped out 621
+    - Wider stops:   -0.04R avg, win 42% (n=1271), stopped out 507
+    - Of 617 stop-outs, 159 (26%) closed back at the entry within 5 trading days.
+- How to read 5d: these only inform a future v1.1, which needs 40 closed trades, Chris's approval and a version bump. The logged direction was chosen by the current score, so the pullback rows are a subset test, not a full re-score; wider stops mean smaller positions, so compare R, not dollars; consecutive days overlap, so the effective sample is smaller than n.
+
+### 6. Calibration of p_target (anchored to the neutral base rate 1 / (1 + R:R))
+- Brier score 0.210 on 17 trades (lower is better). Reference: always saying the base rate scores 0.210.
+- Anchor check: average p_target 0.35 vs neutral base rate 0.33; actual target-before-stop rate 29%. Brier skill vs the base rate: -0.00 (positive = his adjustments added information; meaningless under ~20 trades)
+- p_target < 0.25: none
+- p_target 0.25-0.35: 10 trades, hit target 30%
+- p_target > 0.35: 7 trades, hit target 29%
+- Left out: 7 time-stop exits (neither target nor stop was hit) and 5 trades placed before the base-rate rule (2026-10-16).
+- Note: the base rate ignores the 10-day time stop, so the true target-before-stop rate runs a little below it.
+
+### 7. Rule adherence
+- 2026-12-11-XLK-short: partial fill \(34 of 39 sh\)
+- 2026-10-29 XOM: excluded by Socrates \(excluded today: earnings 2026-10-30 before open \(thinkmarkets Q4 2026 calendar, checked 2026-10-29\) — ~1 trading day, inside window\)
+- 2026-10-29 AAPL: excluded by Socrates \(excluded today: earnings 2026-11-02 after close \(thinkmarkets Q4 2026 calendar, checked 2026-10-29\) — ~4 trading days, inside window\)
+- 2026-10-29 AMZN: excluded by Socrates \(no reason\)
+- 2026-10-30 AAPL: excluded by Socrates \(excluded today: earnings 2026-11-02 after close \(apple.com IR + trefis.com 10/30, checked 2026-10-30\) — ~3 trading days, inside window\)
+- 2026-11-02 AAPL: excluded by Socrates \(excluded today: earnings 2026-11-02 after close \(apple.com IR + apple.com/earnings-call, checked 2026-11-02\) — 0 trading days, inside window\)
+- 2026-11-03 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR events page + wallstreethorizon, checked 2026-11-03\) — 10 trading days from 11/03, at the window edge\)
+- 2026-11-04 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR events page + wallstreethorizon, checked 2026-11-03\) — 9 trading days from 11/04, inside the 10-trading-day window\)
+- 2026-11-05 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR events page + Wall Street Horizon + Yahoo Finance calendar, checked 2026-11-05\) -- ~8 trading days from 11/05, inside the 10-trading-day window\)
+- 2026-11-06 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR events page + Wall Street Horizon, checked 2026-11-06\) — ~8 trading days from 11/06, inside the 10-trading-day window\)
+- 2026-11-09 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR events page + Wall Street Horizon, checked 2026-11-09\) — ~6 trading days from 11/09, inside the 10-trading-day window\)
+- 2026-11-10 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR events page + Wall Street Horizon, checked 2026-11-10\) — ~5 trading days from 11/10, inside the 10-trading-day window\)
+- 2026-11-11 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR + fool.com + investing.com, checked 2026-11-11\) — ~4 trading days out, inside the 10-trading-day window\)
+- 2026-11-12 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR + fool.com + investing.com, re-checked 2026-11-12\) — ~3-4 trading days out, inside the 10-trading-day window\)
+- 2026-11-13 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(NVIDIA IR events page, re-checked 2026-11-13\) — ~4 trading days out \(11/13,16,17\), inside the 10-trading-day window\)
+- 2026-11-16 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(nvidianews.nvidia.com IR + fool.com 11/15 + yahoo finance 11/15, re-checked 2026-11-16\) — ~1 trading day out, inside the 10-trading-day window\)
+- 2026-11-17 NVDA: excluded by Socrates \(excluded today: earnings 2026-11-17 after close \(nvidianews.nvidia.com IR + Kiplinger live updates 11/17, re-checked 2026-11-17\) — 0 trading days out, inside the 10-trading-day window\)
+- 2026-11-30 AVGO: excluded by Socrates \(excluded today: earnings 2026-12-09 after close \(nasdaq.com / investors.broadcom.com, checked 2026-11-30\)\)
+- 2026-12-01 AVGO: excluded by Socrates \(excluded today: earnings 2026-12-09 after close \(nasdaq.com / investors.broadcom.com, checked 2026-12-01\)\)
+- 2026-12-02 AVGO: excluded by Socrates \(excluded today: earnings 2026-12-09 after close \(nasdaq.com / investors.broadcom.com / cmelitegroup, checked 2026-12-02\)\)
+- 2026-12-03 AVGO: excluded by Socrates \(excluded today: earnings 2026-12-09 after close \(nasdaq.com / investors.broadcom.com / cmelitegroup, re-checked 2026-12-03\)\)
+- 2026-12-04 AVGO: excluded by Socrates \(excluded today: earnings 2026-12-09 after close \(investors.broadcom.com / cmelitegroup / marketbeat, re-checked 2026-12-04\)\)
+- 2026-12-07 AVGO: excluded by Socrates \(excluded today: earnings 2026-12-09 after close \(investors.broadcom.com / public.com / heygotrade, re-checked 2026-12-07\)\)
+
+### 8. Proposed rule changes
+- (Socrates: list proposals here with reasoning. Do NOT apply. Changes need 40 closed A+B trades, Chris's approval, and a version bump.)
