@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-01",
+  "catalysts": [
+    "Fri Jan 8 8:30 ET: December employment report (NFP)",
+    "Wed Jan 13 8:30 ET: December CPI",
+    "Thu Jan 14 8:30 ET: December PPI",
+    "Wed Jan 27 14:00 ET: FOMC rate decision (meeting Jan 26-27)"
+  ],
+  "themes": {
+    "energy":     {"long": 2, "short": 0, "why": "Brent settled $90.33 Thu 12/31, +7.1% on the day, +46.9% in 2026 (worldmarketdecode/golddollardaily 1/1); Iran navy claims two tankers mined in Strait of Hormuz Jan 1, unconfirmed"},
+    "bonds":      {"long": 0, "short": 2, "why": "10Y 5.20-5.21%, highest year-end since 1999; GS rates desk sees 4.80-5.30% range, above 5.31% pressures stocks (shortstopmedia 1/1)"},
+    "tech":       {"long": 1, "short": 1, "why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)"},
+    "consumer":   {"long": 0, "short": 1, "why": "oil shock hits fuel-cost-sensitive consumer names: JetBlue -13% on fuel costs (shortstopmedia 1/1)"},
+    "cyclicals":  {"long": 0, "short": 1, "why": "real estate -1.4% and industrials -1.5% Thu 12/31, both exposed if selling resumes (shortstopmedia 1/1)"},
+    "metals":     {"long": 1, "short": 1, "why": "gold -17.1% in 2026 on 5% yields and 107 DXY, but +1.82% Thu on safe-haven/oil-shock bid; silver +5.38% Thu (golddollardaily 1/1)"}
+  },
+  "symbols": {
+    "UUP": {"long": 2, "short": 0, "why": "dollar index 107.10-107.45, +9.3% in 2026, best year since 2015 (Reuters 12/31 via golddollardaily; shortstopmedia 1/1)"}
+  }
+}

@@ -1,0 +1,970 @@
+{
+  "date": "2027-01-01",
+  "mode": "briefing",
+  "rules_version": "v1.0",
+  "equity": 102158.54,
+  "spy_ret20": -0.0209,
+  "regime_file": "reports/regime_2027-01-01.json",
+  "regime_sha": "189083b0ac6025dd",
+  "bars_feed": "sip",
+  "earnings_check": "checked 10/10 stocks through 2027-01-15",
+  "exclusions": {},
+  "warnings": [
+    "2027-01-01 is not a trading day; this briefing scores the last completed session.",
+    "EARNINGS BLACKOUT (blocked automatically): JPM"
+  ],
+  "top": [
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 259.94,
+      "stop": 267.44,
+      "target": 244.94,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.75,
+      "close": 259.94,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0256
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 87.88,
+      "stop": 89.83,
+      "target": 82.02,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.16,
+      "close": 87.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0055
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 163.73,
+      "stop": 157.63,
+      "target": 182.03,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent settled $90.33 Thu 12/31, +7.1% on the day, +46.9% in 2026 (worldmarketdecode/golddollardaily 1/1); Iran navy claims two tankers mined in Strait of Hormuz Jan 1, unconfirmed",
+      "atr": 3.05,
+      "close": 163.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0286
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 305.29,
+      "stop": 312.37,
+      "target": 288.09,
+      "rr": 2.43,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 4.79,
+      "close": 305.29,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.012
+      },
+      "earnings_unverified": false,
+      "flag": "EARNINGS BLACKOUT"
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 75.06,
+      "stop": 78.44,
+      "target": 67.93,
+      "rr": 2.11,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "gold -17.1% in 2026 on 5% yields and 107 DXY, but +1.82% Thu on safe-haven/oil-shock bid; silver +5.38% Thu (golddollardaily 1/1)",
+      "atr": 2.09,
+      "close": 75.06,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0275
+      }
+    }
+  ],
+  "all": [
+    {
+      "symbol": "IWM",
+      "direction": "short",
+      "score": 9,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 259.94,
+      "stop": 267.44,
+      "target": 244.94,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 3.75,
+      "close": 259.94,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0256
+      }
+    },
+    {
+      "symbol": "XLP",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 87.88,
+      "stop": 89.83,
+      "target": 82.02,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 1.16,
+      "close": 87.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0055
+      }
+    },
+    {
+      "symbol": "XOM",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 163.73,
+      "stop": 157.63,
+      "target": 182.03,
+      "rr": 3.0,
+      "tier": "A",
+      "theme": "energy",
+      "regime_why": "Brent settled $90.33 Thu 12/31, +7.1% on the day, +46.9% in 2026 (worldmarketdecode/golddollardaily 1/1); Iran navy claims two tankers mined in Strait of Hormuz Jan 1, unconfirmed",
+      "atr": 3.05,
+      "close": 163.73,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0286
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "JPM",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 305.29,
+      "stop": 312.37,
+      "target": 288.09,
+      "rr": 2.43,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 4.79,
+      "close": 305.29,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.012
+      },
+      "earnings_unverified": false,
+      "flag": "EARNINGS BLACKOUT"
+    },
+    {
+      "symbol": "GDX",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 75.06,
+      "stop": 78.44,
+      "target": 67.93,
+      "rr": 2.11,
+      "tier": "A",
+      "theme": "metals",
+      "regime_why": "gold -17.1% in 2026 on 5% yields and 107 DXY, but +1.82% Thu on safe-haven/oil-shock bid; silver +5.38% Thu (golddollardaily 1/1)",
+      "atr": 2.09,
+      "close": 75.06,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0275
+      }
+    },
+    {
+      "symbol": "SPY",
+      "direction": "short",
+      "score": 8,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 723.41,
+      "stop": 740.47,
+      "target": 687.76,
+      "rr": 2.09,
+      "tier": "A",
+      "theme": "broad",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 10.18,
+      "close": 723.41,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.015
+      }
+    },
+    {
+      "symbol": "META",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 703.13,
+      "stop": 682.35,
+      "target": 744.64,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 20.78,
+      "close": 703.13,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0371
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "UUP",
+      "direction": "long",
+      "score": 8,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 30.12,
+      "stop": 29.74,
+      "target": 30.53,
+      "rr": 1.09,
+      "tier": "A",
+      "theme": "dollar",
+      "regime_why": "dollar index 107.10-107.45, +9.3% in 2026, best year since 2015 (Reuters 12/31 via golddollardaily; shortstopmedia 1/1)",
+      "atr": 0.19,
+      "close": 30.12,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0124
+      }
+    },
+    {
+      "symbol": "XLF",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 54.9,
+      "stop": 56.1,
+      "target": 52.49,
+      "rr": 2.01,
+      "tier": "A",
+      "theme": "financials",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.63,
+      "close": 54.9,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0112
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "direction": "long",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 386.85,
+      "stop": 368.0,
+      "target": 424.55,
+      "rr": 2.0,
+      "tier": "A",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 15.37,
+      "close": 386.85,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.032
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLU",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 42.62,
+      "stop": 43.75,
+      "target": 40.63,
+      "rr": 1.75,
+      "tier": "A",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 0.57,
+      "close": 42.62,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0168
+      }
+    },
+    {
+      "symbol": "TLT",
+      "direction": "short",
+      "score": 7,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 77.79,
+      "stop": 78.96,
+      "target": 76.43,
+      "rr": 1.16,
+      "tier": "A",
+      "theme": "bonds",
+      "regime_why": "10Y 5.20-5.21%, highest year-end since 1999; GS rates desk sees 4.80-5.30% range, above 5.31% pressures stocks (shortstopmedia 1/1)",
+      "atr": 0.58,
+      "close": 77.79,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0263
+      }
+    },
+    {
+      "symbol": "XLE",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 1,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 62.74,
+      "stop": 60.44,
+      "target": 69.63,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Brent settled $90.33 Thu 12/31, +7.1% on the day, +46.9% in 2026 (worldmarketdecode/golddollardaily 1/1); Iran navy claims two tankers mined in Strait of Hormuz Jan 1, unconfirmed",
+      "atr": 1.15,
+      "close": 62.74,
+      "alt": {
+        "pullback": 0,
+        "ret5": 0.0195
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 1,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 457.31,
+      "stop": 467.54,
+      "target": 426.62,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 10.23,
+      "close": 457.31,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0063
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "TSLA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 0,
+        "rs": 2,
+        "regime": 1,
+        "rr": 2,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 389.99,
+      "stop": 406.2,
+      "target": 343.6,
+      "rr": 2.86,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "oil shock hits fuel-cost-sensitive consumer names: JetBlue -13% on fuel costs (shortstopmedia 1/1)",
+      "atr": 12.62,
+      "close": 389.99,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0102
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 0,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 0
+      },
+      "entry": 270.02,
+      "stop": 259.3,
+      "target": 291.46,
+      "rr": 2.0,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "oil shock hits fuel-cost-sensitive consumer names: JetBlue -13% on fuel costs (shortstopmedia 1/1)",
+      "atr": 5.36,
+      "close": 270.02,
+      "alt": {
+        "pullback": 1,
+        "ret5": -0.0118
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 179.66,
+      "stop": 182.99,
+      "target": 173.55,
+      "rr": 1.83,
+      "tier": "B",
+      "theme": "defensive",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 2.27,
+      "close": 179.66,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0006
+      }
+    },
+    {
+      "symbol": "XLY",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 116.83,
+      "stop": 119.29,
+      "target": 112.5,
+      "rr": 1.76,
+      "tier": "B",
+      "theme": "consumer",
+      "regime_why": "oil shock hits fuel-cost-sensitive consumer names: JetBlue -13% on fuel costs (shortstopmedia 1/1)",
+      "atr": 1.64,
+      "close": 116.83,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0132
+      }
+    },
+    {
+      "symbol": "DIA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 494.26,
+      "stop": 505.11,
+      "target": 475.61,
+      "rr": 1.72,
+      "tier": "B",
+      "theme": "broad",
+      "regime_why": "neutral (no regime entry)",
+      "atr": 5.65,
+      "close": 494.26,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0118
+      }
+    },
+    {
+      "symbol": "XLI",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 165.39,
+      "stop": 169.9,
+      "target": 158.31,
+      "rr": 1.57,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "real estate -1.4% and industrials -1.5% Thu 12/31, both exposed if selling resumes (shortstopmedia 1/1)",
+      "atr": 2.26,
+      "close": 165.39,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0189
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 281.25,
+      "stop": 295.98,
+      "target": 259.0,
+      "rr": 1.51,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 7.37,
+      "close": 281.25,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0282
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "NVDA",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 1,
+        "rs": 2,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 134.85,
+      "stop": 145.93,
+      "target": 118.25,
+      "rr": 1.5,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 6.09,
+      "close": 134.85,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0423
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "XLB",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 48.92,
+      "stop": 50.08,
+      "target": 47.34,
+      "rr": 1.37,
+      "tier": "B",
+      "theme": "cyclicals",
+      "regime_why": "real estate -1.4% and industrials -1.5% Thu 12/31, both exposed if selling resumes (shortstopmedia 1/1)",
+      "atr": 0.71,
+      "close": 48.92,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0079
+      }
+    },
+    {
+      "symbol": "IEF",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 0,
+        "regime": 2,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 1
+      },
+      "entry": 89.62,
+      "stop": 90.34,
+      "target": 88.66,
+      "rr": 1.33,
+      "tier": "B",
+      "theme": "bonds",
+      "regime_why": "10Y 5.20-5.21%, highest year-end since 1999; GS rates desk sees 4.80-5.30% range, above 5.31% pressures stocks (shortstopmedia 1/1)",
+      "atr": 0.36,
+      "close": 89.62,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0125
+      }
+    },
+    {
+      "symbol": "SLV",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 38.03,
+      "stop": 39.49,
+      "target": 36.29,
+      "rr": 1.19,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "gold -17.1% in 2026 on 5% yields and 107 DXY, but +1.82% Thu on safe-haven/oil-shock bid; silver +5.38% Thu (golddollardaily 1/1)",
+      "atr": 1.21,
+      "close": 38.03,
+      "alt": {
+        "pullback": 1,
+        "ret5": 0.0045
+      }
+    },
+    {
+      "symbol": "SMH",
+      "direction": "short",
+      "score": 6,
+      "breakdown": {
+        "trend": 2,
+        "rs": 2,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 431.04,
+      "stop": 465.93,
+      "target": 393.88,
+      "rr": 1.06,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 17.45,
+      "close": 431.04,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0457
+      }
+    },
+    {
+      "symbol": "USO",
+      "direction": "long",
+      "score": 5,
+      "breakdown": {
+        "trend": 0,
+        "rs": 0,
+        "regime": 2,
+        "rr": 2,
+        "momentum": 0,
+        "volume": 1
+      },
+      "entry": 136.25,
+      "stop": 128.76,
+      "target": 158.72,
+      "rr": 3.0,
+      "tier": "B",
+      "theme": "energy",
+      "regime_why": "Brent settled $90.33 Thu 12/31, +7.1% on the day, +46.9% in 2026 (worldmarketdecode/golddollardaily 1/1); Iran navy claims two tankers mined in Strait of Hormuz Jan 1, unconfirmed",
+      "atr": 4.18,
+      "close": 136.25,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0089
+      }
+    },
+    {
+      "symbol": "AAPL",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 337.33,
+      "stop": 347.99,
+      "target": 323.2,
+      "rr": 1.33,
+      "tier": "B",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 5.62,
+      "close": 337.33,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0149
+      },
+      "earnings_unverified": false
+    },
+    {
+      "symbol": "GLD",
+      "direction": "short",
+      "score": 5,
+      "breakdown": {
+        "trend": 2,
+        "rs": 1,
+        "regime": 1,
+        "rr": 0,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 326.88,
+      "stop": 337.14,
+      "target": 313.96,
+      "rr": 1.26,
+      "tier": "B",
+      "theme": "metals",
+      "regime_why": "gold -17.1% in 2026 on 5% yields and 107 DXY, but +1.82% Thu on safe-haven/oil-shock bid; silver +5.38% Thu (golddollardaily 1/1)",
+      "atr": 5.13,
+      "close": 326.88,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0134
+      }
+    },
+    {
+      "symbol": "QQQ",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 662.52,
+      "stop": 683.49,
+      "target": 626.34,
+      "rr": 1.73,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 13.17,
+      "close": 662.52,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0218
+      }
+    },
+    {
+      "symbol": "XLK",
+      "direction": "short",
+      "score": 4,
+      "breakdown": {
+        "trend": 1,
+        "rs": 0,
+        "regime": 1,
+        "rr": 1,
+        "momentum": 1,
+        "volume": 0
+      },
+      "entry": 162.99,
+      "stop": 169.67,
+      "target": 151.94,
+      "rr": 1.65,
+      "tier": "shadow",
+      "theme": "tech",
+      "regime_why": "mixed: SOX -26% in Q4 despite +32% for 2026; TrendForce cut Q1 DRAM outlook, spot prices below contract (shortstopmedia 1/1)",
+      "atr": 4.02,
+      "close": 162.99,
+      "alt": {
+        "pullback": 0,
+        "ret5": -0.0229
+      }
+    }
+  ]
+}
